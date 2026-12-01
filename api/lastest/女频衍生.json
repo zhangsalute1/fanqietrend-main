@@ -1,235 +1,225 @@
 {
   "type": "女频衍生",
-  "date": "2026-11-30",
-  "prev_date": "2026-11-29",
+  "date": "2026-12-01",
+  "prev_date": "2026-11-30",
   "category": {
     "name": "女频衍生",
     "trend": {
-      "new_count": 3,
-      "dropped_count": 3,
+      "new_count": 1,
+      "dropped_count": 1,
       "new_books": [
-        "综影视：男女主为我沉沦",
-        "综影视：菟丝花她娇软又勾人",
-        "小燕子重生只做皇后，专心宫斗！"
+        "裸婚时代：童佳倩重回结婚前"
       ],
       "dropped_books": [
         {
-          "title": "我居然穿进了小欢喜！",
-          "intro": "[治愈温暖小太阳VS面冷心热小傲娇] 春风中学？书香雅苑？ 沈望舒盯着这俩词陷入了沉思，她好像是穿进那个没看过的热播剧，小欢喜了？ 好不容易高考完，现在又重回到了高三，她可太难了！ 幸好开局就遇到了主"
-        },
-        {
-          "title": "综影视：意外频出，但功德不断",
-          "intro": "〔原创女主+无固定CP+性格随机〕 谁说异族不能修仙的？！不过异族要想修仙，那得用功德来度过雷劫。清珏生于花果山，跟齐天大圣有着相同的境遇，但是同为石不同命啊！ 这不，吞噬倒霉系统后，清珏终于知道怎么"
-        },
-        {
-          "title": "你说霍格沃茨又来一个邓布利多？",
-          "intro": "（评分刚开，后面会涨，作者希望会涨！） 【七部曲原著非影版+神动+圆梦救赎+不拆官配+日常向群像文+慢热非爽文】 1985年万圣节，红头发的小女孩在冰天雪地中出现在纽蒙迦德，歪着头看初代黑魔王：“你觉"
+          "title": "快穿，另走一程",
+          "intro": "来和我一起快穿吧，这么多长长短短的快穿小世界，总有你感兴趣的。 走得疲乏了，穿越过去就心态平和，悠闲地过完一生； 心情不好了，那过去后对敌人就是秋风扫落叶般无情、、、"
         }
       ],
       "top_risers": [
         {
-          "title": "综影视：今天也在变强",
-          "change": "+3"
+          "title": "穿成宜修女儿，我把宫斗玩成团宠",
+          "change": "+2"
         },
         {
-          "title": "误入欢乐颂，怪她呼吸都在赚钱咯",
-          "change": "+1"
+          "title": "综影视：菟丝花她娇软又勾人",
+          "change": "+2"
         },
         {
-          "title": "综影视：画入尘缘",
-          "change": "+1"
+          "title": "小燕子重生只做皇后，专心宫斗！",
+          "change": "+2"
         }
       ],
       "top_fallers": [
         {
-          "title": "HP：马尔福先生婚后不太矜持",
+          "title": "综影视白莲净世",
           "change": "-3"
         },
         {
-          "title": "现在就出发3：到底谁在暧昧啊",
+          "title": "神雕：穿成穆念慈，改写杨过命运",
           "change": "-2"
         },
         {
-          "title": "神雕：穿成穆念慈，改写杨过命运",
-          "change": "-1"
+          "title": "综影视：画入尘缘",
+          "change": "-2"
         }
       ],
       "reads_growth": [
         {
-          "title": "综影视：今天也在变强",
-          "growth": "+1.0万"
-        },
-        {
           "title": "抱对大腿后，我吃成了西游天花板",
-          "growth": "+8000"
+          "growth": "+1.3万"
         },
         {
-          "title": "守夜人？猫不干，人干！",
-          "growth": "+7000"
+          "title": "综影视：今天也在变强",
+          "growth": "+1.3万"
+        },
+        {
+          "title": "误入欢乐颂，怪她呼吸都在赚钱咯",
+          "growth": "+1.0万"
         }
       ],
-      "summary": "新增3本上榜；3本掉出（《我居然穿进了小欢喜！》、《综影视：意外频出，但功德不断》、《你说霍格沃茨又来一个邓布利多？》）；《综影视：今天也在变强》排名上升+3位；《综影视：今天也在变强》阅读量+1.0万。"
+      "summary": "新增1本上榜；1本掉出（《快穿，另走一程》）；《穿成宜修女儿，我把宫斗玩成团宠》排名上升+2位；《抱对大腿后，我吃成了西游天花板》阅读量+1.3万。"
     },
     "books": [
       {
         "title": "王漫妮重生！这世她要做捞女",
         "author": "豆米和安卿",
-        "reads": "28.6万",
+        "reads": "28.1万",
         "intro": "王漫妮重回一世后，她想通了，有现成的钱的为何不赚?何必那么清高拧巴呢，拿到手上的才是真的，所以这世她要做捞女多多捞钱",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4093f25663b52db0233085ba21031b87~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=D%2F6OcZyBmPpEE8VxR%2BTQ09mrUqs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4093f25663b52db0233085ba21031b87~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=5Rt5cdZJNjDXBDFeYNoC7KnzdFM%3D",
         "url": "https://fanqienovel.com/page/7689406731931094078"
       },
       {
         "title": "嫁金钗：穿成韩辽之妻怎么办？",
         "author": "南析安欢",
-        "reads": "16.9万",
+        "reads": "14.5万",
         "intro": "贺沅一睁眼，成了疯批反派韩辽的早死炮灰妻，距离被杀还有十秒钟。 出场即死的炮灰想要活命，怎么办？ 贺沅抄起铜盥，当即给这位反派开了瓢。 想活命？简单。 我打就行了。 从此，韩世子不是在被打就是在被打的路上。 只不过，打他的对象换成了那个唯唯诺诺、上不得台面的炮灰贺氏。 贺沅扭了扭手腕，笑容变态。 与其被别人打，不如换她打。 调教疯批反派，她有的是力气和手段。 … 后来，疯批反派成了贺沅身边的一条狗。 “卿卿，求你疼疼我。” “阿沅，我的妻，别的狗没我听话，只要我一个好吗？” ”阿沅，你已经很久没揍我了，我好难受，我血条厚抗揍，求你用巴掌摸摸我的脸。“",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3d02ef1c13c7bbf436c7722ad95df3a8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=cR6iqQaYP95aXBM98NUIgT1nmjs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3d02ef1c13c7bbf436c7722ad95df3a8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=Yf8tlcNkUdjDHkMTqftAaWyce5M%3D",
         "url": "https://fanqienovel.com/page/7703832685952650265"
       },
       {
         "title": "抱对大腿后，我吃成了西游天花板",
         "author": "不是人间惊鸿客",
-        "reads": "12万",
-        "intro": "【沙雕爆笑+极度护短+甜宠无虐+反套路爽文】 叶芜一朝穿越，穿成了一株平平无奇的路边杂草。 刚进化成一朵娇艳小草，就被一头猛虎狂追十里地！ 叶芜冲进一座大山脚下，猛虎当场急刹车： “妹子你出来，哥不吃你了！里头有比本王恐怖一万倍的大凶之物！” 叶芜抖着两片花瓣冷笑：“你当老娘大学白念的？你个糟老头子坏得很！” 老虎扭头就跑，叶芜一回头，却见山脚碎石堆里，赫然卡着一只蓬头垢面的猴子！ 叶芜：“？？？” 等等，这山叫五行山，这猴子 是齐天大圣孙悟空？！ 为了在西游活下去，叶芜开启了疯狂投喂模式。 待大圣脱困，三界彻底变天了！ 曾经大闹天宫的桀骜美猴王，如今耳朵上永远别着一朵娇滴滴的小粉花。 西行路上，画风彻底崩坏： 遇到千年大妖作祟，叶芜张开花苞咆哮： “大圣让开！我吃了它！！” 唐僧动辄念经CPU，欲施紧箍之刑， 叶芜从猴毛里跳出来叉腰开麦： “唐三藏！大圣救你性命，你念咒背刺？慈悲慈悲，妖怪掏你心窝子的时候你怎么不用大悲咒超度它？！” 唐僧：“……阿弥陀佛，贫僧自闭了。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obfb59bed635bee8e60d7ffe5d25d1c92~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=Sz4gy3iqXm62aPsnx0wuUjEOj34%3D",
+        "reads": "13.3万",
+        "intro": "【沙雕爆笑+极度护短+癫翻西游】 一朝穿越，穿成了一株平平无奇的杂草。 刚进化，就被一头猛虎狂追十里地！ 叶芜冲进一座大山脚下，猛虎当场急刹车： “你出来，哥不吃你了！你快出来！” 叶芜抖着两片花瓣冷笑：“你当老娘大学白念的？你个糟老头子坏得很！” 直到老虎扭头就跑，叶芜一回头，却见山脚碎石堆里，赫然卡着一只蓬头垢面的猴子！ 叶芜：“？？？” 等等，这山叫五行山，这猴子 是齐天大圣孙悟空？！ 为了在西游活下去，叶芜开启了疯狂投喂模式。 至此西行路上，画风彻底崩坏！ 遇到大妖作祟： “大圣让开！我吃了它！！” 原以为拿的是【西行养老剧本】，直到取经路彻底被她干崩了 至于紧箍咒，似乎换了一种更令人绝望的方式戴在了所有人头上。 “来了来了！他又开始了！！” 只见唐僧整了整袈裟开始日常开麦： “悟空啊，你走慢些，步子迈大了容易扯着裤衩，且脚下轻点，踩着路边搬家的蚂蚁多造孽啊” “阿芜啊，女孩子家家莫要动不动就喊‘我吃了它’，妖精也是有爹娘的，吃了不卫生还容易闹肚子，来，为师给你念上三遍多宝心经净净口舌……。” “八戒啊，你肚皮抖得为师眼晕，少吃半块烧饼全当积德......”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obfb59bed635bee8e60d7ffe5d25d1c92~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=DhsifH76lSyYry5WhK0MwANtEbA%3D",
         "url": "https://fanqienovel.com/page/7705641300174851096"
       },
       {
         "title": "误入欢乐颂，怪她呼吸都在赚钱咯",
         "author": "落生辉",
-        "reads": "7.8万",
+        "reads": "8.8万",
         "intro": "谢蔷薇重生在了大学毕业的前三个月，很幸运，上辈子赚的钱和买的房都变成了她银行卡里的余额；更幸运的是，她是真的连呼吸都在赚钱，每呼吸一次就是一块钱的那种！误入欢乐颂，谢蔷薇觉得，她可能是这部剧里所有男人的公敌了～～～",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o68fa988f1843ef40ed0e014726214aad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=A4eA9usCD1390sT4xIEavGCihCA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o68fa988f1843ef40ed0e014726214aad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=4mb6bLdNs20Up8obNMtZpKZBQhU%3D",
         "url": "https://fanqienovel.com/page/7702756425738488856"
-      },
-      {
-        "title": "神雕：穿成穆念慈，改写杨过命运",
-        "author": "柳檀",
-        "reads": "7.5万",
-        "intro": "【过芙！】 一朝穿越，她成了穆念慈。 原著里，她长年相思、贫苦、心伤，积郁成疾病逝，儿子杨过十一岁便沦为孤儿，受尽世间苦楚，半生坎坷。 而这一世，她护好幼年杨过，避开所有悲剧陷阱。 觉醒系统，教他习武，予他温暖，不让他流落破窑，不叫他尝尽人间冷眼。 乱世烽烟将至，她要亲手改写母子二人的命运，护杨过平安长大！ 郭靖：蓉儿，这是我的康弟PorMax至尊侠义版！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc2652c1ba9d7baafa0205e8a389a5167~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=IPngpZJ6vo6vApTu6do9gRNezsM%3D",
-        "url": "https://fanqienovel.com/page/7692486439350586430"
-      },
-      {
-        "title": "综影视：过好自己的人生",
-        "author": "花开又有时",
-        "reads": "7.4万",
-        "intro": "沪市普通打工人白苏，在新开的大型仓储会员店内遇上高层货架意外倒塌，为救人不幸被砸中身亡。因救人功德，她被快穿局影视部特招为任务者，专属随身空间复刻了整座商超，生鲜百货一应俱全，货品每月自动补满。带着满仓物资穿梭各个影视世界，她替原主完成遗愿，在不同人生里稳扎稳打，把日子过得风生水起。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8fe692b3525d457cbb43f6aba5821aeb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=LMKcu3lZFrt4HhjmFPKy%2FgQicgI%3D",
-        "url": "https://fanqienovel.com/page/7671026616268508185"
       },
       {
         "title": "穿成宜修女儿，我把宫斗玩成团宠",
         "author": "花生是只猫呀",
-        "reads": "7.1万",
-        "intro": "所有人都觉得四贝勒府的小格格是个福星。 满月抓住康熙绦带，引得圣心大悦赏赐如山。 周岁抓周抱牛角弓，被赞文武双全满堂喝彩。 逢人就笑、见谁都亲、哭起来还能搅黄阴谋。 京城贵妇圈公认：这孩子，旺家 （阿璃内心：你们知道我多努力吗？？？） 白天要扮演人畜无害的软萌奶团子，在皇祖父膝上撒娇薅赏赐。 晚上还要躲在被窝里激活空间灵泉，给全家偷偷开小灶强身健体。 表面“咿呀咿呀”连话都说不利索。 实际把甄嬛传全员命运线背得滚瓜烂熟，暗中排兵布阵。 有人想送姨母进府截胡？安排姨母嫁给江南首富，顺便给渣爹送个钱袋子。 有人想害我哥弘晖？灵泉养体、日日看护，谁伸手剁谁的。 四爷觉得自己娶了贤妻得了福女，一家和美前途无量。 阿璃：（微笑） 你最好一直这么想。 因为你但凡敢走原剧情那条路……哼哼你闺女我，可是修过仙的。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0a383e5a33d53419e6afc8418c4797c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=2cNI6QF4cn9f9Jv86RX2vuhi8aw%3D",
+        "reads": "7.9万",
+        "intro": "（女性互助+群像+非传统宫斗） 所有人都觉得四贝勒府的小格格是个福星。 满月抓住康熙绦带，引得圣心大悦赏赐如山。 周岁抓周抱牛角弓，被赞文武双全满堂喝彩。 逢人就笑、见谁都亲、哭起来还能搅黄阴谋。 京城贵妇圈公认：这孩子，旺家 （阿璃内心：你们知道我多努力吗？？？） 白天要扮演人畜无害的软萌奶团子，在皇祖父膝上撒娇薅赏赐。 晚上还要躲在被窝里激活空间灵泉，给全家偷偷开小灶强身健体。 表面“咿呀咿呀”连话都说不利索。 实际把甄嬛传全员命运线背得滚瓜烂熟，暗中排兵布阵。 有人想送姨母进府截胡？安排姨母嫁给江南首富，顺便给渣爹送个钱袋子。 有人想害我哥弘晖？灵泉养体、日日看护，谁伸手剁谁的。 四爷觉得自己娶了贤妻得了福女，一家和美前途无量。 阿璃：（微笑） 你最好一直这么想。 因为你但凡敢走原剧情那条路……哼哼你闺女我，可是修过仙的。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0a383e5a33d53419e6afc8418c4797c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=vrdblTPCw4r%2FB70DqKjwrNXIywA%3D",
         "url": "https://fanqienovel.com/page/7696540001386892313"
       },
       {
-        "title": "综影视：画入尘缘",
-        "author": "点滴乱入",
-        "reads": "5.8万",
-        "intro": "轻轻是神界流入仙界的一幅美人图，受众仙追捧抢夺。紫宸帝君和魔尊因此画大打出手，一着不慎，美人图落入轮回。 【有的有cp，有的没有，有的一见钟情，有的慢慢上心，女主性格会因为原世界人物影响，也有的是原创人物。】 主打甄嬛传，如懿传 第一个世界：夏冬春(完) 第二个世界：陈婉茵",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6d230df321b7f632563ad1bd81a205d5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=wcIVXypc40DbvRV9AmdC2b2RPoQ%3D",
-        "url": "https://fanqienovel.com/page/7691481892385721369"
+        "title": "综影视：过好自己的人生",
+        "author": "花开又有时",
+        "reads": "8万",
+        "intro": "沪市普通打工人白苏，在新开的大型仓储会员店内遇上高层货架意外倒塌，为救人不幸被砸中身亡。因救人功德，她被快穿局影视部特招为任务者，专属随身空间复刻了整座商超，生鲜百货一应俱全，货品每月自动补满。带着满仓物资穿梭各个影视世界，她替原主完成遗愿，在不同人生里稳扎稳打，把日子过得风生水起。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8fe692b3525d457cbb43f6aba5821aeb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=OnT7dHZUDrynRysbfI75%2FzfSR%2Fw%3D",
+        "url": "https://fanqienovel.com/page/7671026616268508185"
+      },
+      {
+        "title": "神雕：穿成穆念慈，改写杨过命运",
+        "author": "柳檀",
+        "reads": "8.5万",
+        "intro": "【过芙！】 一朝穿越，她成了穆念慈。 原著里，她长年相思、贫苦、心伤，积郁成疾病逝，儿子杨过十一岁便沦为孤儿，受尽世间苦楚，半生坎坷。 而这一世，她护好幼年杨过，避开所有悲剧陷阱。 觉醒系统，教他习武，予他温暖，不让他流落破窑，不叫他尝尽人间冷眼。 乱世烽烟将至，她要亲手改写母子二人的命运，护杨过平安长大！ 郭靖：蓉儿，这是我的康弟PorMax至尊侠义版！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc2652c1ba9d7baafa0205e8a389a5167~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=gXp3EP9V5SKQuS%2BBT7X01H0S434%3D",
+        "url": "https://fanqienovel.com/page/7692486439350586430"
       },
       {
         "title": "综影视：今天也在变强",
         "author": "喜欢橘猫的善哉善哉",
-        "reads": "5.3万",
+        "reads": "6.6万",
         "intro": "综影视穿越文，会有部分动漫世界，无CP，女主专注于变强，但可能会有单箭头，微恶女，不择手段，介意勿入。（不喜欢快跑，自己点叉，慢走不送！不用特意告诉我！！！） 第一个世界：叶罗丽——月亮永远高悬于天 第二个世界：三生——主宰天地 第三个世界：……（待续）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8ecdf89fd5752443bbc7d23817a1a998~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=jQgEOtVCvjy1jR%2F6m2pJVBDFnRM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8ecdf89fd5752443bbc7d23817a1a998~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=11aEDJMy3dxNa9a41Qz5fdm%2F%2BaE%3D",
         "url": "https://fanqienovel.com/page/7654843326360734745"
       },
       {
         "title": "守夜人？猫不干，人干！",
         "author": "月白烟轻",
-        "reads": "5.1万",
+        "reads": "5.8万",
         "intro": "【综漫类型，涉及其他动漫能力，主斩神剧情，cp071+前期猫猫+后期守夜人编外人员+系统抽卡+HE】 人至少不能，不应该...才18岁就寄了吧？ 明月晚看着自己的毛茸茸的身体...哪个天杀的高空抛物？ 好消息她又活过来了。 坏消息她不是人了！ 重来一次不做人了居然会有金手指了！果然是穿越or重生者必备啊。 这东西明月晚十分之一百的满意。 好消息：系统可以抽卡，还是自己前世看过的那些动漫的能力。 坏消息：自己需要跟在男主身边打卡名场面and日常。 但...系统你一开始没跟我说你对剧情一无所知啊啊，男主是哪个？ 你说是那个cos盲僧的那个？ 是不是有点太男主了？ 为了拥有自担的能力，明月晚在看到那个“盲僧”的时候就碰瓷了上去。 咪不管，咪就要人养。 不过，希望男主不是什么美强惨吧，不然我觉得我以后的生活也是水深火热啊！ 【女主不知道斩神剧情，没看过，但套路还是知道的】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1f7e55e08cdb7a73276d7566fed9d313~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=GvQvtV6jka1rMZx3l1LAqBDXAt4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1f7e55e08cdb7a73276d7566fed9d313~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=xU5dHufHTxzOs2F7GFU%2FuEa8tds%3D",
         "url": "https://fanqienovel.com/page/7697278765289720856"
       },
       {
-        "title": "HP：马尔福先生婚后不太矜持",
-        "author": "宣乘多",
-        "reads": "5万",
-        "intro": "（妈呀，开分了！希望一路涨涨涨！） 一场联姻，艾琳娜·维尔如愿嫁给了学生时代的暗恋对象。 德拉科·马尔福，斯莱特林出了名的傲慢少爷，铂金色头发，灰蓝色眼睛，生得漂亮，却长了一张不饶人的嘴。 艾琳娜是个安静乖巧的拉文克劳，平日埋头画画，私底下却偷偷画了整整几本以德拉科为原型的限制级画册。 掐腰、抵墙、咬颈、低声说些不正经的话…… 那位不可一世的马尔福少爷，简直从头到脚都长在她的XP上。 她真的很想被那双漂亮的灰眼睛居高临下地盯着，听他用那副刻薄腔调，骂自己一句... ———— 战争结束五年后，昔日张扬跋扈的少年，已成了举止优雅、温和有礼的马尔福家主。 婚后，德拉科待她体贴周到，连亲吻都克制得过分，生怕冒犯了她。 艾琳娜很苦恼。 坏端端的丈夫怎么突然好起来了... 终于有一天，她忍着羞，主动凑到德拉科面前。 “亲爱的，你其实不用对我这么客气。” “偶尔凶一点……也没关系。” 德拉科看她的眼神渐渐变了。 ———— 德拉科暗恋艾琳娜多年。 他一直以为她喜欢温柔守礼的男人，生怕自己从前那副恶劣脾气吓坏她，婚后连亲吻都克制得辛苦。 直到他看见妻子那些不堪入目的画稿。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob2291918ec008a22d17b7abb38ba245b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=ArPQ4Zh925ZjhyX3U8QLt%2FzwZWI%3D",
-        "url": "https://fanqienovel.com/page/7701674825445542974"
+        "title": "综影视：画入尘缘",
+        "author": "点滴乱入",
+        "reads": "5.7万",
+        "intro": "轻轻是神界流入仙界的一幅美人图，受众仙追捧抢夺。紫宸帝君和魔尊因此画大打出手，一着不慎，美人图落入轮回。 【有的有cp，有的没有，有的一见钟情，有的慢慢上心，女主性格会因为原世界人物影响，也有的是原创人物。】 主打甄嬛传，如懿传 第一个世界：夏冬春(完) 第二个世界：陈婉茵",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6d230df321b7f632563ad1bd81a205d5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=Z7x%2F94xNllUbDUE082nkdOlL0cA%3D",
+        "url": "https://fanqienovel.com/page/7691481892385721369"
       },
       {
         "title": "现在就出发3：到底谁在暧昧啊",
         "author": "旺仔牛奶糖Ya",
-        "reads": "4.9万",
+        "reads": "5.1万",
         "intro": "“欢迎来到《现在就出发3》。修罗场请按1，嗑糖请按2，按3收听沈诗吟对前男友的真心话。” 沈诗吟面无表情地按下0：“转人工，谢谢。” PS：全员暧昧向 轻松向 私设如山 切勿上升真人",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob87d853de8d77d3458b17296bba6d6f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=FN8Z9zghJ4APwR7dKWlTKMHxrYs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob87d853de8d77d3458b17296bba6d6f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=oq8i99VCWihQxd5Qet3Yt73ehFs%3D",
         "url": "https://fanqienovel.com/page/7648589526385822744"
       },
       {
         "title": "综影视：男女主为我沉沦",
         "author": "苏度超标",
-        "reads": "4.5万",
+        "reads": "4.7万",
         "intro": "世界一：兰香如故 原创女配×单箭头万人迷（金手指：观气运） 穿成女配，安分守己从不是她的义务，她偏要汲汲营营，攀权逐利。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o353fa01ce23255f4411fffab6532070f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=rE3lZ9DDDiYcVxcreRwSLhLz0iA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o353fa01ce23255f4411fffab6532070f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=QVAbpnJDKUsHiAwRWwbxFS5ufos%3D",
         "url": "https://fanqienovel.com/page/7692416296125729816"
       },
       {
-        "title": "综影视白莲净世",
-        "author": "三人未书",
+        "title": "HP：马尔福先生婚后不太矜持",
+        "author": "宣乘多",
         "reads": "4万",
-        "intro": "［女强爽文，cp不固定］ 洪荒伊始，混沌之初。 盘古开天地，混沌青莲化作众多莲台灵宝。 唯独只有一朵净世白莲觉醒灵智，化形而出。有幸拜得太清为师，得混沌珠。 凭借混沌珠到三千小世界赚取功德气运，最终成圣。万法不侵，万世不灭。 号莲宸道君。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc46bd547515215d94aa3eee86f80a8d2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=tBm8D9Dpph5Vuojb%2F7kF1IKEkCg%3D",
-        "url": "https://fanqienovel.com/page/7619203571396906009"
-      },
-      {
-        "title": "快穿：小吉恋爱记",
-        "author": "清淡无味",
-        "reads": "3.9万",
-        "intro": "退休大佬在快穿局恋爱生子组执行任务。 1、四合院+盗笔世界秦小吉 2、星际兽世女哨兵牛小吉 3、甄嬛传宫女完颜小吉 4、",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb512d89e4e346ec7b0733434c70b4b9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=2pVAIZJcKOGSeM6OkVxry2F21V0%3D",
-        "url": "https://fanqienovel.com/page/7702991140277996606"
+        "intro": "（妈呀，开分了！希望一路涨涨涨！） 一场联姻，艾琳娜·维尔如愿嫁给了学生时代的暗恋对象。 德拉科·马尔福，斯莱特林出了名的傲慢少爷，铂金色头发，灰蓝色眼睛，生得漂亮，却长了一张不饶人的嘴。 艾琳娜是个安静乖巧的拉文克劳，平日埋头画画，私底下却偷偷画了整整几本以德拉科为原型的限制级画册。 掐腰、抵墙、咬颈、低声说些不正经的话…… 那位不可一世的马尔福少爷，简直从头到脚都长在她的XP上。 她真的很想被那双漂亮的灰眼睛居高临下地盯着，听他用那副刻薄腔调，骂自己一句... ———— 战争结束五年后，昔日张扬跋扈的少年，已成了举止优雅、温和有礼的马尔福家主。 婚后，德拉科待她体贴周到，连亲吻都克制得过分，生怕冒犯了她。 艾琳娜很苦恼。 坏端端的丈夫怎么突然好起来了... 终于有一天，她忍着羞，主动凑到德拉科面前。 “亲爱的，你其实不用对我这么客气。” “偶尔凶一点……也没关系。” 德拉科看她的眼神渐渐变了。 ———— 德拉科暗恋艾琳娜多年。 他一直以为她喜欢温柔守礼的男人，生怕自己从前那副恶劣脾气吓坏她，婚后连亲吻都克制得辛苦。 直到他看见妻子那些不堪入目的画稿。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob2291918ec008a22d17b7abb38ba245b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=2rj6jLws5BhO4%2FHgoj9Yo3tZ7ws%3D",
+        "url": "https://fanqienovel.com/page/7701674825445542974"
       },
       {
         "title": "综影视：菟丝花她娇软又勾人",
         "author": "呐呐不语",
-        "reads": "3.9万",
+        "reads": "4.3万",
         "intro": "（影视剧同人+娇妻文学+玛丽苏+甜宠） 一觉醒来，百年成精的菟丝子成了两脚兽，常年依附的大树没有了，取而代之的是要她自食其力，这严重违背了菟丝子的天性，既然大树不见了，那就再找一颗，眼前这人就不错，嘿两脚兽你愿意养我吗？ 里面涉及的一些电视剧可能比较老，主打一个自割腿肉，不喜勿入，不喜勿喷。 士兵突击系列：高城，袁朗，铁路，师长 新蜀山剑侠：绿袍 楚留香传奇：无花 德国系列如有：耶格尔，大帝（因题材问题，这些可能是取人设，内容同人） HP：斯内普，里德尔，卢修斯 暗黑荣耀：河道英 无间道：杨锦荣，倪永孝 木乃伊：伊莫顿 我的人间烟火：孟宴臣 海的尽头是草原：那木汗 绝对零度：冈崎直树 一吻定情：入江直树 暂时先这些上面的都会写，但是出现的时间不是按排行来定（里面有些男主不全是好人，也有非C，主打一个看过就忘，如果介意勿入）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o74b88359988c779f9cc9a7b31ce4b21b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=QNGDJW9GA7IcgoSQP%2FZrC5Rzdjk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o74b88359988c779f9cc9a7b31ce4b21b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=9%2FKWvwKFtaPA1Lsz8WdXWGzbMDs%3D",
         "url": "https://fanqienovel.com/page/7703050503772458046"
+      },
+      {
+        "title": "快穿：小吉恋爱记",
+        "author": "清淡无味",
+        "reads": "4.2万",
+        "intro": "退休大佬在快穿局恋爱生子组执行任务。 1、四合院+盗笔世界秦小吉 2、星际兽世女哨兵牛小吉 3、甄嬛传宫女完颜小吉 4、",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb512d89e4e346ec7b0733434c70b4b9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=SyJYhm7HJmmGuS1CasSSjBq1GR8%3D",
+        "url": "https://fanqienovel.com/page/7702991140277996606"
       },
       {
         "title": "安陵容重生之步步高升",
         "author": "靠北辣",
-        "reads": "3.9万",
+        "reads": "4.2万",
         "intro": "安陵容从没想明白过，自己为什么在遇到甄嬛那一刻就变得不像自己。 原本一开始，她的目的只是进宫好让父亲对娘亲好一点，只是想走出松阳这个小小县城，为娘亲撑起一把伞，离父亲远一点、再远一点。 可是从什么时候开始，她越来越想不起娘亲的脸，只记得那些苦，忘不掉、咽不下。 假如上天再给她一次机会，她绝不会吞下那枚苦杏仁。 她会在浣碧第一次阴阳怪气的时候，狠狠甩她一巴掌。 会在甄嬛当着她的面，和皇帝靠在一起取笑她的时候，告诉她自己不比她差。 更会在祺贵人举报滴血验亲那天，站在满宫嫔妃面前轻描淡写地说出那句： “果郡王的清凉台也在甘露寺附近呢。” 重来一次，她只有两个愿望。 一、让那些看不起她的人都去死！ 二、她不要再做被人当成歌姬逗趣的鹂妃，她要当皇后，要当一人之下万人之上，谁都不敢不正眼看她的，皇、太、后！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o383b5ba3091ee68d8224f32cc6ee8fe2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=YDc489bP1de9N5zuuvrzoBd4fDY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o383b5ba3091ee68d8224f32cc6ee8fe2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=OEFPwMWbIsfifA%2BsixX8yz1Ql9w%3D",
         "url": "https://fanqienovel.com/page/7681738222866549822"
       },
       {
-        "title": "快穿，另走一程",
-        "author": "只爱番茄",
-        "reads": "3.7万",
-        "intro": "来和我一起快穿吧，这么多长长短短的快穿小世界，总有你感兴趣的。 走得疲乏了，穿越过去就心态平和，悠闲地过完一生； 心情不好了，那过去后对敌人就是秋风扫落叶般无情、、、",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2629b7f6d9752b59578fa55aa72b8015~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=kUlystuBL4WGYs5Q9wE9fCvWDgQ%3D",
-        "url": "https://fanqienovel.com/page/7694482124644027416"
-      },
-      {
-        "title": "综影视：玥灼",
-        "author": "雪中繁花",
-        "reads": "3.7万",
-        "intro": "【一见钟情+甜宠+固定cp+私设+OOC】 玥灼是洪荒世界形成伊始就存在的蕴灵木，万木始祖，可号令万木。 为了救道侣帝瑄，玥灼带着帝瑄仅剩的一缕神魂，到三千世界修复神魂、积累功德。 {有分卷} 暗河传：cp苏昌河（完） 欢乐颂：邱莹莹（ing） 暗河传：cp苏暮雨 逐玉：cp齐旻 星汉灿烂：cp袁慎 星汉灿烂：cp凌不疑 知否：墨兰 知否：如兰 我的人间烟火：原创女主 欢乐颂：邱莹莹 何以笙箫默：cp何以琛 云之羽：cp宫尚角 又见一帘幽梦：绿萍 香蜜沉沉烬如霜：cp润玉 韩廷 孟宴臣 柏麟 …… 世界不一定按顺序写，有想看的世界可提议",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o688ab2d98563472b4551ca86d491fafe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=JO0RbeV16T2VMa9M4mJcZhK86nk%3D",
-        "url": "https://fanqienovel.com/page/7665643909225122840"
+        "title": "综影视白莲净世",
+        "author": "三人未书",
+        "reads": "3.8万",
+        "intro": "［女强爽文，cp不固定］ 洪荒伊始，混沌之初。 盘古开天地，混沌青莲化作众多莲台灵宝。 唯独只有一朵净世白莲觉醒灵智，化形而出。有幸拜得太清为师，得混沌珠。 凭借混沌珠到三千小世界赚取功德气运，最终成圣。万法不侵，万世不灭。 号莲宸道君。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc46bd547515215d94aa3eee86f80a8d2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=gFPNEcTlfQ7xXKxXnO8lGeO2kc0%3D",
+        "url": "https://fanqienovel.com/page/7619203571396906009"
       },
       {
         "title": "小燕子重生只做皇后，专心宫斗！",
         "author": "葫芦娃儿",
-        "reads": "3.6万",
-        "intro": "上一世永琪去大理和小燕子成婚后没多久，皇家子弟的性子便暴露无遗。 他不习惯没有皇权的日子，不习惯粗茶淡饭的日子，更不习惯……身边只有小燕子一个女人的日子。 直到小燕子死前，才发现永琪隐瞒了几十年的秘密！ 就在小燕子弥留之际，耳边忽然传来一阵声音。 “若是给你重新选择的机会，你还会选爱情吗？” “不，爱情是靠不住的，握的住的权利才是真！” “若是给我重新选择的机会，我也想做知书达理的女子，宁愿飞上枝头做皇后，也不要自由，自由的代价太大，我不愿再承受。” 没有爱情，有钱有权也是好的！ 重生后，小燕子遇到了从二十一世纪穿越而来的《还珠格格》影迷，赵令仪。 二人联手，扮猪吃虎，专心宫斗！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46a4d26ec8bd2426c84ccc30bca2b415~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=MtPd5dISklvAXmLbfiFD9R9efLc%3D",
+        "reads": "3.8万",
+        "intro": "（评分刚出，后面会涨，大家放心看～） 上一世永琪去大理和小燕子成婚后没多久，皇家子弟的性子便暴露无遗。 他不习惯没有皇权的日子，不习惯粗茶淡饭的日子，更不习惯……身边只有小燕子一个女人的日子。 直到小燕子死前，才发现永琪隐瞒了几十年的秘密！ 就在小燕子弥留之际，耳边忽然传来一阵声音。 “若是给你重新选择的机会，你还会选爱情吗？” “不，爱情是靠不住的，握的住的权利才是真！” “若是给我重新选择的机会，我也想做知书达理的女子，宁愿飞上枝头做皇后，也不要自由，自由的代价太大，我不愿再承受。” 没有爱情，有钱有权也是好的！ 重生后，小燕子遇到了从二十一世纪穿越而来的《还珠格格》影迷，赵令仪。 二人联手，扮猪吃虎，专心宫斗！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46a4d26ec8bd2426c84ccc30bca2b415~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=7Itgi7SbMr78QpGGgGJRk4SGOw8%3D",
         "url": "https://fanqienovel.com/page/7694909284521364505"
+      },
+      {
+        "title": "综影视：玥灼",
+        "author": "雪中繁花",
+        "reads": "3.5万",
+        "intro": "【一见钟情+甜宠+固定cp+私设+OOC】 玥灼是洪荒世界形成伊始就存在的蕴灵木，万木始祖，可号令万木。 为了救道侣帝瑄，玥灼带着帝瑄仅剩的一缕神魂，到三千世界修复神魂、积累功德。 {有分卷} 暗河传：cp苏昌河（完） 欢乐颂：邱莹莹（ing） 暗河传：cp苏暮雨 逐玉：cp齐旻 星汉灿烂：cp袁慎 星汉灿烂：cp凌不疑 知否：墨兰 知否：如兰 我的人间烟火：原创女主 欢乐颂：邱莹莹 何以笙箫默：cp何以琛 云之羽：cp宫尚角 又见一帘幽梦：绿萍 香蜜沉沉烬如霜：cp润玉 韩廷 孟宴臣 柏麟 …… 世界不一定按顺序写，有想看的世界可提议",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o688ab2d98563472b4551ca86d491fafe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=LA7T8hljd1DPRrFHncNdOep%2BoCw%3D",
+        "url": "https://fanqienovel.com/page/7665643909225122840"
+      },
+      {
+        "title": "裸婚时代：童佳倩重回结婚前",
+        "author": "旎妮Niny",
+        "reads": "3.6万",
+        "intro": "「联动蜗居」童佳倩上辈子最后悔的事，就是信了刘易阳那句“我养你”。 伺候公婆、照顾奶奶、拉扯孩子，把自己熬成了黄脸婆。结果男人有钱就变坏，把她当保姆使唤。 一睁眼，她回到了订婚饭局上。 婆婆正吹着拆迁的牛，刘易阳推她胳膊：“佳倩，你赶紧说句话啊。” 童佳倩站起来，拿起包。 “这婚，不结了。” 满桌人傻了眼。 重来一世，她不想再做谁的贤妻良母。房子、车子、体面，她都要。至于刘易阳—— 让他自己慢慢裸婚去吧。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3723bbc899c502f209eba149c7cb526b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=dtSVnAaIViQCeVpLAS3pT0sg%2FJI%3D",
+        "url": "https://fanqienovel.com/page/7694238266983189529"
       }
     ]
   },
@@ -237,231 +227,221 @@
     {
       "name": "女频衍生",
       "trend": {
-        "new_count": 3,
-        "dropped_count": 3,
+        "new_count": 1,
+        "dropped_count": 1,
         "new_books": [
-          "综影视：男女主为我沉沦",
-          "综影视：菟丝花她娇软又勾人",
-          "小燕子重生只做皇后，专心宫斗！"
+          "裸婚时代：童佳倩重回结婚前"
         ],
         "dropped_books": [
           {
-            "title": "我居然穿进了小欢喜！",
-            "intro": "[治愈温暖小太阳VS面冷心热小傲娇] 春风中学？书香雅苑？ 沈望舒盯着这俩词陷入了沉思，她好像是穿进那个没看过的热播剧，小欢喜了？ 好不容易高考完，现在又重回到了高三，她可太难了！ 幸好开局就遇到了主"
-          },
-          {
-            "title": "综影视：意外频出，但功德不断",
-            "intro": "〔原创女主+无固定CP+性格随机〕 谁说异族不能修仙的？！不过异族要想修仙，那得用功德来度过雷劫。清珏生于花果山，跟齐天大圣有着相同的境遇，但是同为石不同命啊！ 这不，吞噬倒霉系统后，清珏终于知道怎么"
-          },
-          {
-            "title": "你说霍格沃茨又来一个邓布利多？",
-            "intro": "（评分刚开，后面会涨，作者希望会涨！） 【七部曲原著非影版+神动+圆梦救赎+不拆官配+日常向群像文+慢热非爽文】 1985年万圣节，红头发的小女孩在冰天雪地中出现在纽蒙迦德，歪着头看初代黑魔王：“你觉"
+            "title": "快穿，另走一程",
+            "intro": "来和我一起快穿吧，这么多长长短短的快穿小世界，总有你感兴趣的。 走得疲乏了，穿越过去就心态平和，悠闲地过完一生； 心情不好了，那过去后对敌人就是秋风扫落叶般无情、、、"
           }
         ],
         "top_risers": [
           {
-            "title": "综影视：今天也在变强",
-            "change": "+3"
+            "title": "穿成宜修女儿，我把宫斗玩成团宠",
+            "change": "+2"
           },
           {
-            "title": "误入欢乐颂，怪她呼吸都在赚钱咯",
-            "change": "+1"
+            "title": "综影视：菟丝花她娇软又勾人",
+            "change": "+2"
           },
           {
-            "title": "综影视：画入尘缘",
-            "change": "+1"
+            "title": "小燕子重生只做皇后，专心宫斗！",
+            "change": "+2"
           }
         ],
         "top_fallers": [
           {
-            "title": "HP：马尔福先生婚后不太矜持",
+            "title": "综影视白莲净世",
             "change": "-3"
           },
           {
-            "title": "现在就出发3：到底谁在暧昧啊",
+            "title": "神雕：穿成穆念慈，改写杨过命运",
             "change": "-2"
           },
           {
-            "title": "神雕：穿成穆念慈，改写杨过命运",
-            "change": "-1"
+            "title": "综影视：画入尘缘",
+            "change": "-2"
           }
         ],
         "reads_growth": [
           {
-            "title": "综影视：今天也在变强",
-            "growth": "+1.0万"
-          },
-          {
             "title": "抱对大腿后，我吃成了西游天花板",
-            "growth": "+8000"
+            "growth": "+1.3万"
           },
           {
-            "title": "守夜人？猫不干，人干！",
-            "growth": "+7000"
+            "title": "综影视：今天也在变强",
+            "growth": "+1.3万"
+          },
+          {
+            "title": "误入欢乐颂，怪她呼吸都在赚钱咯",
+            "growth": "+1.0万"
           }
         ],
-        "summary": "新增3本上榜；3本掉出（《我居然穿进了小欢喜！》、《综影视：意外频出，但功德不断》、《你说霍格沃茨又来一个邓布利多？》）；《综影视：今天也在变强》排名上升+3位；《综影视：今天也在变强》阅读量+1.0万。"
+        "summary": "新增1本上榜；1本掉出（《快穿，另走一程》）；《穿成宜修女儿，我把宫斗玩成团宠》排名上升+2位；《抱对大腿后，我吃成了西游天花板》阅读量+1.3万。"
       },
       "books": [
         {
           "title": "王漫妮重生！这世她要做捞女",
           "author": "豆米和安卿",
-          "reads": "28.6万",
+          "reads": "28.1万",
           "intro": "王漫妮重回一世后，她想通了，有现成的钱的为何不赚?何必那么清高拧巴呢，拿到手上的才是真的，所以这世她要做捞女多多捞钱",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4093f25663b52db0233085ba21031b87~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=D%2F6OcZyBmPpEE8VxR%2BTQ09mrUqs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4093f25663b52db0233085ba21031b87~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=5Rt5cdZJNjDXBDFeYNoC7KnzdFM%3D",
           "url": "https://fanqienovel.com/page/7689406731931094078"
         },
         {
           "title": "嫁金钗：穿成韩辽之妻怎么办？",
           "author": "南析安欢",
-          "reads": "16.9万",
+          "reads": "14.5万",
           "intro": "贺沅一睁眼，成了疯批反派韩辽的早死炮灰妻，距离被杀还有十秒钟。 出场即死的炮灰想要活命，怎么办？ 贺沅抄起铜盥，当即给这位反派开了瓢。 想活命？简单。 我打就行了。 从此，韩世子不是在被打就是在被打的路上。 只不过，打他的对象换成了那个唯唯诺诺、上不得台面的炮灰贺氏。 贺沅扭了扭手腕，笑容变态。 与其被别人打，不如换她打。 调教疯批反派，她有的是力气和手段。 … 后来，疯批反派成了贺沅身边的一条狗。 “卿卿，求你疼疼我。” “阿沅，我的妻，别的狗没我听话，只要我一个好吗？” ”阿沅，你已经很久没揍我了，我好难受，我血条厚抗揍，求你用巴掌摸摸我的脸。“",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3d02ef1c13c7bbf436c7722ad95df3a8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=cR6iqQaYP95aXBM98NUIgT1nmjs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3d02ef1c13c7bbf436c7722ad95df3a8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=Yf8tlcNkUdjDHkMTqftAaWyce5M%3D",
           "url": "https://fanqienovel.com/page/7703832685952650265"
         },
         {
           "title": "抱对大腿后，我吃成了西游天花板",
           "author": "不是人间惊鸿客",
-          "reads": "12万",
-          "intro": "【沙雕爆笑+极度护短+甜宠无虐+反套路爽文】 叶芜一朝穿越，穿成了一株平平无奇的路边杂草。 刚进化成一朵娇艳小草，就被一头猛虎狂追十里地！ 叶芜冲进一座大山脚下，猛虎当场急刹车： “妹子你出来，哥不吃你了！里头有比本王恐怖一万倍的大凶之物！” 叶芜抖着两片花瓣冷笑：“你当老娘大学白念的？你个糟老头子坏得很！” 老虎扭头就跑，叶芜一回头，却见山脚碎石堆里，赫然卡着一只蓬头垢面的猴子！ 叶芜：“？？？” 等等，这山叫五行山，这猴子 是齐天大圣孙悟空？！ 为了在西游活下去，叶芜开启了疯狂投喂模式。 待大圣脱困，三界彻底变天了！ 曾经大闹天宫的桀骜美猴王，如今耳朵上永远别着一朵娇滴滴的小粉花。 西行路上，画风彻底崩坏： 遇到千年大妖作祟，叶芜张开花苞咆哮： “大圣让开！我吃了它！！” 唐僧动辄念经CPU，欲施紧箍之刑， 叶芜从猴毛里跳出来叉腰开麦： “唐三藏！大圣救你性命，你念咒背刺？慈悲慈悲，妖怪掏你心窝子的时候你怎么不用大悲咒超度它？！” 唐僧：“……阿弥陀佛，贫僧自闭了。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obfb59bed635bee8e60d7ffe5d25d1c92~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=Sz4gy3iqXm62aPsnx0wuUjEOj34%3D",
+          "reads": "13.3万",
+          "intro": "【沙雕爆笑+极度护短+癫翻西游】 一朝穿越，穿成了一株平平无奇的杂草。 刚进化，就被一头猛虎狂追十里地！ 叶芜冲进一座大山脚下，猛虎当场急刹车： “你出来，哥不吃你了！你快出来！” 叶芜抖着两片花瓣冷笑：“你当老娘大学白念的？你个糟老头子坏得很！” 直到老虎扭头就跑，叶芜一回头，却见山脚碎石堆里，赫然卡着一只蓬头垢面的猴子！ 叶芜：“？？？” 等等，这山叫五行山，这猴子 是齐天大圣孙悟空？！ 为了在西游活下去，叶芜开启了疯狂投喂模式。 至此西行路上，画风彻底崩坏！ 遇到大妖作祟： “大圣让开！我吃了它！！” 原以为拿的是【西行养老剧本】，直到取经路彻底被她干崩了 至于紧箍咒，似乎换了一种更令人绝望的方式戴在了所有人头上。 “来了来了！他又开始了！！” 只见唐僧整了整袈裟开始日常开麦： “悟空啊，你走慢些，步子迈大了容易扯着裤衩，且脚下轻点，踩着路边搬家的蚂蚁多造孽啊” “阿芜啊，女孩子家家莫要动不动就喊‘我吃了它’，妖精也是有爹娘的，吃了不卫生还容易闹肚子，来，为师给你念上三遍多宝心经净净口舌……。” “八戒啊，你肚皮抖得为师眼晕，少吃半块烧饼全当积德......”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obfb59bed635bee8e60d7ffe5d25d1c92~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=DhsifH76lSyYry5WhK0MwANtEbA%3D",
           "url": "https://fanqienovel.com/page/7705641300174851096"
         },
         {
           "title": "误入欢乐颂，怪她呼吸都在赚钱咯",
           "author": "落生辉",
-          "reads": "7.8万",
+          "reads": "8.8万",
           "intro": "谢蔷薇重生在了大学毕业的前三个月，很幸运，上辈子赚的钱和买的房都变成了她银行卡里的余额；更幸运的是，她是真的连呼吸都在赚钱，每呼吸一次就是一块钱的那种！误入欢乐颂，谢蔷薇觉得，她可能是这部剧里所有男人的公敌了～～～",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o68fa988f1843ef40ed0e014726214aad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=A4eA9usCD1390sT4xIEavGCihCA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o68fa988f1843ef40ed0e014726214aad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=4mb6bLdNs20Up8obNMtZpKZBQhU%3D",
           "url": "https://fanqienovel.com/page/7702756425738488856"
-        },
-        {
-          "title": "神雕：穿成穆念慈，改写杨过命运",
-          "author": "柳檀",
-          "reads": "7.5万",
-          "intro": "【过芙！】 一朝穿越，她成了穆念慈。 原著里，她长年相思、贫苦、心伤，积郁成疾病逝，儿子杨过十一岁便沦为孤儿，受尽世间苦楚，半生坎坷。 而这一世，她护好幼年杨过，避开所有悲剧陷阱。 觉醒系统，教他习武，予他温暖，不让他流落破窑，不叫他尝尽人间冷眼。 乱世烽烟将至，她要亲手改写母子二人的命运，护杨过平安长大！ 郭靖：蓉儿，这是我的康弟PorMax至尊侠义版！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc2652c1ba9d7baafa0205e8a389a5167~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=IPngpZJ6vo6vApTu6do9gRNezsM%3D",
-          "url": "https://fanqienovel.com/page/7692486439350586430"
-        },
-        {
-          "title": "综影视：过好自己的人生",
-          "author": "花开又有时",
-          "reads": "7.4万",
-          "intro": "沪市普通打工人白苏，在新开的大型仓储会员店内遇上高层货架意外倒塌，为救人不幸被砸中身亡。因救人功德，她被快穿局影视部特招为任务者，专属随身空间复刻了整座商超，生鲜百货一应俱全，货品每月自动补满。带着满仓物资穿梭各个影视世界，她替原主完成遗愿，在不同人生里稳扎稳打，把日子过得风生水起。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8fe692b3525d457cbb43f6aba5821aeb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=LMKcu3lZFrt4HhjmFPKy%2FgQicgI%3D",
-          "url": "https://fanqienovel.com/page/7671026616268508185"
         },
         {
           "title": "穿成宜修女儿，我把宫斗玩成团宠",
           "author": "花生是只猫呀",
-          "reads": "7.1万",
-          "intro": "所有人都觉得四贝勒府的小格格是个福星。 满月抓住康熙绦带，引得圣心大悦赏赐如山。 周岁抓周抱牛角弓，被赞文武双全满堂喝彩。 逢人就笑、见谁都亲、哭起来还能搅黄阴谋。 京城贵妇圈公认：这孩子，旺家 （阿璃内心：你们知道我多努力吗？？？） 白天要扮演人畜无害的软萌奶团子，在皇祖父膝上撒娇薅赏赐。 晚上还要躲在被窝里激活空间灵泉，给全家偷偷开小灶强身健体。 表面“咿呀咿呀”连话都说不利索。 实际把甄嬛传全员命运线背得滚瓜烂熟，暗中排兵布阵。 有人想送姨母进府截胡？安排姨母嫁给江南首富，顺便给渣爹送个钱袋子。 有人想害我哥弘晖？灵泉养体、日日看护，谁伸手剁谁的。 四爷觉得自己娶了贤妻得了福女，一家和美前途无量。 阿璃：（微笑） 你最好一直这么想。 因为你但凡敢走原剧情那条路……哼哼你闺女我，可是修过仙的。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0a383e5a33d53419e6afc8418c4797c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=2cNI6QF4cn9f9Jv86RX2vuhi8aw%3D",
+          "reads": "7.9万",
+          "intro": "（女性互助+群像+非传统宫斗） 所有人都觉得四贝勒府的小格格是个福星。 满月抓住康熙绦带，引得圣心大悦赏赐如山。 周岁抓周抱牛角弓，被赞文武双全满堂喝彩。 逢人就笑、见谁都亲、哭起来还能搅黄阴谋。 京城贵妇圈公认：这孩子，旺家 （阿璃内心：你们知道我多努力吗？？？） 白天要扮演人畜无害的软萌奶团子，在皇祖父膝上撒娇薅赏赐。 晚上还要躲在被窝里激活空间灵泉，给全家偷偷开小灶强身健体。 表面“咿呀咿呀”连话都说不利索。 实际把甄嬛传全员命运线背得滚瓜烂熟，暗中排兵布阵。 有人想送姨母进府截胡？安排姨母嫁给江南首富，顺便给渣爹送个钱袋子。 有人想害我哥弘晖？灵泉养体、日日看护，谁伸手剁谁的。 四爷觉得自己娶了贤妻得了福女，一家和美前途无量。 阿璃：（微笑） 你最好一直这么想。 因为你但凡敢走原剧情那条路……哼哼你闺女我，可是修过仙的。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0a383e5a33d53419e6afc8418c4797c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=vrdblTPCw4r%2FB70DqKjwrNXIywA%3D",
           "url": "https://fanqienovel.com/page/7696540001386892313"
         },
         {
-          "title": "综影视：画入尘缘",
-          "author": "点滴乱入",
-          "reads": "5.8万",
-          "intro": "轻轻是神界流入仙界的一幅美人图，受众仙追捧抢夺。紫宸帝君和魔尊因此画大打出手，一着不慎，美人图落入轮回。 【有的有cp，有的没有，有的一见钟情，有的慢慢上心，女主性格会因为原世界人物影响，也有的是原创人物。】 主打甄嬛传，如懿传 第一个世界：夏冬春(完) 第二个世界：陈婉茵",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6d230df321b7f632563ad1bd81a205d5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=wcIVXypc40DbvRV9AmdC2b2RPoQ%3D",
-          "url": "https://fanqienovel.com/page/7691481892385721369"
+          "title": "综影视：过好自己的人生",
+          "author": "花开又有时",
+          "reads": "8万",
+          "intro": "沪市普通打工人白苏，在新开的大型仓储会员店内遇上高层货架意外倒塌，为救人不幸被砸中身亡。因救人功德，她被快穿局影视部特招为任务者，专属随身空间复刻了整座商超，生鲜百货一应俱全，货品每月自动补满。带着满仓物资穿梭各个影视世界，她替原主完成遗愿，在不同人生里稳扎稳打，把日子过得风生水起。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8fe692b3525d457cbb43f6aba5821aeb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=OnT7dHZUDrynRysbfI75%2FzfSR%2Fw%3D",
+          "url": "https://fanqienovel.com/page/7671026616268508185"
+        },
+        {
+          "title": "神雕：穿成穆念慈，改写杨过命运",
+          "author": "柳檀",
+          "reads": "8.5万",
+          "intro": "【过芙！】 一朝穿越，她成了穆念慈。 原著里，她长年相思、贫苦、心伤，积郁成疾病逝，儿子杨过十一岁便沦为孤儿，受尽世间苦楚，半生坎坷。 而这一世，她护好幼年杨过，避开所有悲剧陷阱。 觉醒系统，教他习武，予他温暖，不让他流落破窑，不叫他尝尽人间冷眼。 乱世烽烟将至，她要亲手改写母子二人的命运，护杨过平安长大！ 郭靖：蓉儿，这是我的康弟PorMax至尊侠义版！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc2652c1ba9d7baafa0205e8a389a5167~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=gXp3EP9V5SKQuS%2BBT7X01H0S434%3D",
+          "url": "https://fanqienovel.com/page/7692486439350586430"
         },
         {
           "title": "综影视：今天也在变强",
           "author": "喜欢橘猫的善哉善哉",
-          "reads": "5.3万",
+          "reads": "6.6万",
           "intro": "综影视穿越文，会有部分动漫世界，无CP，女主专注于变强，但可能会有单箭头，微恶女，不择手段，介意勿入。（不喜欢快跑，自己点叉，慢走不送！不用特意告诉我！！！） 第一个世界：叶罗丽——月亮永远高悬于天 第二个世界：三生——主宰天地 第三个世界：……（待续）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8ecdf89fd5752443bbc7d23817a1a998~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=jQgEOtVCvjy1jR%2F6m2pJVBDFnRM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8ecdf89fd5752443bbc7d23817a1a998~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=11aEDJMy3dxNa9a41Qz5fdm%2F%2BaE%3D",
           "url": "https://fanqienovel.com/page/7654843326360734745"
         },
         {
           "title": "守夜人？猫不干，人干！",
           "author": "月白烟轻",
-          "reads": "5.1万",
+          "reads": "5.8万",
           "intro": "【综漫类型，涉及其他动漫能力，主斩神剧情，cp071+前期猫猫+后期守夜人编外人员+系统抽卡+HE】 人至少不能，不应该...才18岁就寄了吧？ 明月晚看着自己的毛茸茸的身体...哪个天杀的高空抛物？ 好消息她又活过来了。 坏消息她不是人了！ 重来一次不做人了居然会有金手指了！果然是穿越or重生者必备啊。 这东西明月晚十分之一百的满意。 好消息：系统可以抽卡，还是自己前世看过的那些动漫的能力。 坏消息：自己需要跟在男主身边打卡名场面and日常。 但...系统你一开始没跟我说你对剧情一无所知啊啊，男主是哪个？ 你说是那个cos盲僧的那个？ 是不是有点太男主了？ 为了拥有自担的能力，明月晚在看到那个“盲僧”的时候就碰瓷了上去。 咪不管，咪就要人养。 不过，希望男主不是什么美强惨吧，不然我觉得我以后的生活也是水深火热啊！ 【女主不知道斩神剧情，没看过，但套路还是知道的】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1f7e55e08cdb7a73276d7566fed9d313~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632660&x-signature=GvQvtV6jka1rMZx3l1LAqBDXAt4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1f7e55e08cdb7a73276d7566fed9d313~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=xU5dHufHTxzOs2F7GFU%2FuEa8tds%3D",
           "url": "https://fanqienovel.com/page/7697278765289720856"
         },
         {
-          "title": "HP：马尔福先生婚后不太矜持",
-          "author": "宣乘多",
-          "reads": "5万",
-          "intro": "（妈呀，开分了！希望一路涨涨涨！） 一场联姻，艾琳娜·维尔如愿嫁给了学生时代的暗恋对象。 德拉科·马尔福，斯莱特林出了名的傲慢少爷，铂金色头发，灰蓝色眼睛，生得漂亮，却长了一张不饶人的嘴。 艾琳娜是个安静乖巧的拉文克劳，平日埋头画画，私底下却偷偷画了整整几本以德拉科为原型的限制级画册。 掐腰、抵墙、咬颈、低声说些不正经的话…… 那位不可一世的马尔福少爷，简直从头到脚都长在她的XP上。 她真的很想被那双漂亮的灰眼睛居高临下地盯着，听他用那副刻薄腔调，骂自己一句... ———— 战争结束五年后，昔日张扬跋扈的少年，已成了举止优雅、温和有礼的马尔福家主。 婚后，德拉科待她体贴周到，连亲吻都克制得过分，生怕冒犯了她。 艾琳娜很苦恼。 坏端端的丈夫怎么突然好起来了... 终于有一天，她忍着羞，主动凑到德拉科面前。 “亲爱的，你其实不用对我这么客气。” “偶尔凶一点……也没关系。” 德拉科看她的眼神渐渐变了。 ———— 德拉科暗恋艾琳娜多年。 他一直以为她喜欢温柔守礼的男人，生怕自己从前那副恶劣脾气吓坏她，婚后连亲吻都克制得辛苦。 直到他看见妻子那些不堪入目的画稿。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob2291918ec008a22d17b7abb38ba245b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=ArPQ4Zh925ZjhyX3U8QLt%2FzwZWI%3D",
-          "url": "https://fanqienovel.com/page/7701674825445542974"
+          "title": "综影视：画入尘缘",
+          "author": "点滴乱入",
+          "reads": "5.7万",
+          "intro": "轻轻是神界流入仙界的一幅美人图，受众仙追捧抢夺。紫宸帝君和魔尊因此画大打出手，一着不慎，美人图落入轮回。 【有的有cp，有的没有，有的一见钟情，有的慢慢上心，女主性格会因为原世界人物影响，也有的是原创人物。】 主打甄嬛传，如懿传 第一个世界：夏冬春(完) 第二个世界：陈婉茵",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6d230df321b7f632563ad1bd81a205d5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746446&x-signature=Z7x%2F94xNllUbDUE082nkdOlL0cA%3D",
+          "url": "https://fanqienovel.com/page/7691481892385721369"
         },
         {
           "title": "现在就出发3：到底谁在暧昧啊",
           "author": "旺仔牛奶糖Ya",
-          "reads": "4.9万",
+          "reads": "5.1万",
           "intro": "“欢迎来到《现在就出发3》。修罗场请按1，嗑糖请按2，按3收听沈诗吟对前男友的真心话。” 沈诗吟面无表情地按下0：“转人工，谢谢。” PS：全员暧昧向 轻松向 私设如山 切勿上升真人",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob87d853de8d77d3458b17296bba6d6f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=FN8Z9zghJ4APwR7dKWlTKMHxrYs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob87d853de8d77d3458b17296bba6d6f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=oq8i99VCWihQxd5Qet3Yt73ehFs%3D",
           "url": "https://fanqienovel.com/page/7648589526385822744"
         },
         {
           "title": "综影视：男女主为我沉沦",
           "author": "苏度超标",
-          "reads": "4.5万",
+          "reads": "4.7万",
           "intro": "世界一：兰香如故 原创女配×单箭头万人迷（金手指：观气运） 穿成女配，安分守己从不是她的义务，她偏要汲汲营营，攀权逐利。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o353fa01ce23255f4411fffab6532070f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=rE3lZ9DDDiYcVxcreRwSLhLz0iA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o353fa01ce23255f4411fffab6532070f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=QVAbpnJDKUsHiAwRWwbxFS5ufos%3D",
           "url": "https://fanqienovel.com/page/7692416296125729816"
         },
         {
-          "title": "综影视白莲净世",
-          "author": "三人未书",
+          "title": "HP：马尔福先生婚后不太矜持",
+          "author": "宣乘多",
           "reads": "4万",
-          "intro": "［女强爽文，cp不固定］ 洪荒伊始，混沌之初。 盘古开天地，混沌青莲化作众多莲台灵宝。 唯独只有一朵净世白莲觉醒灵智，化形而出。有幸拜得太清为师，得混沌珠。 凭借混沌珠到三千小世界赚取功德气运，最终成圣。万法不侵，万世不灭。 号莲宸道君。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc46bd547515215d94aa3eee86f80a8d2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=tBm8D9Dpph5Vuojb%2F7kF1IKEkCg%3D",
-          "url": "https://fanqienovel.com/page/7619203571396906009"
-        },
-        {
-          "title": "快穿：小吉恋爱记",
-          "author": "清淡无味",
-          "reads": "3.9万",
-          "intro": "退休大佬在快穿局恋爱生子组执行任务。 1、四合院+盗笔世界秦小吉 2、星际兽世女哨兵牛小吉 3、甄嬛传宫女完颜小吉 4、",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb512d89e4e346ec7b0733434c70b4b9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=2pVAIZJcKOGSeM6OkVxry2F21V0%3D",
-          "url": "https://fanqienovel.com/page/7702991140277996606"
+          "intro": "（妈呀，开分了！希望一路涨涨涨！） 一场联姻，艾琳娜·维尔如愿嫁给了学生时代的暗恋对象。 德拉科·马尔福，斯莱特林出了名的傲慢少爷，铂金色头发，灰蓝色眼睛，生得漂亮，却长了一张不饶人的嘴。 艾琳娜是个安静乖巧的拉文克劳，平日埋头画画，私底下却偷偷画了整整几本以德拉科为原型的限制级画册。 掐腰、抵墙、咬颈、低声说些不正经的话…… 那位不可一世的马尔福少爷，简直从头到脚都长在她的XP上。 她真的很想被那双漂亮的灰眼睛居高临下地盯着，听他用那副刻薄腔调，骂自己一句... ———— 战争结束五年后，昔日张扬跋扈的少年，已成了举止优雅、温和有礼的马尔福家主。 婚后，德拉科待她体贴周到，连亲吻都克制得过分，生怕冒犯了她。 艾琳娜很苦恼。 坏端端的丈夫怎么突然好起来了... 终于有一天，她忍着羞，主动凑到德拉科面前。 “亲爱的，你其实不用对我这么客气。” “偶尔凶一点……也没关系。” 德拉科看她的眼神渐渐变了。 ———— 德拉科暗恋艾琳娜多年。 他一直以为她喜欢温柔守礼的男人，生怕自己从前那副恶劣脾气吓坏她，婚后连亲吻都克制得辛苦。 直到他看见妻子那些不堪入目的画稿。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob2291918ec008a22d17b7abb38ba245b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=2rj6jLws5BhO4%2FHgoj9Yo3tZ7ws%3D",
+          "url": "https://fanqienovel.com/page/7701674825445542974"
         },
         {
           "title": "综影视：菟丝花她娇软又勾人",
           "author": "呐呐不语",
-          "reads": "3.9万",
+          "reads": "4.3万",
           "intro": "（影视剧同人+娇妻文学+玛丽苏+甜宠） 一觉醒来，百年成精的菟丝子成了两脚兽，常年依附的大树没有了，取而代之的是要她自食其力，这严重违背了菟丝子的天性，既然大树不见了，那就再找一颗，眼前这人就不错，嘿两脚兽你愿意养我吗？ 里面涉及的一些电视剧可能比较老，主打一个自割腿肉，不喜勿入，不喜勿喷。 士兵突击系列：高城，袁朗，铁路，师长 新蜀山剑侠：绿袍 楚留香传奇：无花 德国系列如有：耶格尔，大帝（因题材问题，这些可能是取人设，内容同人） HP：斯内普，里德尔，卢修斯 暗黑荣耀：河道英 无间道：杨锦荣，倪永孝 木乃伊：伊莫顿 我的人间烟火：孟宴臣 海的尽头是草原：那木汗 绝对零度：冈崎直树 一吻定情：入江直树 暂时先这些上面的都会写，但是出现的时间不是按排行来定（里面有些男主不全是好人，也有非C，主打一个看过就忘，如果介意勿入）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o74b88359988c779f9cc9a7b31ce4b21b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=QNGDJW9GA7IcgoSQP%2FZrC5Rzdjk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o74b88359988c779f9cc9a7b31ce4b21b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=9%2FKWvwKFtaPA1Lsz8WdXWGzbMDs%3D",
           "url": "https://fanqienovel.com/page/7703050503772458046"
+        },
+        {
+          "title": "快穿：小吉恋爱记",
+          "author": "清淡无味",
+          "reads": "4.2万",
+          "intro": "退休大佬在快穿局恋爱生子组执行任务。 1、四合院+盗笔世界秦小吉 2、星际兽世女哨兵牛小吉 3、甄嬛传宫女完颜小吉 4、",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocb512d89e4e346ec7b0733434c70b4b9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=SyJYhm7HJmmGuS1CasSSjBq1GR8%3D",
+          "url": "https://fanqienovel.com/page/7702991140277996606"
         },
         {
           "title": "安陵容重生之步步高升",
           "author": "靠北辣",
-          "reads": "3.9万",
+          "reads": "4.2万",
           "intro": "安陵容从没想明白过，自己为什么在遇到甄嬛那一刻就变得不像自己。 原本一开始，她的目的只是进宫好让父亲对娘亲好一点，只是想走出松阳这个小小县城，为娘亲撑起一把伞，离父亲远一点、再远一点。 可是从什么时候开始，她越来越想不起娘亲的脸，只记得那些苦，忘不掉、咽不下。 假如上天再给她一次机会，她绝不会吞下那枚苦杏仁。 她会在浣碧第一次阴阳怪气的时候，狠狠甩她一巴掌。 会在甄嬛当着她的面，和皇帝靠在一起取笑她的时候，告诉她自己不比她差。 更会在祺贵人举报滴血验亲那天，站在满宫嫔妃面前轻描淡写地说出那句： “果郡王的清凉台也在甘露寺附近呢。” 重来一次，她只有两个愿望。 一、让那些看不起她的人都去死！ 二、她不要再做被人当成歌姬逗趣的鹂妃，她要当皇后，要当一人之下万人之上，谁都不敢不正眼看她的，皇、太、后！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o383b5ba3091ee68d8224f32cc6ee8fe2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=YDc489bP1de9N5zuuvrzoBd4fDY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o383b5ba3091ee68d8224f32cc6ee8fe2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=OEFPwMWbIsfifA%2BsixX8yz1Ql9w%3D",
           "url": "https://fanqienovel.com/page/7681738222866549822"
         },
         {
-          "title": "快穿，另走一程",
-          "author": "只爱番茄",
-          "reads": "3.7万",
-          "intro": "来和我一起快穿吧，这么多长长短短的快穿小世界，总有你感兴趣的。 走得疲乏了，穿越过去就心态平和，悠闲地过完一生； 心情不好了，那过去后对敌人就是秋风扫落叶般无情、、、",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2629b7f6d9752b59578fa55aa72b8015~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=kUlystuBL4WGYs5Q9wE9fCvWDgQ%3D",
-          "url": "https://fanqienovel.com/page/7694482124644027416"
-        },
-        {
-          "title": "综影视：玥灼",
-          "author": "雪中繁花",
-          "reads": "3.7万",
-          "intro": "【一见钟情+甜宠+固定cp+私设+OOC】 玥灼是洪荒世界形成伊始就存在的蕴灵木，万木始祖，可号令万木。 为了救道侣帝瑄，玥灼带着帝瑄仅剩的一缕神魂，到三千世界修复神魂、积累功德。 {有分卷} 暗河传：cp苏昌河（完） 欢乐颂：邱莹莹（ing） 暗河传：cp苏暮雨 逐玉：cp齐旻 星汉灿烂：cp袁慎 星汉灿烂：cp凌不疑 知否：墨兰 知否：如兰 我的人间烟火：原创女主 欢乐颂：邱莹莹 何以笙箫默：cp何以琛 云之羽：cp宫尚角 又见一帘幽梦：绿萍 香蜜沉沉烬如霜：cp润玉 韩廷 孟宴臣 柏麟 …… 世界不一定按顺序写，有想看的世界可提议",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o688ab2d98563472b4551ca86d491fafe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=JO0RbeV16T2VMa9M4mJcZhK86nk%3D",
-          "url": "https://fanqienovel.com/page/7665643909225122840"
+          "title": "综影视白莲净世",
+          "author": "三人未书",
+          "reads": "3.8万",
+          "intro": "［女强爽文，cp不固定］ 洪荒伊始，混沌之初。 盘古开天地，混沌青莲化作众多莲台灵宝。 唯独只有一朵净世白莲觉醒灵智，化形而出。有幸拜得太清为师，得混沌珠。 凭借混沌珠到三千小世界赚取功德气运，最终成圣。万法不侵，万世不灭。 号莲宸道君。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc46bd547515215d94aa3eee86f80a8d2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=gFPNEcTlfQ7xXKxXnO8lGeO2kc0%3D",
+          "url": "https://fanqienovel.com/page/7619203571396906009"
         },
         {
           "title": "小燕子重生只做皇后，专心宫斗！",
           "author": "葫芦娃儿",
-          "reads": "3.6万",
-          "intro": "上一世永琪去大理和小燕子成婚后没多久，皇家子弟的性子便暴露无遗。 他不习惯没有皇权的日子，不习惯粗茶淡饭的日子，更不习惯……身边只有小燕子一个女人的日子。 直到小燕子死前，才发现永琪隐瞒了几十年的秘密！ 就在小燕子弥留之际，耳边忽然传来一阵声音。 “若是给你重新选择的机会，你还会选爱情吗？” “不，爱情是靠不住的，握的住的权利才是真！” “若是给我重新选择的机会，我也想做知书达理的女子，宁愿飞上枝头做皇后，也不要自由，自由的代价太大，我不愿再承受。” 没有爱情，有钱有权也是好的！ 重生后，小燕子遇到了从二十一世纪穿越而来的《还珠格格》影迷，赵令仪。 二人联手，扮猪吃虎，专心宫斗！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46a4d26ec8bd2426c84ccc30bca2b415~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796632663&x-signature=MtPd5dISklvAXmLbfiFD9R9efLc%3D",
+          "reads": "3.8万",
+          "intro": "（评分刚出，后面会涨，大家放心看～） 上一世永琪去大理和小燕子成婚后没多久，皇家子弟的性子便暴露无遗。 他不习惯没有皇权的日子，不习惯粗茶淡饭的日子，更不习惯……身边只有小燕子一个女人的日子。 直到小燕子死前，才发现永琪隐瞒了几十年的秘密！ 就在小燕子弥留之际，耳边忽然传来一阵声音。 “若是给你重新选择的机会，你还会选爱情吗？” “不，爱情是靠不住的，握的住的权利才是真！” “若是给我重新选择的机会，我也想做知书达理的女子，宁愿飞上枝头做皇后，也不要自由，自由的代价太大，我不愿再承受。” 没有爱情，有钱有权也是好的！ 重生后，小燕子遇到了从二十一世纪穿越而来的《还珠格格》影迷，赵令仪。 二人联手，扮猪吃虎，专心宫斗！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46a4d26ec8bd2426c84ccc30bca2b415~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=7Itgi7SbMr78QpGGgGJRk4SGOw8%3D",
           "url": "https://fanqienovel.com/page/7694909284521364505"
+        },
+        {
+          "title": "综影视：玥灼",
+          "author": "雪中繁花",
+          "reads": "3.5万",
+          "intro": "【一见钟情+甜宠+固定cp+私设+OOC】 玥灼是洪荒世界形成伊始就存在的蕴灵木，万木始祖，可号令万木。 为了救道侣帝瑄，玥灼带着帝瑄仅剩的一缕神魂，到三千世界修复神魂、积累功德。 {有分卷} 暗河传：cp苏昌河（完） 欢乐颂：邱莹莹（ing） 暗河传：cp苏暮雨 逐玉：cp齐旻 星汉灿烂：cp袁慎 星汉灿烂：cp凌不疑 知否：墨兰 知否：如兰 我的人间烟火：原创女主 欢乐颂：邱莹莹 何以笙箫默：cp何以琛 云之羽：cp宫尚角 又见一帘幽梦：绿萍 香蜜沉沉烬如霜：cp润玉 韩廷 孟宴臣 柏麟 …… 世界不一定按顺序写，有想看的世界可提议",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o688ab2d98563472b4551ca86d491fafe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=LA7T8hljd1DPRrFHncNdOep%2BoCw%3D",
+          "url": "https://fanqienovel.com/page/7665643909225122840"
+        },
+        {
+          "title": "裸婚时代：童佳倩重回结婚前",
+          "author": "旎妮Niny",
+          "reads": "3.6万",
+          "intro": "「联动蜗居」童佳倩上辈子最后悔的事，就是信了刘易阳那句“我养你”。 伺候公婆、照顾奶奶、拉扯孩子，把自己熬成了黄脸婆。结果男人有钱就变坏，把她当保姆使唤。 一睁眼，她回到了订婚饭局上。 婆婆正吹着拆迁的牛，刘易阳推她胳膊：“佳倩，你赶紧说句话啊。” 童佳倩站起来，拿起包。 “这婚，不结了。” 满桌人傻了眼。 重来一世，她不想再做谁的贤妻良母。房子、车子、体面，她都要。至于刘易阳—— 让他自己慢慢裸婚去吧。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3723bbc899c502f209eba149c7cb526b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796746450&x-signature=dtSVnAaIViQCeVpLAS3pT0sg%2FJI%3D",
+          "url": "https://fanqienovel.com/page/7694238266983189529"
         }
       ]
     }

@@ -1,52 +1,47 @@
 {
   "type": "女频悬疑",
-  "date": "2026-12-06",
-  "prev_date": "2026-12-05",
+  "date": "2026-12-07",
+  "prev_date": "2026-12-06",
   "category": {
     "name": "女频悬疑",
     "trend": {
-      "new_count": 2,
-      "dropped_count": 2,
+      "new_count": 1,
+      "dropped_count": 1,
       "new_books": [
-        "真证假相",
-        "盗墓：小哥捡的兔子成精了"
+        "天才法医：开局看见尸体词条"
       ],
       "dropped_books": [
         {
-          "title": "快穿牛马退休后在FBI破大案",
-          "intro": "【慢节奏+轻喜剧+搞笑版美式破案文，喜欢快节奏破案文的宝子们请避雷哈】 快穿牛马中的牛马莎女王终于熬到了退休，欢天喜开始度假世界。 就是她睁眼的方式不对吧？ 怎么好像被活埋啦？！！ 马不停蹄从棺材里逃"
-        },
-        {
-          "title": "天才法医：开局看见尸体词条",
-          "intro": "〔悬疑+天才法医VS雅痞刑警队长+词条+多重反转+胆小可入〕 作为市局最年轻的首席法医，纪慈只想准点下班。 毕竟活人太虚伪，满大街都是谎言。 只有解剖台上的尸体最诚实，头顶还会自动刷新【真相词条】 豪"
+          "title": "真证假相",
+          "intro": "【现实主义｜悲剧内核｜刑侦悬疑】 紫林山庄接连发生三起命案，作案时间、作案手段完全一致。 警方全力调查，凶手却始终没有浮出水面，直到最后一起命案发生，警方怀疑到温婉、善良的顾一凡身上，她一番挣扎后，突"
         }
       ],
       "top_risers": [
         {
-          "title": "盗墓：变成狗也要顽强地去打工！",
-          "change": "+3"
+          "title": "盗墓，开局失忆认错爹",
+          "change": "+6"
         },
         {
-          "title": "全家刑侦天花板，我负责把救命喊",
-          "change": "+3"
+          "title": "盗墓：吴家小三爷的超能力小狗",
+          "change": "+4"
         },
         {
-          "title": "盗墓：长沙城来了位小菩萨",
-          "change": "+2"
+          "title": "盗笔：情人越多越气派",
+          "change": "+3"
         }
       ],
       "top_fallers": [
         {
-          "title": "盗墓，开局失忆认错爹",
-          "change": "-6"
+          "title": "全家刑侦天花板，我负责把救命喊",
+          "change": "-4"
         },
         {
-          "title": "盗墓：别惹那只兔子",
-          "change": "-3"
+          "title": "盗墓：我的仆人黑漆漆",
+          "change": "-2"
         },
         {
-          "title": "刑侦日常：高冷法医女友，瞒不住",
-          "change": "-3"
+          "title": "盗墓：长沙城来了位小菩萨",
+          "change": "-2"
         }
       ],
       "reads_growth": [
@@ -55,15 +50,15 @@
           "growth": "+2000"
         },
         {
-          "title": "盗笔：情人越多越气派",
-          "growth": "+1144"
-        },
-        {
           "title": "盗笔：孩子静悄悄，必定在作妖",
           "growth": "+1000"
+        },
+        {
+          "title": "盗笔：情人越多越气派",
+          "growth": "+787"
         }
       ],
-      "summary": "新增2本上榜；2本掉出（《快穿牛马退休后在FBI破大案》、《天才法医：开局看见尸体词条》）；《盗墓：变成狗也要顽强地去打工！》排名上升+3位；《盗墓：吴家小三爷的超能力小狗》阅读量+2000。"
+      "summary": "新增1本上榜；1本掉出（《真证假相》）；《盗墓，开局失忆认错爹》排名上升+6位；《盗墓：吴家小三爷的超能力小狗》阅读量+2000。"
     },
     "books": [
       {
@@ -71,39 +66,55 @@
         "author": "蓝庭s",
         "reads": "5.8万",
         "intro": "【盗笔+网恋+万人迷+修罗场+女嬷】 　　总结：主角团全是我网恋对象。 　　汪芙，汪家最底层人员，空有一副好皮囊，却始终没有派上用场。 　　无奈，只能靠着网恋维持生活。 　　谁曾想，她的网恋对象是吳邪、解语臣和黑瞎子和張日山。 　　汪芙：无所谓。 　　反正她是网恋，隔着屏幕，就不信他们能找过来。 　　直到，她被派去黎簇身边做任务。 　　—— 　　身份翻车的那天，汪芙看着渐渐逼近的主角团，伸出标志性的尔康手：“等等。请听我狡辩一下”。 　　吳邪：“宝宝，你想逃到哪里去？” 　　解语臣：“原来芙芙靠近我，不是想要我的钱，是想要我的命”。 　　汪芙：“谁特喵的想要你的命，净给点不值钱的东西”。 　　黎簇：“你明明说过最喜欢我的”。 　　黑瞎子默不作声，却转身将门反锁。 　　而远在天边的汪灿绝对也想不到，自己被偷家了。 張起靈从青铜门出来后，看着纷纷变成网瘾少年的朋友，默默陷入了沉思［也上桌］ 阅读指南：非女强，女主精致利己主义，主角团开局就对女主单箭头，介意勿入，走沙海剧情线，原创女主，随意可代，禁止磕腐",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o295013dbee2067eafabf6f733b25d62a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=qmsUebCBokjqhPcJyZy1tnwxUGk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o295013dbee2067eafabf6f733b25d62a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=PK%2FS586JEzyWpi8L8iValx3MSZg%3D",
         "url": "https://fanqienovel.com/page/7692857818377882648"
       },
       {
         "title": "盗墓：求神不如求我",
         "author": "这只小鱼",
-        "reads": "4.6万",
+        "reads": "4.5万",
         "intro": "【哑瞎花邪+张家男团+拆cp+ooc预警+胎穿+毒舌】 齐姮作为一个大学生，莫名其妙的穿越到了一个未知的世界，系统、金手指她一个都没有，就在张家过苦日子过的她生不如死的时候，一个男人把她偷了出去，一路带着她跑到了长沙。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa6f5d075d55e7ec56df3bca8d1c67866~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=suuEZ1uw7jcK%2Facho%2BhHA%2BOO8Ig%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa6f5d075d55e7ec56df3bca8d1c67866~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=EllhaoxKGuQlPbZ6c%2BOyJHBrO3A%3D",
         "url": "https://fanqienovel.com/page/7673099765533379609"
       },
       {
         "title": "九门：乖，姐是兽医",
         "author": "花果山嫡系继承人",
-        "reads": "3.1万",
+        "reads": "3万",
         "intro": "家没了，人没了，行囊也顺水漂没了。 封念花魂穿就位（死亡微笑脸）：谢谢，地狱开局已签收。 全部行囊沉入江水，她手上仅余下一枚铜印。 目标很简单，奔赴长沙，取回原主母亲留下的宅子。 河滩一场交易，一只银镯换一条性命。 她从滚滚江浪里死里逃生，就此遇上少年陈皮。 少年打架满分，脾气爆炸，标准大型野生熊孩子。 凭一块木牌在汉口码头谋生——一百文，杀一人。 武力值爆表，脾气同样炸裂，浑身上下最大零件就是反骨！ 没有一见钟情，只有互相提防。 封念花：这天选保镖，经济实惠，必须忽悠他同往长沙。 本想到长沙安安分分，过着医猫医狗的小日子。 预定大客户：吴老狗……的狗。 没过多久，养乌龟的齐八爷找上门：封大夫，我家乌龟不肯吃食了！ 她明明只是个兽医，受伤的人却总接二连三往她这儿送。 还有——不收禁婆！也不治窄娘娘！ 二爷！夫人只是体虚啊，养养就好啦！ 旁人的CP日常打情骂俏。 她的日常：稳住局面，收拾烂摊子，防止自家熊孩子把天捅破。 水匪喋血，旧案翻涌，长生秘闻、新月饭店、九门风波接踵而至。 封念花：不是，我就想安安稳稳摆地摊看猫狗，怎么事情越来越多了？ 风雨飘摇的民国，她替亡人走完未尽的路",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o82657964b6f72ce7f840fd43ac3925f9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=dv1Nu93BrMvCdXgVRCRmYI2QZec%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o82657964b6f72ce7f840fd43ac3925f9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=ICCxwf2p0k8chyrBSWtzDEE9PQs%3D",
         "url": "https://fanqienovel.com/page/7675049575752666137"
       },
       {
         "title": "盗笔：孩子静悄悄，必定在作妖",
         "author": "梦想穷成花三郎",
-        "reads": "2.6万",
+        "reads": "2.7万",
         "intro": "【无CP+毛绒控+带崽文+日常+搞怪+ OOC警告+正太】 问：如果你的猫变成了小孩该怎么办？ 吴斜的回答就是等待官方来敲响他的房门。 官方：基于吴斜先生你手动将亲生的孩子扔在福利院门口的行为，是要负法律责任的 吴斜：！！？我都不认识他，我不扔他我扔谁？！ 官方：抱歉，这边显示你们有亲子关系 吴斜指了指自己，又指了指躺在婴儿车里还长着毛茸茸耳朵和尾巴的孩子，内心只有一个感慨：天终于黑了吗？ 收养下这个孩子才懂得带娃的不易，每次午夜梦回都后悔自己不能再坚持婉拒一下！ 多年后—— 『其实我一直没有逃离出原生家庭，原生家庭带来的痛苦我可太懂了！菠萝是什么味？我从来没吃过』 『小时候坐车他们还打我！我都不知道哪里做错了…』 『那时候我还喂过二爷爷吃药，结果醒来之后就被混合双打』 身边的猫：呜呜呜，喵哥过的都是什么日子？太可怜了吧？ 当可怜的话题传入嫩牛五方耳朵里：？ 啥玩意？什么叫没脱离原生家庭的痛？ 菠萝过敏你是一点也不说！ 小时候坐车，用手捂住驾驶人的眼睛玩猜猜我是谁，你是一点也不提？ 还喂药，你喂的老鼠药，要的是你爷爷下半条命！ 天菩萨，今天不把你这小猫吊起来抽算你命大！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3b8215fdd4802cb35c398fc4d14de9f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=ppyOo2XlDqSyM6A%2F8LCIQ%2Fuc8Qo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3b8215fdd4802cb35c398fc4d14de9f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=kz0cC2cA8SKzYO9SkHZAJz%2B8CgU%3D",
         "url": "https://fanqienovel.com/page/7699747575733177406"
+      },
+      {
+        "title": "盗墓，开局失忆认错爹",
+        "author": "落星蕴",
+        "reads": "2.3万",
+        "intro": "【女主无CP丨瞎哑CP丨团宠丨父女】 前期喊爹，后期掀桌。 如果有一天， 你一睁眼就是古墓，身边一个戴墨镜的黑衣男人。 失忆的你只记得一句话， “跟着阿布，就安全。” 于是，道上令人闻风丧胆的南瞎，身后多了条甩不掉的小尾巴。 能看见鬼，能预判机关， 就是总把饭往脸上送。 “阿布，那个人身上有脏东西。” “阿布，这面墙后面全是宝贝。” “阿布，你不要妈妈了吗？” 黑瞎子：我什么时候有闺女了？哑巴生的？ 直到某天，团子不傻了。 她开始布局，把九门搅得天翻地覆。 黑瞎子：这闺女，太费九门了。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2f0147a9aff77d80ddf97be1e82902f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=49HZYIConsfVLmN07OqfvBqMOh0%3D",
+        "url": "https://fanqienovel.com/page/7680745092935584793"
+      },
+      {
+        "title": "盗墓：吴家小三爷的超能力小狗",
+        "author": "灵药谷的夏洛蒂",
+        "reads": "1.8万",
+        "intro": "吴家小三爷有一只叫小黄的狗。 据传这狗是瑞兽转世，拥有它的人必将逢凶化吉，平步青云。 胖子摸了摸下巴，又给小黄加了一块排骨：黄桑，多吃点，吃完赏老奴一点小钱钱呗~ 黑眼镜将包里的青椒肉丝炒饭替换成狗粮，倾情推荐：来来来，好吃的牛肉粒，不要998，不要198，只要98！ 小哥手捧十几个鬼玺，无奈叹气：已经够了，不要再给我了。 小花翻了翻书桌上，家里那群臭虫闹事的证据，粲然一笑：无邪，你这狗多少钱，我们解家买了！ 无邪一把抱住小黄：多少钱，都不卖！你们不要再惦记我的狗了！ 小黄摇摇尾巴，蹭了蹭无邪的脸：小邪，我只跟你好~",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofcd3cef17899254bd54a377daf2e004d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=kfj9XovdxomIRRZ207szcsPc6Q0%3D",
+        "url": "https://fanqienovel.com/page/7697449158629674009"
       },
       {
         "title": "盗墓：我的仆人黑漆漆",
         "author": "山鬼不吃茄子",
-        "reads": "1.8万",
+        "reads": "1.6万",
         "intro": "【盗笔综尾鱼世界//成长型女主//cp黑瞎子//遵循原著//私设不多//不知道会不会OOC//时间线微融】 时隔多年，妖界风声再起。 成名已久且声名远扬的；销声匿迹后又卷土重来的；隐于人世后泯然众人的；生不逢时而心有不甘的... 胡慢就是那个生不逢时的。 没有人类社会生存经验的她为了不丢妖精的脸，开始认认真真从前辈那里偷学‘人世生存指南’。 前辈找了个人类当‘仆人’，进进出出都是豪车接送。她也要！！！ 前辈的仆人给前辈买漂亮的衣服首饰，每天穿戴不重样。她也要！！！ 前辈的仆人让前辈住上了带大花园的漂亮湖景大别墅。她也要！！！ 前辈的仆人被前辈按在墙上亲得两眼迷蒙耳尖泛红。 她也...等等！！ 不兑！！仆人还能这样用吗？ 黑漆漆一长条的仆人双手抱臂，垂下头似笑非笑的盯着她：“要啊，这个怎么不要了？” ———— 理想很丰满，现实很骨感，仆人和仆人也是不一样的。 穿着土里土气，顶着凌乱发辫的胡慢坐在破旧四合院里一边吃青椒肉丝炒饭一边抱怨：“人！你真的把我养得很差！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9ce605a275a42e8b0a6555f569246a18~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=PuleFiIhy%2B8vStlOrbtaMteXMqk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9ce605a275a42e8b0a6555f569246a18~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=%2BLUSnuY3k5XgHF%2BOiPz3buL20JM%3D",
         "url": "https://fanqienovel.com/page/7698490892524473369"
       },
       {
@@ -111,7 +122,7 @@
         "author": "知木乖乖",
         "reads": "1.6万",
         "intro": "[ooc警告＋除去武力其他技能点满型女主＋万人迷] （Ps：有些角色不会出场，有私设有私设有私设） 听说了吗？长沙城齐家铺子边上新开了家药铺，那药铺老板长的客气的很嘞。 宴明时的医术很可以，宴明时的人品更可以，把宴明时烧了至少能得108颗舍利子。 宴明时脾气不好，但是宴明时又属于低精力人群，所以 “宴大夫可好了，说话声音又温柔又好听！” “长的漂亮人又温柔，像菩萨娘娘一样，往那一坐，光看着都舒服！” 类似于这样的夸奖一大堆，药铺的员工十分满意大家的说法，并送上免费的菊花茶。 陈皮看着裤腿上的鞋印子:……搞针对是吧。 白月光来的，本文女主亦正亦邪，表面圣光普照大地，其实狠起来也是直接动手的，另一切ooc都是我的锅！嘿嘿！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o223fcfb9a02bc5e624eaedc7b242e97b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=wnzBZCVtW4BZQSjIC0jhgM8%2FXl0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o223fcfb9a02bc5e624eaedc7b242e97b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=HJW5jR63X9OJzjwgbQL%2BJEOBVRY%3D",
         "url": "https://fanqienovel.com/page/7683545265533373465"
       },
       {
@@ -119,7 +130,7 @@
         "author": "猫咪不加班",
         "reads": "1.6万",
         "intro": "【盗笔+灵摆+all向】 （排雷：成长型女主，非大女主文！！！） 玛瑙穿越了，穿进了一个盗墓笔记和灵魂摆渡融合的魔幻世界。 好消息：她成功拿到了身份牌，是夜郎族药师。 坏消息：每天晚上做噩梦梦见青铜门。 为了睡个好觉，玛瑙找到了张起灵和黑瞎子抱大腿。 本以为就是花钱学个本事、蹭个队伍下墓，结果学着学着，事情渐渐不对劲了起来。 远在杭州的吴邪恨不得一天给她发八百条短信， 张起灵试图把人圈在自己的领地里， 师父黑瞎子看她的眼神也越来越不对劲， 等她反应过来的时候，解雨臣也端着茶盏笑盈盈地凑了上来。 玛瑙有些头大，她成玛丽苏了？！！ 【简介无能，请移步正文。男嘉宾包括但不限于上述几位。】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe244615562b8f965e2401c5a9d67f70a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=ZEBPNVXjaQwefLPQaXUw7sBiw8I%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe244615562b8f965e2401c5a9d67f70a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=il8koi1AUU%2FJqZ4dH7whwY8M6hY%3D",
         "url": "https://fanqienovel.com/page/7695355126537538584"
       },
       {
@@ -127,103 +138,87 @@
         "author": "爱狗狗的宁公主",
         "reads": "1.2万",
         "intro": "【盛世美颜萌萌，萌是老板的毒唯，其余人是萌萌的毒唯，乱成一锅粥的关系，趁热喝了吧】 【盗笔+九门+南部时期，有时间穿梭情节】 守在吴山居的王萌，日复一日地玩着扫雷，终于在某天，感动了扫雷神。 为表彰他这份诚挚的扫雷信仰，神决定满足他一个心愿。 王萌激动地许下愿望——他想能无时无刻都待在老板身边，成为他最重要的人。 神仙听完，被他的真情感动，决定成全他的爱情。 等等？爱情？ 一阵金光闪过。 王萌变成了一位英俊潇洒气度不凡的——狗妖？ 扫雷神立刻反驳，“什么狗妖，那叫兽人，年轻人，要紧跟时代潮流！” ？？？ 不管是狗妖还是兽人都不对吧！ 他正要去找扫雷神算账，却被旅游回来的老板当作普通小狗养了起来。 王萌欲哭无泪。 当晚，无邪看着在自己怀里变成人的小狗崽，陷入了沉思。 没有任何一个无家人，能够拒绝一只狗妖带来的诱惑。 是的，任何！ 对于王萌来说，即使变成了狗，也逃不脱要打工的命运。 甚至，要打的工更多了。 可恶！等出完这趟差回去就辞职！ 但是，差是永远都出不完的。 在招惹了一堆人后，王萌赫然发现，自己似乎有些跑不掉了！ 你们不要过来啊！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o965c13812c45e62b7c134b273f504575~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=HhOAlWRKo96c8sBtYelwJwI7pHE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o965c13812c45e62b7c134b273f504575~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=ME3ggwllOBRmyNszniwgx1lNKJk%3D",
         "url": "https://fanqienovel.com/page/7695045606644927550"
-      },
-      {
-        "title": "全家刑侦天花板，我负责把救命喊",
-        "author": "锦川拾月",
-        "reads": "1.1万",
-        "intro": "【刑侦+悬疑+单元破案+犯罪】 　　平平无奇的警校毕业生姜眠全家都是大佬。 　　父亲是公安部特聘刑侦专家，母亲是痕迹检验天花板，哥哥是重案组史上最年轻组长，姐姐是卧底三年端掉跨境团伙的传奇。 　　她的入职目标很简单，躺平到退休。 　　谁知第一天，她刚在工位上铺好午睡小毯子，脑子里叮一声： 　　【恭喜宿主绑定神探系统，请在十分钟内预测连环凶杀案下一位受害者。】 　　姜眠：？？？ 　　每个人都以为姜眠是靠家里进来的关系户，都在等她出丑。 　　碎尸案里她随口一句话，哥哥连夜提审，抓到真凶。 　　绑架案里她打着哈欠瞥了眼监控，父亲立刻锁定绑匪的车。 　　全家连夜开会，气氛凝重。 　　爸爸：“眠眠最近……是不是开窍了？” 　　姜眠抱紧小毯子：完了，系统要藏不住了。 　　【一句话简介】 　　全家刑侦大佬，只有我想当咸鱼。 　　系统：不，你不想。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bf9c6eea5cd461221cf1d861242b92e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=3Ptn1hiWt7I%2B71ODKLfXS69cdEc%3D",
-        "url": "https://fanqienovel.com/page/7694324967520865305"
-      },
-      {
-        "title": "盗墓：吴家小三爷的超能力小狗",
-        "author": "灵药谷的夏洛蒂",
-        "reads": "1.6万",
-        "intro": "吴家小三爷有一只叫小黄的狗。 据传这狗是瑞兽转世，拥有它的人必将逢凶化吉，平步青云。 胖子摸了摸下巴，又给小黄加了一块排骨：黄桑，多吃点，吃完赏老奴一点小钱钱呗~ 黑眼镜将包里的青椒肉丝炒饭替换成狗粮，倾情推荐：来来来，好吃的牛肉粒，不要998，不要198，只要98！ 小哥手捧十几个鬼玺，无奈叹气：已经够了，不要再给我了。 小花翻了翻书桌上，家里那群臭虫闹事的证据，粲然一笑：无邪，你这狗多少钱，我们解家买了！ 无邪一把抱住小黄：多少钱，都不卖！你们不要再惦记我的狗了！ 小黄摇摇尾巴，蹭了蹭无邪的脸：小邪，我只跟你好~",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofcd3cef17899254bd54a377daf2e004d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=DAjVYVtBRZnO5pLQxwwcTa1QNDk%3D",
-        "url": "https://fanqienovel.com/page/7697449158629674009"
-      },
-      {
-        "title": "盗墓，开局失忆认错爹",
-        "author": "落星蕴",
-        "reads": "2.4万",
-        "intro": "【女主无CP丨瞎哑CP丨团宠丨父女】 前期喊爹，后期掀桌。 如果有一天， 你一睁眼就是古墓，身边一个戴墨镜的黑衣男人。 失忆的你只记得一句话， “跟着阿布，就安全。” 于是，道上令人闻风丧胆的南瞎，身后多了条甩不掉的小尾巴。 能看见鬼，能预判机关， 就是总把饭往脸上送。 “阿布，那个人身上有脏东西。” “阿布，这面墙后面全是宝贝。” “阿布，你不要妈妈了吗？” 黑瞎子：我什么时候有闺女了？哑巴生的？ 直到某天，团子不傻了。 她开始布局，把九门搅得天翻地覆。 黑瞎子：这闺女，太费九门了。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2f0147a9aff77d80ddf97be1e82902f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=S6JbKdaFvZjy6klUJBBrtmp69Pk%3D",
-        "url": "https://fanqienovel.com/page/7680745092935584793"
-      },
-      {
-        "title": "真证假相",
-        "author": "荣家二姐",
-        "reads": "6250",
-        "intro": "【现实主义｜悲剧内核｜刑侦悬疑】 紫林山庄接连发生三起命案，作案时间、作案手段完全一致。 警方全力调查，凶手却始终没有浮出水面，直到最后一起命案发生，警方怀疑到温婉、善良的顾一凡身上，她一番挣扎后，突然交出所有作案证据 证据全是真的，可真相却是假的。 凶手究竟是谁？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4f52ee2c5b36bd52a34d5e61236f53c1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=ikRpeBMFSJ79PwJPzBIvlTlhgeE%3D",
-        "url": "https://fanqienovel.com/page/7656362255679753278"
       },
       {
         "title": "盗墓：别惹那只兔子",
         "author": "墨生鹿",
-        "reads": "1.2万",
+        "reads": "1.1万",
         "intro": "【原创女主，不是女强，微万人迷，团宠，多男主，ooc致歉】 白糖因为身体原因被家人送到这个世界。 在这个世界遇到了很多人，他们都对她很好。 除了老是喜欢摸她的毛，说一些奇奇怪怪的话。 她的窝也总是会莫名其妙的被挪到别的地方.......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2002e780b7c0392c2480e3d8eade67ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=OVOdXvc3Pgj1%2BiNQaDkNDeZsbc8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2002e780b7c0392c2480e3d8eade67ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=P0mOYOdmlibU2G4lxAnDd5Isz9s%3D",
         "url": "https://fanqienovel.com/page/7674466970539936830"
-      },
-      {
-        "title": "当满级少东家穿越到盗墓世界",
-        "author": "犯困了的奶牛",
-        "reads": "9801",
-        "intro": "寒萧是名满天下的大宋第一侠客，是官家在朝野最信任的左右手，是不羡仙的东家，是不见山巨子的知己，也是未央城的座上宾。 出走半生，圆了江湖梦， 但大侠的三十六岁， 他选择了退隐江湖，回到竹林居了，养起了一个小崽崽。 寒萧给小崽子起了一个名字，叫寒念， 一路走来，挚友分别，故人长绝，而他也在养崽子的第十年的某一日长睡不起， 当寒萧再睁眼，又变成了一个豆丁，被一个姓张的神秘组织捡了回去。 成为张海萧， 先有干娘张海琪 再有张海侠张海楼两个弟弟。 前世的爱恨怨憎也一并追来，两个世界也融合在一起。 本文又名大宋第一白月光来到现代稳定发挥，养海侠海楼黑瞎子，坐镇南部档案，又和九门二月红差点在幻境拜堂，后招惹张大佛爷，被张小鱼齐八爷认为是敢拔老虎须的万人迷之旅",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a2e8555943f37215f3dfce8ed6a7d12~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=%2BidBHYGA7yknBFXolAQb2O9TCGI%3D",
-        "url": "https://fanqienovel.com/page/7696914723765242942"
       },
       {
         "title": "盗笔：情人越多越气派",
         "author": "想想怎么取昵称",
-        "reads": "9213",
+        "reads": "1万",
         "intro": "盗墓 + 万人迷 + 团宠 + 微群像 + 轻松 + 爆笑 + 双向奔赴 + 成长 + 1vN逆后宫+非典型万人迷 祀伏离一觉醒来，从克苏鲁调查员预备役，变成了海底墓里从天而降的“天降系”？砸晕了吴家小三爷，被哑巴张拿手指掐着后颈问来历，还被一个戴墨镜的奸商当成了会说话的“小尾巴”。 好在她有金手指——一颗会roll点的骰子，虽然这骰子不太正经。 更离谱的是她的人格魅力似乎出了bug。 被她捏过脸的吴邪兜里多了颗夜明珠； 被她摸过手相的哑巴默默递上银行卡; 被她五块十块使唤的黑瞎子，嘴上骂她“色狐狸”，转头就为她揍了张家人; 被她用“学术研究”名义戳过腹肌的健身房女路人，上门来要她负责…… 祀伏离：“等一下，你们百岁老人谈恋爱都是这么直接的吗？我还年轻！” 张起灵（捂住她的耳朵）:“不用听，他乱说。” 黑瞎子（咬烟笑）:“色狐狸，改天等于下辈子。” 张海盐（掏出账单）:“海离妹妹，清白费什么时候结一下？” ……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2occ89fb2f44e745f28ce0b2a83569a097~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=yd2CoHzR39ESwvw4GNuqmkhahS8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od9e7a350c7e06872e9395198c1e8bcfa~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=%2BZ5GnJtHQA1WknbpAdJukNbabQo%3D",
         "url": "https://fanqienovel.com/page/7644730890534276121"
       },
       {
-        "title": "沙海：救命！我身边都是狂徒！",
-        "author": "山野里的青提",
-        "reads": "8698",
-        "intro": "【occ警告，张家人，没有金手指，微万人迷，青梅竹马。非女强，女主不恋爱脑。一切以女主为主。一点点虐。】 【全员暧昧向，人物不定期出现。】 【主剧情，沙海十重启。】 我叫姜念初，是个普普通通的高中生，生活平淡幸福，顺风顺水，有一对爱我的父母。 我以为我会一直这样下去，直到有一天，我救了一个叫黎簇的少年，一切都变了。 —— 汪家覆灭了，大战结束了，可这场大战死的只有他一个人。 汪灿/程辞：“小初，对不起，还有，我爱你。” 姜念初：“说好要一起回家的，你失约了。” ﹉ 姜念初：“吴邪，一切都结束了，就当我们从来都没有认识过。” 吴邪：“你瘦了。” ﹉ 黑瞎子：“欠我一顿饭啊。” 张起灵：“未婚妻。” 王胖子：“妹子，喜来眠开张了，有空来吃饭啊。” ﹉ 姜念初：“我要出国了。” 黎簇：“我等你。” ﹉ 刘丧：“我不是他。” 姜念初：“我知道。” 时隔许久，远方再次传来的，是故人命不久矣的消息。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o50daecd14190770a9e0126edff00f078~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=%2BO21zNshc05fPXT2zq4sE%2FMB%2BzY%3D",
-        "url": "https://fanqienovel.com/page/7649333686441102398"
+        "title": "全家刑侦天花板，我负责把救命喊",
+        "author": "锦川拾月",
+        "reads": "1万",
+        "intro": "【刑侦+悬疑+单元破案+犯罪】 　　平平无奇的警校毕业生姜眠全家都是大佬。 　　父亲是公安部特聘刑侦专家，母亲是痕迹检验天花板，哥哥是重案组史上最年轻组长，姐姐是卧底三年端掉跨境团伙的传奇。 　　她的入职目标很简单，躺平到退休。 　　谁知第一天，她刚在工位上铺好午睡小毯子，脑子里叮一声： 　　【恭喜宿主绑定神探系统，请在十分钟内预测连环凶杀案下一位受害者。】 　　姜眠：？？？ 　　每个人都以为姜眠是靠家里进来的关系户，都在等她出丑。 　　碎尸案里她随口一句话，哥哥连夜提审，抓到真凶。 　　绑架案里她打着哈欠瞥了眼监控，父亲立刻锁定绑匪的车。 　　全家连夜开会，气氛凝重。 　　爸爸：“眠眠最近……是不是开窍了？” 　　姜眠抱紧小毯子：完了，系统要藏不住了。 　　【一句话简介】 　　全家刑侦大佬，只有我想当咸鱼。 　　系统：不，你不想。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bf9c6eea5cd461221cf1d861242b92e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=FJzV%2F0CbbSPYmQTfUA%2BhBXosZWs%3D",
+        "url": "https://fanqienovel.com/page/7694324967520865305"
       },
       {
-        "title": "刑侦谜案集2",
-        "author": "言希初",
-        "reads": "8453",
-        "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o485280d0f941ba44390e2de86a205511~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=cUOo%2BYq5RfzIqhgoUGMyzyj3Oig%3D",
-        "url": "https://fanqienovel.com/page/7698008949131332632"
+        "title": "当满级少东家穿越到盗墓世界",
+        "author": "犯困了的奶牛",
+        "reads": "1万",
+        "intro": "寒萧是名满天下的大宋第一侠客，是官家在朝野最信任的左右手，是不羡仙的东家，是不见山巨子的知己，也是未央城的座上宾。 出走半生，圆了江湖梦， 但大侠的三十六岁， 他选择了退隐江湖，回到竹林居了，养起了一个小崽崽。 寒萧给小崽子起了一个名字，叫寒念， 一路走来，挚友分别，故人长绝，而他也在养崽子的第十年的某一日长睡不起， 当寒萧再睁眼，又变成了一个豆丁，被一个姓张的神秘组织捡了回去。 成为张海萧， 先有干娘张海琪 再有张海侠张海楼两个弟弟。 前世的爱恨怨憎也一并追来，两个世界也融合在一起。 本文又名大宋第一白月光来到现代稳定发挥，养海侠海楼黑瞎子，坐镇南部档案，又和九门二月红差点在幻境拜堂，后招惹张大佛爷，被张小鱼齐八爷认为是敢拔老虎须的万人迷之旅",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a2e8555943f37215f3dfce8ed6a7d12~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=u5Pm3Gr1SY25q2aXJX1xrDC315g%3D",
+        "url": "https://fanqienovel.com/page/7696914723765242942"
       },
       {
-        "title": "将明【刑侦】",
-        "author": "墨昭荧",
-        "reads": "8106",
-        "intro": "【女法医】×【男队长】 【刑侦】+【悬疑】+【双强】+【日久生情】 宋辞来市局的第一天，就在案情分析会上放了一张被割下的生殖器的尸检照片，全场男警察面面相觑，她面不改色讲完八分钟，合上电脑走人。 顾骁坐在主位，以为这就是她的全部， 冷静，专业。 结果当晚他在酒吧检查，看到她被男人搭讪，嘴角带笑，他以为她是情场老手，两副面孔。 后来······ 从误会她、到注意到她、到放不下她，只用了三个案子的时间。 尸体不会说谎，说谎的一直都是活人， 天将明未明，真相将出未出，感情也将定未定。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of6ee0a25d6e392f9a77d52406f15f2da~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=EUpg1BeRsVnHI%2Fy6oqyBnIgPosM%3D",
-        "url": "https://fanqienovel.com/page/7696020197617978392"
+        "title": "天才法医：开局看见尸体词条",
+        "author": "桥饮高粱",
+        "reads": "9728",
+        "intro": "〔悬疑+天才法医VS雅痞刑警队长+词条+多重反转+胆小可入〕 作为市局最年轻的首席法医，纪慈只想准点下班。 毕竟活人太虚伪，满大街都是谎言。 只有解剖台上的尸体最诚实，头顶还会自动刷新【真相词条】 豪门患病妻子哭着说“可不可以不要治好我的病，这样我就没那么爱他了”。 结果豪门丈夫头顶的词条却是【盗窃犯】 而患病妻子的词条更是【痊愈】 他杀，还是自杀？ 外界歌颂的感情究竟有几分真实？ 五百万粉丝的大孝子网红痛哭母亲昨晚遇害，老太太尸体词条却写着： 【已经死亡三百六十五天的“昨日死者”】 恶霸少年生日当天暴毙，头顶词条： 【被三个人同时杀死三次，最后死于慈父之手】…… 纪慈手起刀落，一刀一个反转铁证，成了警界闻风丧胆的“人形破案外挂”。 直到市局空降了那位斯文败类的重案组长谢凛。 纪慈看着他头顶那行血淋淋的词条，一整个人都不会了： 【倒计时365天：将死于你手术刀下的枕边人】 …… 【小剧场】 “纪法医天天盯着我看，是想现在要我的命，还是要我的人？” 纪慈看着倒计时，诚恳发问： “如果我说，我只是想保住我的五险一金，你信吗？”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc3fee1c3f0604b27333f6a9e0bc399d3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=nDfZPnQHfpgES9A7P51YEPzW7JI%3D",
+        "url": "https://fanqienovel.com/page/7705068154296224830"
       },
       {
         "title": "刑侦日常：高冷法医女友，瞒不住",
         "author": "晚晚有话说",
-        "reads": "8505",
+        "reads": "8663",
         "intro": "滨海市局皆知，刑警支队长陆景安雷厉风行、手段狠辣，法医科之花苏令仪清冷孤傲、生人勿近。外人以为两人联手办案是冰山撞磐石，只有警局的监控死角知道：警戒线后，陆景安借着挡风把人圈在怀里偷捏软腰；解剖室里，苏令仪戴着无菌手套，被某人借着递样本的名义勾了指尖。连环凶案接踵而至，两人默契破局，而在血色迷雾背后，是独属于他们心照不宣的炽热心跳与极致拉扯。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe706307d779ad5625a5dc79ba5136ef3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=a%2FYkM7Sgog3VhcoLB3xtM42o1vA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe706307d779ad5625a5dc79ba5136ef3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=omj4dZ7VWTWYfC6JdU2Tm4h5rcg%3D",
         "url": "https://fanqienovel.com/page/7704275833522768920"
+      },
+      {
+        "title": "刑侦谜案集2",
+        "author": "言希初",
+        "reads": "8342",
+        "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o485280d0f941ba44390e2de86a205511~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=ZCUlcXdZFbPsSCGZMA7B87F7zLA%3D",
+        "url": "https://fanqienovel.com/page/7698008949131332632"
+      },
+      {
+        "title": "沙海：救命！我身边都是狂徒！",
+        "author": "山野里的青提",
+        "reads": "8249",
+        "intro": "【occ警告，张家人，没有金手指，微万人迷，青梅竹马。非女强，女主不恋爱脑。一切以女主为主。一点点虐。】 【全员暧昧向，人物不定期出现。】 【主剧情，沙海十重启。】 我叫姜念初，是个普普通通的高中生，生活平淡幸福，顺风顺水，有一对爱我的父母。 我以为我会一直这样下去，直到有一天，我救了一个叫黎簇的少年，一切都变了。 —— 汪家覆灭了，大战结束了，可这场大战死的只有他一个人。 汪灿/程辞：“小初，对不起，还有，我爱你。” 姜念初：“说好要一起回家的，你失约了。” ﹉ 姜念初：“吴邪，一切都结束了，就当我们从来都没有认识过。” 吴邪：“你瘦了。” ﹉ 黑瞎子：“欠我一顿饭啊。” 张起灵：“未婚妻。” 王胖子：“妹子，喜来眠开张了，有空来吃饭啊。” ﹉ 姜念初：“我要出国了。” 黎簇：“我等你。” ﹉ 刘丧：“我不是他。” 姜念初：“我知道。” 时隔许久，远方再次传来的，是故人命不久矣的消息。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o50daecd14190770a9e0126edff00f078~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=kF0aa6DlhdZLoRb1%2FcGVyad%2FazM%3D",
+        "url": "https://fanqienovel.com/page/7649333686441102398"
+      },
+      {
+        "title": "将明【刑侦】",
+        "author": "墨昭荧",
+        "reads": "8076",
+        "intro": "【女法医】×【男队长】 【刑侦】+【悬疑】+【双强】+【日久生情】 宋辞来市局的第一天，就在案情分析会上放了一张被割下的生殖器的尸检照片，全场男警察面面相觑，她面不改色讲完八分钟，合上电脑走人。 顾骁坐在主位，以为这就是她的全部， 冷静，专业。 结果当晚他在酒吧检查，看到她被男人搭讪，嘴角带笑，他以为她是情场老手，两副面孔。 后来······ 从误会她、到注意到她、到放不下她，只用了三个案子的时间。 尸体不会说谎，说谎的一直都是活人， 天将明未明，真相将出未出，感情也将定未定。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of6ee0a25d6e392f9a77d52406f15f2da~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=LEVzgH42H3htAk0goPo6s%2F8uH%2Fo%3D",
+        "url": "https://fanqienovel.com/page/7696020197617978392"
       },
       {
         "title": "盗墓：小哥捡的兔子成精了",
         "author": "苦瓜拌折耳根",
-        "reads": "7749",
+        "reads": "7862",
         "intro": "白茸挨了一道雷，从修仙界掉进了格尔木疗养院。 修为受损，化不了人，楼里还有东西追着她跑。 她好不容易逃到窗边，瞧见梯上有个活人，便朝他伸来的掌心一扑。 借个地方躲躲，行不行？ 张起灵低头看了片刻，把这只灰扑扑的白兔捞进了口袋。 从此，队伍里多了一张吃饭的嘴。 她会辨毒，会疗伤，遇到邪物先竖耳朵。胆子小得很，同伴受了伤，又肯一瘸一拐地跑回来。 阿宁给她留药，胖子替她找吃的，吴邪忙着研究兔子究竟能听懂多少话。 张起灵话最少，出发前却总要摸一摸口袋。 后来，口袋空了。 一个姑娘站在他面前，伸手拉住他的衣角。 “这回，我能自己走了。” 他看着她，伸出了手。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of7b9ba87ec5014ad6df22df4174a3f56~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=xAPqAmwN%2BftWphigiVTPTG7rEYg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of7b9ba87ec5014ad6df22df4174a3f56~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=xasZtpo2OY9z%2FFjAWxzQ%2B2N2gcM%3D",
         "url": "https://fanqienovel.com/page/7703412446010018840"
       }
     ]
@@ -232,48 +227,43 @@
     {
       "name": "女频悬疑",
       "trend": {
-        "new_count": 2,
-        "dropped_count": 2,
+        "new_count": 1,
+        "dropped_count": 1,
         "new_books": [
-          "真证假相",
-          "盗墓：小哥捡的兔子成精了"
+          "天才法医：开局看见尸体词条"
         ],
         "dropped_books": [
           {
-            "title": "快穿牛马退休后在FBI破大案",
-            "intro": "【慢节奏+轻喜剧+搞笑版美式破案文，喜欢快节奏破案文的宝子们请避雷哈】 快穿牛马中的牛马莎女王终于熬到了退休，欢天喜开始度假世界。 就是她睁眼的方式不对吧？ 怎么好像被活埋啦？！！ 马不停蹄从棺材里逃"
-          },
-          {
-            "title": "天才法医：开局看见尸体词条",
-            "intro": "〔悬疑+天才法医VS雅痞刑警队长+词条+多重反转+胆小可入〕 作为市局最年轻的首席法医，纪慈只想准点下班。 毕竟活人太虚伪，满大街都是谎言。 只有解剖台上的尸体最诚实，头顶还会自动刷新【真相词条】 豪"
+            "title": "真证假相",
+            "intro": "【现实主义｜悲剧内核｜刑侦悬疑】 紫林山庄接连发生三起命案，作案时间、作案手段完全一致。 警方全力调查，凶手却始终没有浮出水面，直到最后一起命案发生，警方怀疑到温婉、善良的顾一凡身上，她一番挣扎后，突"
           }
         ],
         "top_risers": [
           {
-            "title": "盗墓：变成狗也要顽强地去打工！",
-            "change": "+3"
+            "title": "盗墓，开局失忆认错爹",
+            "change": "+6"
           },
           {
-            "title": "全家刑侦天花板，我负责把救命喊",
-            "change": "+3"
+            "title": "盗墓：吴家小三爷的超能力小狗",
+            "change": "+4"
           },
           {
-            "title": "盗墓：长沙城来了位小菩萨",
-            "change": "+2"
+            "title": "盗笔：情人越多越气派",
+            "change": "+3"
           }
         ],
         "top_fallers": [
           {
-            "title": "盗墓，开局失忆认错爹",
-            "change": "-6"
+            "title": "全家刑侦天花板，我负责把救命喊",
+            "change": "-4"
           },
           {
-            "title": "盗墓：别惹那只兔子",
-            "change": "-3"
+            "title": "盗墓：我的仆人黑漆漆",
+            "change": "-2"
           },
           {
-            "title": "刑侦日常：高冷法医女友，瞒不住",
-            "change": "-3"
+            "title": "盗墓：长沙城来了位小菩萨",
+            "change": "-2"
           }
         ],
         "reads_growth": [
@@ -282,15 +272,15 @@
             "growth": "+2000"
           },
           {
-            "title": "盗笔：情人越多越气派",
-            "growth": "+1144"
-          },
-          {
             "title": "盗笔：孩子静悄悄，必定在作妖",
             "growth": "+1000"
+          },
+          {
+            "title": "盗笔：情人越多越气派",
+            "growth": "+787"
           }
         ],
-        "summary": "新增2本上榜；2本掉出（《快穿牛马退休后在FBI破大案》、《天才法医：开局看见尸体词条》）；《盗墓：变成狗也要顽强地去打工！》排名上升+3位；《盗墓：吴家小三爷的超能力小狗》阅读量+2000。"
+        "summary": "新增1本上榜；1本掉出（《真证假相》）；《盗墓，开局失忆认错爹》排名上升+6位；《盗墓：吴家小三爷的超能力小狗》阅读量+2000。"
       },
       "books": [
         {
@@ -298,39 +288,55 @@
           "author": "蓝庭s",
           "reads": "5.8万",
           "intro": "【盗笔+网恋+万人迷+修罗场+女嬷】 　　总结：主角团全是我网恋对象。 　　汪芙，汪家最底层人员，空有一副好皮囊，却始终没有派上用场。 　　无奈，只能靠着网恋维持生活。 　　谁曾想，她的网恋对象是吳邪、解语臣和黑瞎子和張日山。 　　汪芙：无所谓。 　　反正她是网恋，隔着屏幕，就不信他们能找过来。 　　直到，她被派去黎簇身边做任务。 　　—— 　　身份翻车的那天，汪芙看着渐渐逼近的主角团，伸出标志性的尔康手：“等等。请听我狡辩一下”。 　　吳邪：“宝宝，你想逃到哪里去？” 　　解语臣：“原来芙芙靠近我，不是想要我的钱，是想要我的命”。 　　汪芙：“谁特喵的想要你的命，净给点不值钱的东西”。 　　黎簇：“你明明说过最喜欢我的”。 　　黑瞎子默不作声，却转身将门反锁。 　　而远在天边的汪灿绝对也想不到，自己被偷家了。 張起靈从青铜门出来后，看着纷纷变成网瘾少年的朋友，默默陷入了沉思［也上桌］ 阅读指南：非女强，女主精致利己主义，主角团开局就对女主单箭头，介意勿入，走沙海剧情线，原创女主，随意可代，禁止磕腐",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o295013dbee2067eafabf6f733b25d62a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=qmsUebCBokjqhPcJyZy1tnwxUGk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o295013dbee2067eafabf6f733b25d62a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=PK%2FS586JEzyWpi8L8iValx3MSZg%3D",
           "url": "https://fanqienovel.com/page/7692857818377882648"
         },
         {
           "title": "盗墓：求神不如求我",
           "author": "这只小鱼",
-          "reads": "4.6万",
+          "reads": "4.5万",
           "intro": "【哑瞎花邪+张家男团+拆cp+ooc预警+胎穿+毒舌】 齐姮作为一个大学生，莫名其妙的穿越到了一个未知的世界，系统、金手指她一个都没有，就在张家过苦日子过的她生不如死的时候，一个男人把她偷了出去，一路带着她跑到了长沙。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa6f5d075d55e7ec56df3bca8d1c67866~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=suuEZ1uw7jcK%2Facho%2BhHA%2BOO8Ig%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa6f5d075d55e7ec56df3bca8d1c67866~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=EllhaoxKGuQlPbZ6c%2BOyJHBrO3A%3D",
           "url": "https://fanqienovel.com/page/7673099765533379609"
         },
         {
           "title": "九门：乖，姐是兽医",
           "author": "花果山嫡系继承人",
-          "reads": "3.1万",
+          "reads": "3万",
           "intro": "家没了，人没了，行囊也顺水漂没了。 封念花魂穿就位（死亡微笑脸）：谢谢，地狱开局已签收。 全部行囊沉入江水，她手上仅余下一枚铜印。 目标很简单，奔赴长沙，取回原主母亲留下的宅子。 河滩一场交易，一只银镯换一条性命。 她从滚滚江浪里死里逃生，就此遇上少年陈皮。 少年打架满分，脾气爆炸，标准大型野生熊孩子。 凭一块木牌在汉口码头谋生——一百文，杀一人。 武力值爆表，脾气同样炸裂，浑身上下最大零件就是反骨！ 没有一见钟情，只有互相提防。 封念花：这天选保镖，经济实惠，必须忽悠他同往长沙。 本想到长沙安安分分，过着医猫医狗的小日子。 预定大客户：吴老狗……的狗。 没过多久，养乌龟的齐八爷找上门：封大夫，我家乌龟不肯吃食了！ 她明明只是个兽医，受伤的人却总接二连三往她这儿送。 还有——不收禁婆！也不治窄娘娘！ 二爷！夫人只是体虚啊，养养就好啦！ 旁人的CP日常打情骂俏。 她的日常：稳住局面，收拾烂摊子，防止自家熊孩子把天捅破。 水匪喋血，旧案翻涌，长生秘闻、新月饭店、九门风波接踵而至。 封念花：不是，我就想安安稳稳摆地摊看猫狗，怎么事情越来越多了？ 风雨飘摇的民国，她替亡人走完未尽的路",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o82657964b6f72ce7f840fd43ac3925f9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=dv1Nu93BrMvCdXgVRCRmYI2QZec%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o82657964b6f72ce7f840fd43ac3925f9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=ICCxwf2p0k8chyrBSWtzDEE9PQs%3D",
           "url": "https://fanqienovel.com/page/7675049575752666137"
         },
         {
           "title": "盗笔：孩子静悄悄，必定在作妖",
           "author": "梦想穷成花三郎",
-          "reads": "2.6万",
+          "reads": "2.7万",
           "intro": "【无CP+毛绒控+带崽文+日常+搞怪+ OOC警告+正太】 问：如果你的猫变成了小孩该怎么办？ 吴斜的回答就是等待官方来敲响他的房门。 官方：基于吴斜先生你手动将亲生的孩子扔在福利院门口的行为，是要负法律责任的 吴斜：！！？我都不认识他，我不扔他我扔谁？！ 官方：抱歉，这边显示你们有亲子关系 吴斜指了指自己，又指了指躺在婴儿车里还长着毛茸茸耳朵和尾巴的孩子，内心只有一个感慨：天终于黑了吗？ 收养下这个孩子才懂得带娃的不易，每次午夜梦回都后悔自己不能再坚持婉拒一下！ 多年后—— 『其实我一直没有逃离出原生家庭，原生家庭带来的痛苦我可太懂了！菠萝是什么味？我从来没吃过』 『小时候坐车他们还打我！我都不知道哪里做错了…』 『那时候我还喂过二爷爷吃药，结果醒来之后就被混合双打』 身边的猫：呜呜呜，喵哥过的都是什么日子？太可怜了吧？ 当可怜的话题传入嫩牛五方耳朵里：？ 啥玩意？什么叫没脱离原生家庭的痛？ 菠萝过敏你是一点也不说！ 小时候坐车，用手捂住驾驶人的眼睛玩猜猜我是谁，你是一点也不提？ 还喂药，你喂的老鼠药，要的是你爷爷下半条命！ 天菩萨，今天不把你这小猫吊起来抽算你命大！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3b8215fdd4802cb35c398fc4d14de9f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=ppyOo2XlDqSyM6A%2F8LCIQ%2Fuc8Qo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3b8215fdd4802cb35c398fc4d14de9f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=kz0cC2cA8SKzYO9SkHZAJz%2B8CgU%3D",
           "url": "https://fanqienovel.com/page/7699747575733177406"
+        },
+        {
+          "title": "盗墓，开局失忆认错爹",
+          "author": "落星蕴",
+          "reads": "2.3万",
+          "intro": "【女主无CP丨瞎哑CP丨团宠丨父女】 前期喊爹，后期掀桌。 如果有一天， 你一睁眼就是古墓，身边一个戴墨镜的黑衣男人。 失忆的你只记得一句话， “跟着阿布，就安全。” 于是，道上令人闻风丧胆的南瞎，身后多了条甩不掉的小尾巴。 能看见鬼，能预判机关， 就是总把饭往脸上送。 “阿布，那个人身上有脏东西。” “阿布，这面墙后面全是宝贝。” “阿布，你不要妈妈了吗？” 黑瞎子：我什么时候有闺女了？哑巴生的？ 直到某天，团子不傻了。 她开始布局，把九门搅得天翻地覆。 黑瞎子：这闺女，太费九门了。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2f0147a9aff77d80ddf97be1e82902f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=49HZYIConsfVLmN07OqfvBqMOh0%3D",
+          "url": "https://fanqienovel.com/page/7680745092935584793"
+        },
+        {
+          "title": "盗墓：吴家小三爷的超能力小狗",
+          "author": "灵药谷的夏洛蒂",
+          "reads": "1.8万",
+          "intro": "吴家小三爷有一只叫小黄的狗。 据传这狗是瑞兽转世，拥有它的人必将逢凶化吉，平步青云。 胖子摸了摸下巴，又给小黄加了一块排骨：黄桑，多吃点，吃完赏老奴一点小钱钱呗~ 黑眼镜将包里的青椒肉丝炒饭替换成狗粮，倾情推荐：来来来，好吃的牛肉粒，不要998，不要198，只要98！ 小哥手捧十几个鬼玺，无奈叹气：已经够了，不要再给我了。 小花翻了翻书桌上，家里那群臭虫闹事的证据，粲然一笑：无邪，你这狗多少钱，我们解家买了！ 无邪一把抱住小黄：多少钱，都不卖！你们不要再惦记我的狗了！ 小黄摇摇尾巴，蹭了蹭无邪的脸：小邪，我只跟你好~",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofcd3cef17899254bd54a377daf2e004d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=kfj9XovdxomIRRZ207szcsPc6Q0%3D",
+          "url": "https://fanqienovel.com/page/7697449158629674009"
         },
         {
           "title": "盗墓：我的仆人黑漆漆",
           "author": "山鬼不吃茄子",
-          "reads": "1.8万",
+          "reads": "1.6万",
           "intro": "【盗笔综尾鱼世界//成长型女主//cp黑瞎子//遵循原著//私设不多//不知道会不会OOC//时间线微融】 时隔多年，妖界风声再起。 成名已久且声名远扬的；销声匿迹后又卷土重来的；隐于人世后泯然众人的；生不逢时而心有不甘的... 胡慢就是那个生不逢时的。 没有人类社会生存经验的她为了不丢妖精的脸，开始认认真真从前辈那里偷学‘人世生存指南’。 前辈找了个人类当‘仆人’，进进出出都是豪车接送。她也要！！！ 前辈的仆人给前辈买漂亮的衣服首饰，每天穿戴不重样。她也要！！！ 前辈的仆人让前辈住上了带大花园的漂亮湖景大别墅。她也要！！！ 前辈的仆人被前辈按在墙上亲得两眼迷蒙耳尖泛红。 她也...等等！！ 不兑！！仆人还能这样用吗？ 黑漆漆一长条的仆人双手抱臂，垂下头似笑非笑的盯着她：“要啊，这个怎么不要了？” ———— 理想很丰满，现实很骨感，仆人和仆人也是不一样的。 穿着土里土气，顶着凌乱发辫的胡慢坐在破旧四合院里一边吃青椒肉丝炒饭一边抱怨：“人！你真的把我养得很差！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9ce605a275a42e8b0a6555f569246a18~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=PuleFiIhy%2B8vStlOrbtaMteXMqk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9ce605a275a42e8b0a6555f569246a18~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=%2BLUSnuY3k5XgHF%2BOiPz3buL20JM%3D",
           "url": "https://fanqienovel.com/page/7698490892524473369"
         },
         {
@@ -338,7 +344,7 @@
           "author": "知木乖乖",
           "reads": "1.6万",
           "intro": "[ooc警告＋除去武力其他技能点满型女主＋万人迷] （Ps：有些角色不会出场，有私设有私设有私设） 听说了吗？长沙城齐家铺子边上新开了家药铺，那药铺老板长的客气的很嘞。 宴明时的医术很可以，宴明时的人品更可以，把宴明时烧了至少能得108颗舍利子。 宴明时脾气不好，但是宴明时又属于低精力人群，所以 “宴大夫可好了，说话声音又温柔又好听！” “长的漂亮人又温柔，像菩萨娘娘一样，往那一坐，光看着都舒服！” 类似于这样的夸奖一大堆，药铺的员工十分满意大家的说法，并送上免费的菊花茶。 陈皮看着裤腿上的鞋印子:……搞针对是吧。 白月光来的，本文女主亦正亦邪，表面圣光普照大地，其实狠起来也是直接动手的，另一切ooc都是我的锅！嘿嘿！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o223fcfb9a02bc5e624eaedc7b242e97b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=wnzBZCVtW4BZQSjIC0jhgM8%2FXl0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o223fcfb9a02bc5e624eaedc7b242e97b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=HJW5jR63X9OJzjwgbQL%2BJEOBVRY%3D",
           "url": "https://fanqienovel.com/page/7683545265533373465"
         },
         {
@@ -346,7 +352,7 @@
           "author": "猫咪不加班",
           "reads": "1.6万",
           "intro": "【盗笔+灵摆+all向】 （排雷：成长型女主，非大女主文！！！） 玛瑙穿越了，穿进了一个盗墓笔记和灵魂摆渡融合的魔幻世界。 好消息：她成功拿到了身份牌，是夜郎族药师。 坏消息：每天晚上做噩梦梦见青铜门。 为了睡个好觉，玛瑙找到了张起灵和黑瞎子抱大腿。 本以为就是花钱学个本事、蹭个队伍下墓，结果学着学着，事情渐渐不对劲了起来。 远在杭州的吴邪恨不得一天给她发八百条短信， 张起灵试图把人圈在自己的领地里， 师父黑瞎子看她的眼神也越来越不对劲， 等她反应过来的时候，解雨臣也端着茶盏笑盈盈地凑了上来。 玛瑙有些头大，她成玛丽苏了？！！ 【简介无能，请移步正文。男嘉宾包括但不限于上述几位。】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe244615562b8f965e2401c5a9d67f70a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=ZEBPNVXjaQwefLPQaXUw7sBiw8I%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe244615562b8f965e2401c5a9d67f70a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=il8koi1AUU%2FJqZ4dH7whwY8M6hY%3D",
           "url": "https://fanqienovel.com/page/7695355126537538584"
         },
         {
@@ -354,103 +360,87 @@
           "author": "爱狗狗的宁公主",
           "reads": "1.2万",
           "intro": "【盛世美颜萌萌，萌是老板的毒唯，其余人是萌萌的毒唯，乱成一锅粥的关系，趁热喝了吧】 【盗笔+九门+南部时期，有时间穿梭情节】 守在吴山居的王萌，日复一日地玩着扫雷，终于在某天，感动了扫雷神。 为表彰他这份诚挚的扫雷信仰，神决定满足他一个心愿。 王萌激动地许下愿望——他想能无时无刻都待在老板身边，成为他最重要的人。 神仙听完，被他的真情感动，决定成全他的爱情。 等等？爱情？ 一阵金光闪过。 王萌变成了一位英俊潇洒气度不凡的——狗妖？ 扫雷神立刻反驳，“什么狗妖，那叫兽人，年轻人，要紧跟时代潮流！” ？？？ 不管是狗妖还是兽人都不对吧！ 他正要去找扫雷神算账，却被旅游回来的老板当作普通小狗养了起来。 王萌欲哭无泪。 当晚，无邪看着在自己怀里变成人的小狗崽，陷入了沉思。 没有任何一个无家人，能够拒绝一只狗妖带来的诱惑。 是的，任何！ 对于王萌来说，即使变成了狗，也逃不脱要打工的命运。 甚至，要打的工更多了。 可恶！等出完这趟差回去就辞职！ 但是，差是永远都出不完的。 在招惹了一堆人后，王萌赫然发现，自己似乎有些跑不掉了！ 你们不要过来啊！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o965c13812c45e62b7c134b273f504575~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=HhOAlWRKo96c8sBtYelwJwI7pHE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o965c13812c45e62b7c134b273f504575~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237091&x-signature=ME3ggwllOBRmyNszniwgx1lNKJk%3D",
           "url": "https://fanqienovel.com/page/7695045606644927550"
-        },
-        {
-          "title": "全家刑侦天花板，我负责把救命喊",
-          "author": "锦川拾月",
-          "reads": "1.1万",
-          "intro": "【刑侦+悬疑+单元破案+犯罪】 　　平平无奇的警校毕业生姜眠全家都是大佬。 　　父亲是公安部特聘刑侦专家，母亲是痕迹检验天花板，哥哥是重案组史上最年轻组长，姐姐是卧底三年端掉跨境团伙的传奇。 　　她的入职目标很简单，躺平到退休。 　　谁知第一天，她刚在工位上铺好午睡小毯子，脑子里叮一声： 　　【恭喜宿主绑定神探系统，请在十分钟内预测连环凶杀案下一位受害者。】 　　姜眠：？？？ 　　每个人都以为姜眠是靠家里进来的关系户，都在等她出丑。 　　碎尸案里她随口一句话，哥哥连夜提审，抓到真凶。 　　绑架案里她打着哈欠瞥了眼监控，父亲立刻锁定绑匪的车。 　　全家连夜开会，气氛凝重。 　　爸爸：“眠眠最近……是不是开窍了？” 　　姜眠抱紧小毯子：完了，系统要藏不住了。 　　【一句话简介】 　　全家刑侦大佬，只有我想当咸鱼。 　　系统：不，你不想。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bf9c6eea5cd461221cf1d861242b92e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=3Ptn1hiWt7I%2B71ODKLfXS69cdEc%3D",
-          "url": "https://fanqienovel.com/page/7694324967520865305"
-        },
-        {
-          "title": "盗墓：吴家小三爷的超能力小狗",
-          "author": "灵药谷的夏洛蒂",
-          "reads": "1.6万",
-          "intro": "吴家小三爷有一只叫小黄的狗。 据传这狗是瑞兽转世，拥有它的人必将逢凶化吉，平步青云。 胖子摸了摸下巴，又给小黄加了一块排骨：黄桑，多吃点，吃完赏老奴一点小钱钱呗~ 黑眼镜将包里的青椒肉丝炒饭替换成狗粮，倾情推荐：来来来，好吃的牛肉粒，不要998，不要198，只要98！ 小哥手捧十几个鬼玺，无奈叹气：已经够了，不要再给我了。 小花翻了翻书桌上，家里那群臭虫闹事的证据，粲然一笑：无邪，你这狗多少钱，我们解家买了！ 无邪一把抱住小黄：多少钱，都不卖！你们不要再惦记我的狗了！ 小黄摇摇尾巴，蹭了蹭无邪的脸：小邪，我只跟你好~",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofcd3cef17899254bd54a377daf2e004d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148069&x-signature=DAjVYVtBRZnO5pLQxwwcTa1QNDk%3D",
-          "url": "https://fanqienovel.com/page/7697449158629674009"
-        },
-        {
-          "title": "盗墓，开局失忆认错爹",
-          "author": "落星蕴",
-          "reads": "2.4万",
-          "intro": "【女主无CP丨瞎哑CP丨团宠丨父女】 前期喊爹，后期掀桌。 如果有一天， 你一睁眼就是古墓，身边一个戴墨镜的黑衣男人。 失忆的你只记得一句话， “跟着阿布，就安全。” 于是，道上令人闻风丧胆的南瞎，身后多了条甩不掉的小尾巴。 能看见鬼，能预判机关， 就是总把饭往脸上送。 “阿布，那个人身上有脏东西。” “阿布，这面墙后面全是宝贝。” “阿布，你不要妈妈了吗？” 黑瞎子：我什么时候有闺女了？哑巴生的？ 直到某天，团子不傻了。 她开始布局，把九门搅得天翻地覆。 黑瞎子：这闺女，太费九门了。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2f0147a9aff77d80ddf97be1e82902f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=S6JbKdaFvZjy6klUJBBrtmp69Pk%3D",
-          "url": "https://fanqienovel.com/page/7680745092935584793"
-        },
-        {
-          "title": "真证假相",
-          "author": "荣家二姐",
-          "reads": "6250",
-          "intro": "【现实主义｜悲剧内核｜刑侦悬疑】 紫林山庄接连发生三起命案，作案时间、作案手段完全一致。 警方全力调查，凶手却始终没有浮出水面，直到最后一起命案发生，警方怀疑到温婉、善良的顾一凡身上，她一番挣扎后，突然交出所有作案证据 证据全是真的，可真相却是假的。 凶手究竟是谁？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4f52ee2c5b36bd52a34d5e61236f53c1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=ikRpeBMFSJ79PwJPzBIvlTlhgeE%3D",
-          "url": "https://fanqienovel.com/page/7656362255679753278"
         },
         {
           "title": "盗墓：别惹那只兔子",
           "author": "墨生鹿",
-          "reads": "1.2万",
+          "reads": "1.1万",
           "intro": "【原创女主，不是女强，微万人迷，团宠，多男主，ooc致歉】 白糖因为身体原因被家人送到这个世界。 在这个世界遇到了很多人，他们都对她很好。 除了老是喜欢摸她的毛，说一些奇奇怪怪的话。 她的窝也总是会莫名其妙的被挪到别的地方.......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2002e780b7c0392c2480e3d8eade67ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=OVOdXvc3Pgj1%2BiNQaDkNDeZsbc8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2002e780b7c0392c2480e3d8eade67ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=P0mOYOdmlibU2G4lxAnDd5Isz9s%3D",
           "url": "https://fanqienovel.com/page/7674466970539936830"
-        },
-        {
-          "title": "当满级少东家穿越到盗墓世界",
-          "author": "犯困了的奶牛",
-          "reads": "9801",
-          "intro": "寒萧是名满天下的大宋第一侠客，是官家在朝野最信任的左右手，是不羡仙的东家，是不见山巨子的知己，也是未央城的座上宾。 出走半生，圆了江湖梦， 但大侠的三十六岁， 他选择了退隐江湖，回到竹林居了，养起了一个小崽崽。 寒萧给小崽子起了一个名字，叫寒念， 一路走来，挚友分别，故人长绝，而他也在养崽子的第十年的某一日长睡不起， 当寒萧再睁眼，又变成了一个豆丁，被一个姓张的神秘组织捡了回去。 成为张海萧， 先有干娘张海琪 再有张海侠张海楼两个弟弟。 前世的爱恨怨憎也一并追来，两个世界也融合在一起。 本文又名大宋第一白月光来到现代稳定发挥，养海侠海楼黑瞎子，坐镇南部档案，又和九门二月红差点在幻境拜堂，后招惹张大佛爷，被张小鱼齐八爷认为是敢拔老虎须的万人迷之旅",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a2e8555943f37215f3dfce8ed6a7d12~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=%2BidBHYGA7yknBFXolAQb2O9TCGI%3D",
-          "url": "https://fanqienovel.com/page/7696914723765242942"
         },
         {
           "title": "盗笔：情人越多越气派",
           "author": "想想怎么取昵称",
-          "reads": "9213",
+          "reads": "1万",
           "intro": "盗墓 + 万人迷 + 团宠 + 微群像 + 轻松 + 爆笑 + 双向奔赴 + 成长 + 1vN逆后宫+非典型万人迷 祀伏离一觉醒来，从克苏鲁调查员预备役，变成了海底墓里从天而降的“天降系”？砸晕了吴家小三爷，被哑巴张拿手指掐着后颈问来历，还被一个戴墨镜的奸商当成了会说话的“小尾巴”。 好在她有金手指——一颗会roll点的骰子，虽然这骰子不太正经。 更离谱的是她的人格魅力似乎出了bug。 被她捏过脸的吴邪兜里多了颗夜明珠； 被她摸过手相的哑巴默默递上银行卡; 被她五块十块使唤的黑瞎子，嘴上骂她“色狐狸”，转头就为她揍了张家人; 被她用“学术研究”名义戳过腹肌的健身房女路人，上门来要她负责…… 祀伏离：“等一下，你们百岁老人谈恋爱都是这么直接的吗？我还年轻！” 张起灵（捂住她的耳朵）:“不用听，他乱说。” 黑瞎子（咬烟笑）:“色狐狸，改天等于下辈子。” 张海盐（掏出账单）:“海离妹妹，清白费什么时候结一下？” ……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2occ89fb2f44e745f28ce0b2a83569a097~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=yd2CoHzR39ESwvw4GNuqmkhahS8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od9e7a350c7e06872e9395198c1e8bcfa~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=%2BZ5GnJtHQA1WknbpAdJukNbabQo%3D",
           "url": "https://fanqienovel.com/page/7644730890534276121"
         },
         {
-          "title": "沙海：救命！我身边都是狂徒！",
-          "author": "山野里的青提",
-          "reads": "8698",
-          "intro": "【occ警告，张家人，没有金手指，微万人迷，青梅竹马。非女强，女主不恋爱脑。一切以女主为主。一点点虐。】 【全员暧昧向，人物不定期出现。】 【主剧情，沙海十重启。】 我叫姜念初，是个普普通通的高中生，生活平淡幸福，顺风顺水，有一对爱我的父母。 我以为我会一直这样下去，直到有一天，我救了一个叫黎簇的少年，一切都变了。 —— 汪家覆灭了，大战结束了，可这场大战死的只有他一个人。 汪灿/程辞：“小初，对不起，还有，我爱你。” 姜念初：“说好要一起回家的，你失约了。” ﹉ 姜念初：“吴邪，一切都结束了，就当我们从来都没有认识过。” 吴邪：“你瘦了。” ﹉ 黑瞎子：“欠我一顿饭啊。” 张起灵：“未婚妻。” 王胖子：“妹子，喜来眠开张了，有空来吃饭啊。” ﹉ 姜念初：“我要出国了。” 黎簇：“我等你。” ﹉ 刘丧：“我不是他。” 姜念初：“我知道。” 时隔许久，远方再次传来的，是故人命不久矣的消息。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o50daecd14190770a9e0126edff00f078~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=%2BO21zNshc05fPXT2zq4sE%2FMB%2BzY%3D",
-          "url": "https://fanqienovel.com/page/7649333686441102398"
+          "title": "全家刑侦天花板，我负责把救命喊",
+          "author": "锦川拾月",
+          "reads": "1万",
+          "intro": "【刑侦+悬疑+单元破案+犯罪】 　　平平无奇的警校毕业生姜眠全家都是大佬。 　　父亲是公安部特聘刑侦专家，母亲是痕迹检验天花板，哥哥是重案组史上最年轻组长，姐姐是卧底三年端掉跨境团伙的传奇。 　　她的入职目标很简单，躺平到退休。 　　谁知第一天，她刚在工位上铺好午睡小毯子，脑子里叮一声： 　　【恭喜宿主绑定神探系统，请在十分钟内预测连环凶杀案下一位受害者。】 　　姜眠：？？？ 　　每个人都以为姜眠是靠家里进来的关系户，都在等她出丑。 　　碎尸案里她随口一句话，哥哥连夜提审，抓到真凶。 　　绑架案里她打着哈欠瞥了眼监控，父亲立刻锁定绑匪的车。 　　全家连夜开会，气氛凝重。 　　爸爸：“眠眠最近……是不是开窍了？” 　　姜眠抱紧小毯子：完了，系统要藏不住了。 　　【一句话简介】 　　全家刑侦大佬，只有我想当咸鱼。 　　系统：不，你不想。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bf9c6eea5cd461221cf1d861242b92e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=FJzV%2F0CbbSPYmQTfUA%2BhBXosZWs%3D",
+          "url": "https://fanqienovel.com/page/7694324967520865305"
         },
         {
-          "title": "刑侦谜案集2",
-          "author": "言希初",
-          "reads": "8453",
-          "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o485280d0f941ba44390e2de86a205511~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=cUOo%2BYq5RfzIqhgoUGMyzyj3Oig%3D",
-          "url": "https://fanqienovel.com/page/7698008949131332632"
+          "title": "当满级少东家穿越到盗墓世界",
+          "author": "犯困了的奶牛",
+          "reads": "1万",
+          "intro": "寒萧是名满天下的大宋第一侠客，是官家在朝野最信任的左右手，是不羡仙的东家，是不见山巨子的知己，也是未央城的座上宾。 出走半生，圆了江湖梦， 但大侠的三十六岁， 他选择了退隐江湖，回到竹林居了，养起了一个小崽崽。 寒萧给小崽子起了一个名字，叫寒念， 一路走来，挚友分别，故人长绝，而他也在养崽子的第十年的某一日长睡不起， 当寒萧再睁眼，又变成了一个豆丁，被一个姓张的神秘组织捡了回去。 成为张海萧， 先有干娘张海琪 再有张海侠张海楼两个弟弟。 前世的爱恨怨憎也一并追来，两个世界也融合在一起。 本文又名大宋第一白月光来到现代稳定发挥，养海侠海楼黑瞎子，坐镇南部档案，又和九门二月红差点在幻境拜堂，后招惹张大佛爷，被张小鱼齐八爷认为是敢拔老虎须的万人迷之旅",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a2e8555943f37215f3dfce8ed6a7d12~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=u5Pm3Gr1SY25q2aXJX1xrDC315g%3D",
+          "url": "https://fanqienovel.com/page/7696914723765242942"
         },
         {
-          "title": "将明【刑侦】",
-          "author": "墨昭荧",
-          "reads": "8106",
-          "intro": "【女法医】×【男队长】 【刑侦】+【悬疑】+【双强】+【日久生情】 宋辞来市局的第一天，就在案情分析会上放了一张被割下的生殖器的尸检照片，全场男警察面面相觑，她面不改色讲完八分钟，合上电脑走人。 顾骁坐在主位，以为这就是她的全部， 冷静，专业。 结果当晚他在酒吧检查，看到她被男人搭讪，嘴角带笑，他以为她是情场老手，两副面孔。 后来······ 从误会她、到注意到她、到放不下她，只用了三个案子的时间。 尸体不会说谎，说谎的一直都是活人， 天将明未明，真相将出未出，感情也将定未定。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of6ee0a25d6e392f9a77d52406f15f2da~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=EUpg1BeRsVnHI%2Fy6oqyBnIgPosM%3D",
-          "url": "https://fanqienovel.com/page/7696020197617978392"
+          "title": "天才法医：开局看见尸体词条",
+          "author": "桥饮高粱",
+          "reads": "9728",
+          "intro": "〔悬疑+天才法医VS雅痞刑警队长+词条+多重反转+胆小可入〕 作为市局最年轻的首席法医，纪慈只想准点下班。 毕竟活人太虚伪，满大街都是谎言。 只有解剖台上的尸体最诚实，头顶还会自动刷新【真相词条】 豪门患病妻子哭着说“可不可以不要治好我的病，这样我就没那么爱他了”。 结果豪门丈夫头顶的词条却是【盗窃犯】 而患病妻子的词条更是【痊愈】 他杀，还是自杀？ 外界歌颂的感情究竟有几分真实？ 五百万粉丝的大孝子网红痛哭母亲昨晚遇害，老太太尸体词条却写着： 【已经死亡三百六十五天的“昨日死者”】 恶霸少年生日当天暴毙，头顶词条： 【被三个人同时杀死三次，最后死于慈父之手】…… 纪慈手起刀落，一刀一个反转铁证，成了警界闻风丧胆的“人形破案外挂”。 直到市局空降了那位斯文败类的重案组长谢凛。 纪慈看着他头顶那行血淋淋的词条，一整个人都不会了： 【倒计时365天：将死于你手术刀下的枕边人】 …… 【小剧场】 “纪法医天天盯着我看，是想现在要我的命，还是要我的人？” 纪慈看着倒计时，诚恳发问： “如果我说，我只是想保住我的五险一金，你信吗？”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc3fee1c3f0604b27333f6a9e0bc399d3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=nDfZPnQHfpgES9A7P51YEPzW7JI%3D",
+          "url": "https://fanqienovel.com/page/7705068154296224830"
         },
         {
           "title": "刑侦日常：高冷法医女友，瞒不住",
           "author": "晚晚有话说",
-          "reads": "8505",
+          "reads": "8663",
           "intro": "滨海市局皆知，刑警支队长陆景安雷厉风行、手段狠辣，法医科之花苏令仪清冷孤傲、生人勿近。外人以为两人联手办案是冰山撞磐石，只有警局的监控死角知道：警戒线后，陆景安借着挡风把人圈在怀里偷捏软腰；解剖室里，苏令仪戴着无菌手套，被某人借着递样本的名义勾了指尖。连环凶案接踵而至，两人默契破局，而在血色迷雾背后，是独属于他们心照不宣的炽热心跳与极致拉扯。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe706307d779ad5625a5dc79ba5136ef3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=a%2FYkM7Sgog3VhcoLB3xtM42o1vA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe706307d779ad5625a5dc79ba5136ef3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=omj4dZ7VWTWYfC6JdU2Tm4h5rcg%3D",
           "url": "https://fanqienovel.com/page/7704275833522768920"
+        },
+        {
+          "title": "刑侦谜案集2",
+          "author": "言希初",
+          "reads": "8342",
+          "intro": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o485280d0f941ba44390e2de86a205511~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=ZCUlcXdZFbPsSCGZMA7B87F7zLA%3D",
+          "url": "https://fanqienovel.com/page/7698008949131332632"
+        },
+        {
+          "title": "沙海：救命！我身边都是狂徒！",
+          "author": "山野里的青提",
+          "reads": "8249",
+          "intro": "【occ警告，张家人，没有金手指，微万人迷，青梅竹马。非女强，女主不恋爱脑。一切以女主为主。一点点虐。】 【全员暧昧向，人物不定期出现。】 【主剧情，沙海十重启。】 我叫姜念初，是个普普通通的高中生，生活平淡幸福，顺风顺水，有一对爱我的父母。 我以为我会一直这样下去，直到有一天，我救了一个叫黎簇的少年，一切都变了。 —— 汪家覆灭了，大战结束了，可这场大战死的只有他一个人。 汪灿/程辞：“小初，对不起，还有，我爱你。” 姜念初：“说好要一起回家的，你失约了。” ﹉ 姜念初：“吴邪，一切都结束了，就当我们从来都没有认识过。” 吴邪：“你瘦了。” ﹉ 黑瞎子：“欠我一顿饭啊。” 张起灵：“未婚妻。” 王胖子：“妹子，喜来眠开张了，有空来吃饭啊。” ﹉ 姜念初：“我要出国了。” 黎簇：“我等你。” ﹉ 刘丧：“我不是他。” 姜念初：“我知道。” 时隔许久，远方再次传来的，是故人命不久矣的消息。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o50daecd14190770a9e0126edff00f078~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=kF0aa6DlhdZLoRb1%2FcGVyad%2FazM%3D",
+          "url": "https://fanqienovel.com/page/7649333686441102398"
+        },
+        {
+          "title": "将明【刑侦】",
+          "author": "墨昭荧",
+          "reads": "8076",
+          "intro": "【女法医】×【男队长】 【刑侦】+【悬疑】+【双强】+【日久生情】 宋辞来市局的第一天，就在案情分析会上放了一张被割下的生殖器的尸检照片，全场男警察面面相觑，她面不改色讲完八分钟，合上电脑走人。 顾骁坐在主位，以为这就是她的全部， 冷静，专业。 结果当晚他在酒吧检查，看到她被男人搭讪，嘴角带笑，他以为她是情场老手，两副面孔。 后来······ 从误会她、到注意到她、到放不下她，只用了三个案子的时间。 尸体不会说谎，说谎的一直都是活人， 天将明未明，真相将出未出，感情也将定未定。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of6ee0a25d6e392f9a77d52406f15f2da~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=LEVzgH42H3htAk0goPo6s%2F8uH%2Fo%3D",
+          "url": "https://fanqienovel.com/page/7696020197617978392"
         },
         {
           "title": "盗墓：小哥捡的兔子成精了",
           "author": "苦瓜拌折耳根",
-          "reads": "7749",
+          "reads": "7862",
           "intro": "白茸挨了一道雷，从修仙界掉进了格尔木疗养院。 修为受损，化不了人，楼里还有东西追着她跑。 她好不容易逃到窗边，瞧见梯上有个活人，便朝他伸来的掌心一扑。 借个地方躲躲，行不行？ 张起灵低头看了片刻，把这只灰扑扑的白兔捞进了口袋。 从此，队伍里多了一张吃饭的嘴。 她会辨毒，会疗伤，遇到邪物先竖耳朵。胆子小得很，同伴受了伤，又肯一瘸一拐地跑回来。 阿宁给她留药，胖子替她找吃的，吴邪忙着研究兔子究竟能听懂多少话。 张起灵话最少，出发前却总要摸一摸口袋。 后来，口袋空了。 一个姑娘站在他面前，伸手拉住他的衣角。 “这回，我能自己走了。” 他看着她，伸出了手。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of7b9ba87ec5014ad6df22df4174a3f56~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797148073&x-signature=xAPqAmwN%2BftWphigiVTPTG7rEYg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of7b9ba87ec5014ad6df22df4174a3f56~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797237095&x-signature=xasZtpo2OY9z%2FFjAWxzQ%2B2N2gcM%3D",
           "url": "https://fanqienovel.com/page/7703412446010018840"
         }
       ]

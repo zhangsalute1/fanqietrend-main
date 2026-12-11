@@ -1,72 +1,65 @@
 {
   "type": "种田",
-  "date": "2026-12-10",
-  "prev_date": "2026-12-09",
+  "date": "2026-12-11",
+  "prev_date": "2026-12-10",
   "category": {
     "name": "种田",
     "trend": {
-      "new_count": 1,
-      "dropped_count": 1,
-      "new_books": [
-        "小尼姑下山，嫁猎户吃肉吃到饱"
-      ],
-      "dropped_books": [
-        {
-          "title": "两次被卖，冲喜丫鬟被婆家宠上天",
-          "intro": "八年前，她为救父被卖。 八年后，她满怀期盼归家，却被至亲一碗药再次出卖。 苏清荷以为，这辈子注定命如草芥。 一身红衣，她走进了婆家——冲喜。 人人都等着看她守寡、被弃、沦为笑柄。 谁知，病弱夫君在她进"
-        }
-      ],
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
       "top_risers": [
         {
-          "title": "关北开荒记",
-          "change": "+2"
+          "title": "姐妹群穿！杀杀杀！极品跪求饶命",
+          "change": "+3"
         },
         {
-          "title": "我在书院门口开小卖部",
-          "change": "+2"
+          "title": "秀才家的傻妻是个小福星",
+          "change": "+1"
         },
         {
-          "title": "穿成寡妇被卖带公婆分家一胞三胎",
-          "change": "+2"
+          "title": "你攀高枝，我带崽逃荒养出异姓王",
+          "change": "+1"
         }
       ],
       "top_fallers": [
         {
           "title": "古代宝妈通两界，荒年粮肉满仓",
-          "change": "-1"
+          "change": "-2"
         },
         {
-          "title": "你攀高枝，我带崽逃荒养出异姓王",
-          "change": "-1"
+          "title": "荒年：被卖给傻夫后，我采药暴富",
+          "change": "-2"
         },
         {
-          "title": "乱世灾荒，我靠酒店系统装神仙",
+          "title": "铜镜通古今，每天两块钱她翻身了",
           "change": "-1"
         }
       ],
       "reads_growth": [
         {
-          "title": "傻女嫁傻夫，全村都看走眼了",
-          "growth": "+5000"
+          "title": "假娘子又如何，撒个娇糙汉又舔了",
+          "growth": "+2.0万"
         },
         {
-          "title": "姐妹群穿！杀杀杀！极品跪求饶命",
-          "growth": "+4000"
+          "title": "睁眼被卖？我搬空全家带爹妹断亲",
+          "growth": "+1000"
         },
         {
-          "title": "睁眼被卖？我搬空家底独自逃荒",
+          "title": "关北开荒记",
           "growth": "+1000"
         }
       ],
-      "summary": "新增1本上榜；1本掉出（《两次被卖，冲喜丫鬟被婆家宠上天》）；《关北开荒记》排名上升+2位；《傻女嫁傻夫，全村都看走眼了》阅读量+5000。"
+      "summary": "《姐妹群穿！杀杀杀！极品跪求饶命》排名上升+3位；《假娘子又如何，撒个娇糙汉又舔了》阅读量+2.0万。"
     },
     "books": [
       {
         "title": "假娘子又如何，撒个娇糙汉又舔了",
         "author": "大富金安",
-        "reads": "14.6万",
+        "reads": "16.6万",
         "intro": "【重欲恋爱脑糙汉VS丰腴娇气包作精】 【生理性喜欢，恶毒女配觉醒，双洁甜宠，性张力拉爆】 沈惊鹊做了个噩梦。 梦里，她嫌弃丈夫谢峥落魄贫穷，作践他、凌辱他！还给他戴绿帽！ 未曾想，失忆糙汉背景显赫，恢复记忆后，将她做成人彘。 吓醒后，沈惊鹊只想抱紧谢峥这条大腿。 【叮！检测到宿主超强求生欲，绑定签到系统】 【每日签到，随机掉落金疮药、解毒丹、灵泉水、合欢水、多胎丸……】 【技能兑换：神医针灸、经商管理、武艺防身、琴棋书画……】 沈惊鹊眼睛一亮：男人要哄，银子要赚，小命更要紧！ 于是，白天她靠系统攒家底、刷好感，晚上被糙汉夫君搂在怀里亲得腿软。 原女主杀来的时候，沈惊鹊慌了：这次不会真的要被做成人彘吧？ 岂料，谢峥抱着她根本不撒手，还当着原女主的面满城炫耀，“我的鹊鹊，配得上世间最好的！” 她想开医馆，太医院院判亲自登门；她想买药材，各地药行会首连夜赶来，主动奉上最好的货源。 高冷暴君为她破例，朝堂重臣争着替她办事，边关将领见了她也要俯首听命！ 沈惊鹊被宠得晕头转向：“夫君，你给的也太多了，我还不起。” 谢峥低头吻她，语气理所当然：“我的人，我的权，我的一切，本就该是你的。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o88a595eb5407e17c8634b15eddf84ad4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=HMdc%2B5K8WdMi0ro7ATuoaPqHXy0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o88a595eb5407e17c8634b15eddf84ad4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=aOEdgVD7ruEDZ2ccZYuXDIhM6jY%3D",
         "url": "https://fanqienovel.com/page/7695695771298974782"
       },
       {
@@ -74,23 +67,15 @@
         "author": "飞鸭子",
         "reads": "8.4万",
         "intro": "傻女嫁傻夫，全村人都来看热闹。 张玉禾穿越第一天，就坐在一顶破花轿里，要嫁给一个老光棍。她装疯卖傻逃了出来，转头被继母一床破被扔出家门，连柴房都不让住。 走投无路，她嫁给了村里另一个傻子——一个住破庙、连自己名字都说不清的男人。 一个疯，一个傻。全村人都笑：这俩人凑一块，不出三个月准饿死。 张玉禾懒得解释，拉着他挖葛根、打野猪、做香，日子一天天过起来。 可木头身上有些地方不对劲。 他劈柴的姿势像练过刀，杀野猪时那一刀又准又狠，他自己都说不明白“手怎么会”。 他脖子上挂着一块玉，红绳系着，贴身藏着。有人问，他就摇头，说不清那是什么，只知道“不能丢”。 直到有一天，一个外乡人路过，盯着那块玉看了半晌，扑通一声跪了下去。 全村人都傻了。 那个被他们笑了三年的傻子，到底是什么人？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o662135880882b17b539675b272a8d7dd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=VUNY3hTrMuVKqw6x3WMtmr1YKZ4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o662135880882b17b539675b272a8d7dd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=T7IymNV8OCyEtakHU1mJ5BTbIxw%3D",
         "url": "https://fanqienovel.com/page/7694686322954357822"
-      },
-      {
-        "title": "古代宝妈通两界，荒年粮肉满仓",
-        "author": "木乔乔",
-        "reads": "6.3万",
-        "intro": "【囤货+从无到有+双向奔赴+爽文+无cp】旱灾丧夫，晚夏和年幼的孩子被族老赶回娘家； 娘家日子也不好，粮食越吃越少，水也快没了，可雨迟迟不来。 娘为了省粮食硬生生饿晕，晚夏心里发苦。 老天，能不能给条活路！ 再睁眼，晚夏看到水哗啦啦的流； “咱这活虽然挣的少，但能带回家做，你一边看娃一边把钱挣了，你说说是不是很好？” “一根八毛，一天挣个十几二十块，家里水电吃饭钱不就够了？” 晚夏举手：我做！ 从此，一块五一斤的大米，买！ 两元一袋的细盐，买！ 六块一斤的猪板油，买！ 还有不要钱的自来水，随便装！ 晚夏庆幸回了娘家，带领娘家做手工活挣钱。 干旱？荒年？囤满肉蛋米面，坐看抢她田地屋子族老苦兮兮后悔求口吃的！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oebb912d3b8776c8c76bba24b231fc8f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=UmoOo5S%2B3rIgS%2F%2F9zmPsYvVgIvs%3D",
-        "url": "https://fanqienovel.com/page/7641050627694414873"
       },
       {
         "title": "秀才家的傻妻是个小福星",
         "author": "月下斜影",
-        "reads": "6.2万",
+        "reads": "6.1万",
         "intro": "杏花村老陆家有个傻闺女阿福，过了及笄之年仍无人问津，常被村里的长舌妇做笑料谈论。 即便如此，傻闺女阿福仍旧被陆家二老视为掌上明珠。 都说傻人有傻福。 在一次机缘巧合之下，傻阿福救了隔壁村落水的秀才老母，隔了几日便被秀才家求娶。 老陆家一时成了村里人的谈资，村民都觉得秀才读书读傻了，娶个傻子进门，不是自毁前程？都等着看他们的笑话。 等来等去，秀才家的笑话没看见，小两口的日子却是越过越旺……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8cde9982e8317e53e456c108c2f5a1a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=7ieTVtTfSBw3RZIQWdB14FHInNc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8cde9982e8317e53e456c108c2f5a1a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=AwMtI%2FeiS2p1EAnXN3PUAEz5UQw%3D",
         "url": "https://fanqienovel.com/page/7697954211375369278"
       },
       {
@@ -98,15 +83,23 @@
         "author": "一瓶雪花膏",
         "reads": "5.6万",
         "intro": "【无cp+系统+边关+医术+种田+打猎+囤粮+逃荒+群像+马甲】 陆湘湘穿越了。 睁眼就看到新的身体被捅了个对穿，还有一双儿女跪在血泊里哭。 看着身上那血沫横飞的碎肉，她疼的两眼一黑，差点背过气去。 万幸！穿越前她是医学博士，穿越后还带了系统空间，陆湘湘深吸一口气，咬牙给自己清创做手术。 养好伤后，抓鱼打猎卖药材，带着儿女吃饱饭。 只是…… 前夫哥，你的高枝儿，怎么看我的眼神越来越不对劲儿了？ 不好，前夫哥，你要失宠喽…… 要说这边关啊就是不太平，刚过上几天好日子，就遇上寒疫大爆发，送走寒疫，北狄打来了，破城入关，杀烧抢掠…… 陆湘湘立马带着两个孩子开启逃荒模式。 只是…… 跟她走的这几个人，怎么个个不普通啊？ 六十岁的老太太，竟然是江湖上令人闻风丧胆的女杀手？ 不会说话的哑巴，竟然箭术超群，百步穿杨？ 胆小如鼠的黑瘦女人，竟然力大无穷？ 被人强塞到手里的半死少年，竟然是未来战神？还率十万大军把她堵在家里：阿姐，这天下姓什么，你来定！！！ 陆湘湘：有些苦恼哦。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obb4c540f3fca386e97e92af745215490~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=osoZBysIVNqMg8ExTePFWqggOdU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obb4c540f3fca386e97e92af745215490~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=ivTebWe2ZyrsL%2FCsEmTYxtDvV64%3D",
         "url": "https://fanqienovel.com/page/7658703503132462104"
+      },
+      {
+        "title": "古代宝妈通两界，荒年粮肉满仓",
+        "author": "木乔乔",
+        "reads": "5.6万",
+        "intro": "【囤货+从无到有+双向奔赴+爽文+无cp】旱灾丧夫，晚夏和年幼的孩子被族老赶回娘家； 娘家日子也不好，粮食越吃越少，水也快没了，可雨迟迟不来。 娘为了省粮食硬生生饿晕，晚夏心里发苦。 老天，能不能给条活路！ 再睁眼，晚夏看到水哗啦啦的流； “咱这活虽然挣的少，但能带回家做，你一边看娃一边把钱挣了，你说说是不是很好？” “一根八毛，一天挣个十几二十块，家里水电吃饭钱不就够了？” 晚夏举手：我做！ 从此，一块五一斤的大米，买！ 两元一袋的细盐，买！ 六块一斤的猪板油，买！ 还有不要钱的自来水，随便装！ 晚夏庆幸回了娘家，带领娘家做手工活挣钱。 干旱？荒年？囤满肉蛋米面，坐看抢她田地屋子族老苦兮兮后悔求口吃的！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oebb912d3b8776c8c76bba24b231fc8f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=mW%2Fj6dvcyllvfepClVl0LMTq0ak%3D",
+        "url": "https://fanqienovel.com/page/7641050627694414873"
       },
       {
         "title": "睁眼被卖？我搬空家底独自逃荒",
         "author": "昭木",
         "reads": "5.5万",
         "intro": "【天灾+穿越重生+空间+囤货+逃荒+乱世+家长里短】【评分刚出，后面会涨的哈】 （有男主，但是非常晚，在安顿下来之后才相遇了，路上都是独自逃荒的，男女主是各取所需，不存在摘桃子一说。） 周二丫重生了！重生后才发现自己原来还是个穿越者。 这一世，她还没有被卖给隔壁村的傻子当媳妇，也还没有流掉孩子，甚至她的孩子还没到来。 她重生那一日，看着跟往常并没什么区别，天空依旧灰蒙蒙的，冷冽的寒风刺骨，仿佛明天就会迎来一场大雪。 但是只有周二丫知道，今年冬天是不会下雪了，明天春天也不怎么下雨，大干旱很快就要来了，到了明年秋天，就该卖儿鬻女了。 刻薄的爷奶，恶毒的大伯一家，愚孝的爹娘，吃人的世道，老天爷都不给活路的天崩开局，她却想活下去。 她发誓不再重蹈覆辙，决定一人独自逃荒。 这一路上天灾人祸不断，旱灾、蝗灾、饥荒、瘟疫、战乱……，且看她如何跨过一道道难关，最终找到落脚地，开启种田大业。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41ea9e7439dfffc11733bd893a85038f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=lljsolj8UDf1bKCXRJpPA650Rh0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41ea9e7439dfffc11733bd893a85038f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=IRLFNYAv9cQVJXbIrD6yHgdhozQ%3D",
         "url": "https://fanqienovel.com/page/7665695788491623449"
       },
       {
@@ -114,7 +107,7 @@
         "author": "行苇",
         "reads": "4.4万",
         "intro": "温润高大书生vs泼辣记仇小寡妇 古风种田，农家生活，温馨日常，双洁，不虐，互相喜欢却不自知。 男主是教书先生，不考科举，不做官。 沈案搬回老宅住的第一日，村长就告诉他，他旁边住着一个小寡妇。 才刚嫁过来就死了汉子，性子泼辣的厉害，又小气又记仇，让他没事千万别惹她。 他一再小心，自己种的丝瓜仍被那小寡妇用剪刀剔了头。 被他撞见个正着还瞪着一双杏眼问他服不服。 他当然不，不敢说不服。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob353e90aa6b993f82846d345b7c5c0ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=mPm%2FXN%2F08o27d4WhwW8HpjRNg80%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob353e90aa6b993f82846d345b7c5c0ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=GLnHtSlAoDeASmD2nhwE47KEsqo%3D",
         "url": "https://fanqienovel.com/page/7660062221828901912"
       },
       {
@@ -122,31 +115,31 @@
         "author": "柴小妞",
         "reads": "3.6万",
         "intro": "穿越、空间、商城、涅渣、致富. 新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc8992f96204d5d31574d9d7c55bf6eb8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=4yIJujF4Uc6sRkZkIAAwmF98X%2BI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc8992f96204d5d31574d9d7c55bf6eb8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=OJVHA008%2FhOXRsUpjzJfh6bJ0NM%3D",
         "url": "https://fanqienovel.com/page/7699112083211684889"
+      },
+      {
+        "title": "睁眼被卖？我搬空全家带爹妹断亲",
+        "author": "一叶灯花",
+        "reads": "3.1万",
+        "intro": "【穿越+种田+虐渣+空间+家长里短+逃荒+爽文】末世的赵小月为寻找物资，被男友推入丧尸群中身死。 一睁眼，成了云州西水村的小农女，开局就被恶毒奶奶设计毁掉清白，卖给老鳏夫。 她打晕恶毒奶奶，反手把恶毒奶奶和老鳏夫锁进一屋。 老鳏夫还想强抢？没门！直接一刀砍了。 带着六岁的妹妹断亲单过，全村人都等着看笑话。 两个丫头片子，能活过冬天？ 住窝棚，没钱没粮，赵小月不慌，手握空间灵泉，上山打猎采药赚钱，别人啃树皮她家顿顿都有肉。 极品眼馋，上门抢夺，她暴打极品，反手搬空极品一家。 没想到失踪半年的爹突然回来了，并带回惊天消息。 灾难来袭，外敌入侵，流民屠村，赵小月赶着驴车，揣着空间，带爹妹一路南下。 做生意，种药材，开铺子，在古代也能把日子过得风生水起。 只是，顺手从死牢里捞出来的男人，为啥看她的眼神总是不对劲？",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8b4fc833fd9b94660a652f8df51db6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=1H3gtaalZ3i7qNh2UrDvqexwtuw%3D",
+        "url": "https://fanqienovel.com/page/7697165812913687577"
       },
       {
         "title": "铜镜通古今，每天两块钱她翻身了",
         "author": "青柠加冰",
         "reads": "3万",
         "intro": "五两银子，叶家要把她卖了给堂哥交束脩。 　　叶茯苓跪在祠堂里，伯母按着她的手往卖身契上戳。亲爹连个屁都不敢放。 　　亲娘李冬梅豁出去了，拿两亩嫁妆田换了一纸和离书，带着她和妹妹净身出户。 　　全家人等着看笑话：三个女人，没田没房没银子，能活几天？ 　　可没人知道，叶茯苓从叶家顺走的那面旧铜镜里，传出一个姑娘的声音。 　　“你能听见吗？我叫罗雨真，你在哪个朝代？” 　　铜镜通古今，每天得两块钱。 　　现代的两块钱，也能让她这个古代人翻身吗？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7373f021e83e8fffab05fc6577f28936~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=SETV53Fi%2Blsic5eaNDhM1C%2B4DAI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7373f021e83e8fffab05fc6577f28936~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=LCCefhM6ybYUzzHjol%2FoXt5AFMA%3D",
         "url": "https://fanqienovel.com/page/7704967795838028825"
-      },
-      {
-        "title": "睁眼被卖？我搬空全家带爹妹断亲",
-        "author": "一叶灯花",
-        "reads": "3万",
-        "intro": "【穿越+种田+虐渣+空间+家长里短+逃荒+爽文】末世的赵小月为寻找物资，被男友推入丧尸群中身死。 一睁眼，成了云州西水村的小农女，开局就被恶毒奶奶设计毁掉清白，卖给老鳏夫。 她打晕恶毒奶奶，反手把恶毒奶奶和老鳏夫锁进一屋。 老鳏夫还想强抢？没门！直接一刀砍了。 带着六岁的妹妹断亲单过，全村人都等着看笑话。 两个丫头片子，能活过冬天？ 住窝棚，没钱没粮，赵小月不慌，手握空间灵泉，上山打猎采药赚钱，别人啃树皮她家顿顿都有肉。 极品眼馋，上门抢夺，她暴打极品，反手搬空极品一家。 没想到失踪半年的爹突然回来了，并带回惊天消息。 灾难来袭，外敌入侵，流民屠村，赵小月赶着驴车，揣着空间，带爹妹一路南下。 做生意，种药材，开铺子，在古代也能把日子过得风生水起。 只是，顺手从死牢里捞出来的男人，为啥看她的眼神总是不对劲？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8b4fc833fd9b94660a652f8df51db6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=ddYLfA1j97TgB7WYURf%2BBCxQ8LE%3D",
-        "url": "https://fanqienovel.com/page/7697165812913687577"
       },
       {
         "title": "流放？我赚钱养家废太子貌美如花",
         "author": "今妍如昔",
         "reads": "2.7万",
         "intro": "种田+美食+经商+权谋+1V1+双洁+无空间无系统 闻佳音刚穿成太子妃，就要跟随废太子一起流放。 临时搭建起东宫草台班子：废太子是一号大股东，她担任CEO，护卫侍妾丫环都是员工。 在闻佳音的带领下，三千里流放变成了组团实地考查。 美食、经商、基建、种田、水利、刺绣、出版……闻佳音立志要做北地第一女首富。 北地创业第一桶金是废太子提供的？那他就安安静静当个美男子，她养他。 可是养着养着，她发现废太子越来越不对劲。 “夫君，东宫铁甲军不是卸甲归田了吗？” “娘子赚钱发军饷，他们又回来了。” “夫君，东宫暗卫队不是遣散了吗？” “听说娘子能让他们吃饱饭，他们也回来了。” “夫君，北地藩王怎么也来了？” “连年灾荒，藩王家没有余粮了。听说娘子富甲天下，他们就来投奔了。” 随着废太子的势力越来越大，闻佳音也卷进了这场权谋之争的旋涡，最终凭实力被推上了至高无上的位置。 男人眼神清澈的看着她：“娘子有治国之才，这天下交给你，孤甚是放心。” 两句话简介： 烽烟乱世、连年灾荒、胡骑入侵、藩王割据。 无权无势的废太子和无空间无系统的穿越女并肩作战，一起还这世间海晏河清的故事。",
-        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o6a1a95c6ac0c4faf2007622c8d275aea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=svhmp0Z1tIt%2BQdtFA7J16w%2BOSeM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a1a95c6ac0c4faf2007622c8d275aea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=DgY%2BumBDJzQyzLbXW2l34SUqv6g%3D",
         "url": "https://fanqienovel.com/page/7701955354816433214"
       },
       {
@@ -154,47 +147,47 @@
         "author": "懒懒的一小只",
         "reads": "2.6万",
         "intro": "【女频经营流+种田基建+装神女+不掉马】 　　酒店主理人许书宁连人带自家酒店穿越到古代深山老林，被迫绑定酒店经营系统，要把一星小旅馆经营成六星级酒店，才能退休回家。 　　为了在乱世活下去，她被迫冒充神仙招揽客流。 　　后来，整个天下都在传：栖霞山上有神女，神女住在神宫里。神宫四季如春夜如白昼，有起死回生的仙丹，有日行千里的神兽，还有吃不完的食物。 　　许书宁表示：先别跪，那叫空调、电灯、头孢、皮卡和预制菜…… 　　再后来，各路诸侯纷纷跪在酒店大堂：“请神女下凡拯救苍生。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2c24a611c46c7fa34e5dc22122e70ed0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=ZOtVFiZMKZIn48COpGRoNcFTzM8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2c24a611c46c7fa34e5dc22122e70ed0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=iIh7oF4uAZF8xQmAcP%2BtCvhiOSg%3D",
         "url": "https://fanqienovel.com/page/7698978341826595902"
-      },
-      {
-        "title": "荒年：被卖给傻夫后，我采药暴富",
-        "author": "行苇",
-        "reads": "2.3万",
-        "intro": "荒年，苏柚被三两银子卖给了云坳村心智如三岁孩童的宋序。 进门第一天，大嫂便迫不及待提分家，想甩掉家中所有拖累。 苏柚道：“那就分。” 大家都觉得她疯了。 一个傻相公，一个老婆子，一个未嫁的小姑子。她一个瘦弱小姑娘要带着他们怎么活？ 可苏柚知道自己没有疯。 独眼婆婆教她那采药炮制的本事，就是她的底气。 她带着傻相公、婆婆和小姑子，进山采药，下地种田。 一家子人齐心协力，在别人吃糠咽菜的荒年，把日子过得红火富足。 婆婆和善，小姑活泼。 心智不全、干净温柔的相公也在开始慢慢恢复。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bb1d67095f06ce45971e83d75e4225e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=r9Q915IPTTgIpKcVkrDQzL0Ekvo%3D",
-        "url": "https://fanqienovel.com/page/7698650341734108184"
-      },
-      {
-        "title": "关北开荒记",
-        "author": "勇敢2026",
-        "reads": "2.3万",
-        "intro": "徐家在村里也算是富户，有房有地有牲畜，隔三差五还能吃口肉。 可惜徐景安来得不是时候，他醒来时已经在路上。 因为四叔的一场梦，全家都要搬去苦寒的关北…… 好在关北有关北的好，虽然冷，但是没有瘟疫，洪水也没有兵灾，饥荒。 …… 种田文，金手指非常小，几乎没有。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8fd06e978ea361a1439342416bb0dc4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=amMc%2BeDa3X%2F%2Byuu4xcsADtFU1yo%3D",
-        "url": "https://fanqienovel.com/page/7587694878662872126"
-      },
-      {
-        "title": "我在书院门口开小卖部",
-        "author": "我只想下班",
-        "reads": "2.2万",
-        "intro": "正是大四毕业季，沈妙她们宿舍晚上疯狂吐槽学校黑心小卖部，没想到一夜过去居然自己居然穿越到了古代同名女子沈妙身上。 母亲早早去世，父亲意外离世，无父无母只留下两间破房子。在外人眼中天崩开局，在沈妙这却是天赐良机。 宅子紧靠书院，正对街道，来来往往都是学生，还有什么钱比学生的钱更好赚的？ 上辈子从小到大被学校小卖部坑了不知道多少钱，沈妙决定好好利用绝佳地理位置，开辟京城第一家小卖部，力争将京城所有学子的钱都赚进腰包。 卖文具、卖烤肠、卖早点、卖诗文集、卖考试考点，甚至后面连作业带写都有……主打一个只要你需要，我这应有尽有，没有没关系，第二天准会上架。 你开开心心上学，我开开心心赚钱，小卖部生意蒸蒸日上。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa749a0e78512a4375a2a5a32e0c2a896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=p25X46ZIE3%2Fj46Hr76zbdx66Eqk%3D",
-        "url": "https://fanqienovel.com/page/7550574230903999512"
       },
       {
         "title": "姐妹群穿！杀杀杀！极品跪求饶命",
         "author": "曲梨瑶",
         "reads": "2.5万",
         "intro": "末世五姐妹都各自觉醒了异能，却遭人暗算刺杀身亡。 再次醒来，简若惜成了一穷二白、即将被卖给傻子当童养媳的农家女。 为供大房家的独子念书，大姐被卖到大户人家当丫鬟。 其余姐姐和母亲家里地里的活全包，成为简家的廉价劳动力兼血包。 让简若惜意外的是，前世的四个姐姐居然也一起穿来了，前世觉醒的特殊异能居然都还在。 五姐妹齐心协力，把只会吸血的简家搅得鸡飞狗跳。 爹不做人，那就撺掇母亲和离。 可谁也没想到，不做人的爹被两个女儿暴打一顿后，居然重生了......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85e2ab7b956500b21d29ae19ae660990~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=3qgYqe6elyoTCB%2FJpgHjEtmT6Pk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85e2ab7b956500b21d29ae19ae660990~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=2zahCIIlvI%2B%2BD1n8PB2kDHeZ8d4%3D",
         "url": "https://fanqienovel.com/page/7699763223901244440"
+      },
+      {
+        "title": "关北开荒记",
+        "author": "勇敢2026",
+        "reads": "2.4万",
+        "intro": "徐家在村里也算是富户，有房有地有牲畜，隔三差五还能吃口肉。 可惜徐景安来得不是时候，他醒来时已经在路上。 因为四叔的一场梦，全家都要搬去苦寒的关北…… 好在关北有关北的好，虽然冷，但是没有瘟疫，洪水也没有兵灾，饥荒。 …… 种田文，金手指非常小，几乎没有。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8fd06e978ea361a1439342416bb0dc4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=nJFYqsnCI0dB5P0IfwzFuo2kdGI%3D",
+        "url": "https://fanqienovel.com/page/7587694878662872126"
+      },
+      {
+        "title": "荒年：被卖给傻夫后，我采药暴富",
+        "author": "行苇",
+        "reads": "2.3万",
+        "intro": "荒年，苏柚被三两银子卖给了云坳村心智如三岁孩童的宋序。 进门第一天，大嫂便迫不及待提分家，想甩掉家中所有拖累。 苏柚道：“那就分。” 大家都觉得她疯了。 一个傻相公，一个老婆子，一个未嫁的小姑子。她一个瘦弱小姑娘要带着他们怎么活？ 可苏柚知道自己没有疯。 独眼婆婆教她那采药炮制的本事，就是她的底气。 她带着傻相公、婆婆和小姑子，进山采药，下地种田。 一家子人齐心协力，在别人吃糠咽菜的荒年，把日子过得红火富足。 婆婆和善，小姑活泼。 心智不全、干净温柔的相公也在开始慢慢恢复。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bb1d67095f06ce45971e83d75e4225e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=5uvzfNAcPtACNAYWTO1KI5vGxOc%3D",
+        "url": "https://fanqienovel.com/page/7698650341734108184"
+      },
+      {
+        "title": "我在书院门口开小卖部",
+        "author": "我只想下班",
+        "reads": "2.2万",
+        "intro": "正是大四毕业季，沈妙她们宿舍晚上疯狂吐槽学校黑心小卖部，没想到一夜过去居然自己居然穿越到了古代同名女子沈妙身上。 母亲早早去世，父亲意外离世，无父无母只留下两间破房子。在外人眼中天崩开局，在沈妙这却是天赐良机。 宅子紧靠书院，正对街道，来来往往都是学生，还有什么钱比学生的钱更好赚的？ 上辈子从小到大被学校小卖部坑了不知道多少钱，沈妙决定好好利用绝佳地理位置，开辟京城第一家小卖部，力争将京城所有学子的钱都赚进腰包。 卖文具、卖烤肠、卖早点、卖诗文集、卖考试考点，甚至后面连作业带写都有……主打一个只要你需要，我这应有尽有，没有没关系，第二天准会上架。 你开开心心上学，我开开心心赚钱，小卖部生意蒸蒸日上。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa749a0e78512a4375a2a5a32e0c2a896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=ovSBH064vOXXxf5QE%2B5D5GxOIKE%3D",
+        "url": "https://fanqienovel.com/page/7550574230903999512"
       },
       {
         "title": "侯府小侍妾，流放边关三年生仨",
         "author": "糖布丁",
-        "reads": "2万",
+        "reads": "2.1万",
         "intro": "【穿越+种田致富+打脸爽文+宠妻+对照组】 叶知初穿进一本《流放边关：团宠妹宝带飞全家》的书里，她不是团宠，也不是可爱的妹宝，而是国公府的一名小妾。 虽是妾室，却是夫君身边唯一的女人。 男人家世好，样貌好，身材好，她吃得很好。 穿不完的绫罗绸缎， 吃不完的山珍海味，迎来了人生巅峰。 天有不测风云，好日子没过多久，朝堂风云突变，老皇帝抄家，一家人流放边关。 夫君从人人艳羡的俊俏小郎君，变成了残废，吃喝拉撒全都要她照顾。 好在她随身带有空间，经营的小饭店跟着一起过来的。 饭店全是预制菜，冰箱里的饭菜拿了还有，拿了还有，取之不尽用之不竭。 流放途中变成她的美食之旅途。 只是重生归来的表姐，成为她的拦路虎。 表姐想要抢她的夫君，抢不走夫君就嫁给大哥，变成她的大嫂，处处压她一头。 在流放的路上处处使绊子，去到边关时也时时挖坑，都被她机智化解了，去到边关开小吃店，发家致富。 从支起一个小摊子，到开第一家小店，开很多店铺，富甲一方，成为首富，变成一品诰命夫人。 表姐气红了眼，这该是我的人生剧本。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3909c11d4585d840e33a697cc631fb60~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=qFIWoEiZDfEzJRK%2Be0W%2BSeCtjcM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3909c11d4585d840e33a697cc631fb60~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=YYjz7uicZLefgHwAsVobDXpySig%3D",
         "url": "https://fanqienovel.com/page/7703860374142979097"
       },
       {
@@ -202,7 +195,7 @@
         "author": "迦满",
         "reads": "2.1万",
         "intro": "末世精英队队长林爽引爆炸药跟丧尸潮同归于尽。 再睁眼，穿成了一个失忆的乡下农媳。 相公进山被大虫咬死，死骨未寒。 恶毒爷奶就为了十两银子，要把胎象不稳的她卖给一个死人配阴婚！ 满屋子极品冷眼算计,林爽攥紧拳头冷笑。 她一个从丧尸堆里杀出来的，能叫一个乡下老太婆拿捏了？ 生死关头，末世空间商城绑定成功。 安胎药、粮食、伤药……样样齐全，用生命值就能兑换。 她稳住胎象，当场硬刚恶毒爷奶，几句话吓得满屋极品脸白腿软。 看清公婆本心良善，她决定带着这对老实公婆和几个懂事弟妹，跟吸血老宅彻底分家单过！ 没地？自己开。没种子？空间换。没银子？后山遍坡是值钱的药材！ 开荒种田、下河摸鱼、采卖药材攒家底，粮食满仓，空间的生命值多到用不完。 三胞胎平安落地，一天天长大。 老宅极品不甘心，隔三差五上门找茬，全被林爽打了回去！ 末世大佬在古代乡村，带着公婆小叔子小姑子种田、养崽、住三进大院。 从被卖配阴婚的绝路，活成全村最眼红的泼天富贵！ 而原主的身世背后，还藏着一桩惊天秘密……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of38be8858a20b54d38b53e43d3a5fee7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=ts6JeTR%2FyB3DmLUrun0ntqh1r2c%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of38be8858a20b54d38b53e43d3a5fee7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=1I%2FrrUqZPyKEVwqqvwTRehv%2Fdeg%3D",
         "url": "https://fanqienovel.com/page/7702086918929910846"
       },
       {
@@ -210,7 +203,7 @@
         "author": "喜欢草鞋虫的邓茂",
         "reads": "1.9万",
         "intro": "郑时耘一个被过继出去的农家小子，被家人引领下走上读书科举之路，即便经历艰辛也没有放弃，自乡野布衣步步前行，稳稳的立足朝堂之上。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o027709776a72ce0d91ee60b93a9f0bbc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=On96ernrdh%2BBBjpEnWjsqjtE%2F14%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o027709776a72ce0d91ee60b93a9f0bbc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=jbYMxOfNV%2BYC9yy5q%2BZuz7xICUM%3D",
         "url": "https://fanqienovel.com/page/7688004946754538521"
       },
       {
@@ -218,7 +211,7 @@
         "author": "来顿火锅吧",
         "reads": "1.7万",
         "intro": "【落魄千金小尼姑×忠犬糙汉猎户+先婚后爱+双洁】 永昌元年，朝廷强令僧尼离寺，就地婚配。 小尼姑玉贞被迫还俗，嫁给了山下的猎户。 本以为嫁了个无地无产的穷猎户，就只能跟着他过饥一顿饱一顿的苦日子。 没想到猎户有本事，会疼人，跟了他以后，顿顿都能吃肉吃到饱。 石峰去城里卖猎物，却意外得了个小尼姑做媳妇。 本以为小尼姑清心寡欲好养活，没想到小姑娘娇气又爱哭，贪吃又爱财。 那还能怎么办？自己选的媳妇自然要宠着了。 还好家里有座山，不然还真养不起。 玉贞颤抖地指着整座大山：“你是说，这山都是咱家的？” 石峰宠溺地点头：“所以你放开了吃，管够！” “呆子，就知道吃！难怪你守着宝库还穷得叮当响！” 玉贞想，这么多的山珍野味，自家吃几辈子也吃不完，为什么不拿去换钱呢？ 于是，她开始拉着猎户搞养殖、开食肆，带领全村人把大山里的好东西一路卖到了京城。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43c76fb69991b948fcca4ca0c1891a74~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=qarDGZBurDR1qQuF%2BVMFbTJS0Pk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43c76fb69991b948fcca4ca0c1891a74~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=y%2B5TqJp5Q3qlO2ThXbLwXJ9gbQ0%3D",
         "url": "https://fanqienovel.com/page/7491235926442527769"
       }
     ]
@@ -227,68 +220,61 @@
     {
       "name": "种田",
       "trend": {
-        "new_count": 1,
-        "dropped_count": 1,
-        "new_books": [
-          "小尼姑下山，嫁猎户吃肉吃到饱"
-        ],
-        "dropped_books": [
-          {
-            "title": "两次被卖，冲喜丫鬟被婆家宠上天",
-            "intro": "八年前，她为救父被卖。 八年后，她满怀期盼归家，却被至亲一碗药再次出卖。 苏清荷以为，这辈子注定命如草芥。 一身红衣，她走进了婆家——冲喜。 人人都等着看她守寡、被弃、沦为笑柄。 谁知，病弱夫君在她进"
-          }
-        ],
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
         "top_risers": [
           {
-            "title": "关北开荒记",
-            "change": "+2"
+            "title": "姐妹群穿！杀杀杀！极品跪求饶命",
+            "change": "+3"
           },
           {
-            "title": "我在书院门口开小卖部",
-            "change": "+2"
+            "title": "秀才家的傻妻是个小福星",
+            "change": "+1"
           },
           {
-            "title": "穿成寡妇被卖带公婆分家一胞三胎",
-            "change": "+2"
+            "title": "你攀高枝，我带崽逃荒养出异姓王",
+            "change": "+1"
           }
         ],
         "top_fallers": [
           {
             "title": "古代宝妈通两界，荒年粮肉满仓",
-            "change": "-1"
+            "change": "-2"
           },
           {
-            "title": "你攀高枝，我带崽逃荒养出异姓王",
-            "change": "-1"
+            "title": "荒年：被卖给傻夫后，我采药暴富",
+            "change": "-2"
           },
           {
-            "title": "乱世灾荒，我靠酒店系统装神仙",
+            "title": "铜镜通古今，每天两块钱她翻身了",
             "change": "-1"
           }
         ],
         "reads_growth": [
           {
-            "title": "傻女嫁傻夫，全村都看走眼了",
-            "growth": "+5000"
+            "title": "假娘子又如何，撒个娇糙汉又舔了",
+            "growth": "+2.0万"
           },
           {
-            "title": "姐妹群穿！杀杀杀！极品跪求饶命",
-            "growth": "+4000"
+            "title": "睁眼被卖？我搬空全家带爹妹断亲",
+            "growth": "+1000"
           },
           {
-            "title": "睁眼被卖？我搬空家底独自逃荒",
+            "title": "关北开荒记",
             "growth": "+1000"
           }
         ],
-        "summary": "新增1本上榜；1本掉出（《两次被卖，冲喜丫鬟被婆家宠上天》）；《关北开荒记》排名上升+2位；《傻女嫁傻夫，全村都看走眼了》阅读量+5000。"
+        "summary": "《姐妹群穿！杀杀杀！极品跪求饶命》排名上升+3位；《假娘子又如何，撒个娇糙汉又舔了》阅读量+2.0万。"
       },
       "books": [
         {
           "title": "假娘子又如何，撒个娇糙汉又舔了",
           "author": "大富金安",
-          "reads": "14.6万",
+          "reads": "16.6万",
           "intro": "【重欲恋爱脑糙汉VS丰腴娇气包作精】 【生理性喜欢，恶毒女配觉醒，双洁甜宠，性张力拉爆】 沈惊鹊做了个噩梦。 梦里，她嫌弃丈夫谢峥落魄贫穷，作践他、凌辱他！还给他戴绿帽！ 未曾想，失忆糙汉背景显赫，恢复记忆后，将她做成人彘。 吓醒后，沈惊鹊只想抱紧谢峥这条大腿。 【叮！检测到宿主超强求生欲，绑定签到系统】 【每日签到，随机掉落金疮药、解毒丹、灵泉水、合欢水、多胎丸……】 【技能兑换：神医针灸、经商管理、武艺防身、琴棋书画……】 沈惊鹊眼睛一亮：男人要哄，银子要赚，小命更要紧！ 于是，白天她靠系统攒家底、刷好感，晚上被糙汉夫君搂在怀里亲得腿软。 原女主杀来的时候，沈惊鹊慌了：这次不会真的要被做成人彘吧？ 岂料，谢峥抱着她根本不撒手，还当着原女主的面满城炫耀，“我的鹊鹊，配得上世间最好的！” 她想开医馆，太医院院判亲自登门；她想买药材，各地药行会首连夜赶来，主动奉上最好的货源。 高冷暴君为她破例，朝堂重臣争着替她办事，边关将领见了她也要俯首听命！ 沈惊鹊被宠得晕头转向：“夫君，你给的也太多了，我还不起。” 谢峥低头吻她，语气理所当然：“我的人，我的权，我的一切，本就该是你的。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o88a595eb5407e17c8634b15eddf84ad4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=HMdc%2B5K8WdMi0ro7ATuoaPqHXy0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o88a595eb5407e17c8634b15eddf84ad4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=aOEdgVD7ruEDZ2ccZYuXDIhM6jY%3D",
           "url": "https://fanqienovel.com/page/7695695771298974782"
         },
         {
@@ -296,23 +282,15 @@
           "author": "飞鸭子",
           "reads": "8.4万",
           "intro": "傻女嫁傻夫，全村人都来看热闹。 张玉禾穿越第一天，就坐在一顶破花轿里，要嫁给一个老光棍。她装疯卖傻逃了出来，转头被继母一床破被扔出家门，连柴房都不让住。 走投无路，她嫁给了村里另一个傻子——一个住破庙、连自己名字都说不清的男人。 一个疯，一个傻。全村人都笑：这俩人凑一块，不出三个月准饿死。 张玉禾懒得解释，拉着他挖葛根、打野猪、做香，日子一天天过起来。 可木头身上有些地方不对劲。 他劈柴的姿势像练过刀，杀野猪时那一刀又准又狠，他自己都说不明白“手怎么会”。 他脖子上挂着一块玉，红绳系着，贴身藏着。有人问，他就摇头，说不清那是什么，只知道“不能丢”。 直到有一天，一个外乡人路过，盯着那块玉看了半晌，扑通一声跪了下去。 全村人都傻了。 那个被他们笑了三年的傻子，到底是什么人？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o662135880882b17b539675b272a8d7dd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=VUNY3hTrMuVKqw6x3WMtmr1YKZ4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o662135880882b17b539675b272a8d7dd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=T7IymNV8OCyEtakHU1mJ5BTbIxw%3D",
           "url": "https://fanqienovel.com/page/7694686322954357822"
-        },
-        {
-          "title": "古代宝妈通两界，荒年粮肉满仓",
-          "author": "木乔乔",
-          "reads": "6.3万",
-          "intro": "【囤货+从无到有+双向奔赴+爽文+无cp】旱灾丧夫，晚夏和年幼的孩子被族老赶回娘家； 娘家日子也不好，粮食越吃越少，水也快没了，可雨迟迟不来。 娘为了省粮食硬生生饿晕，晚夏心里发苦。 老天，能不能给条活路！ 再睁眼，晚夏看到水哗啦啦的流； “咱这活虽然挣的少，但能带回家做，你一边看娃一边把钱挣了，你说说是不是很好？” “一根八毛，一天挣个十几二十块，家里水电吃饭钱不就够了？” 晚夏举手：我做！ 从此，一块五一斤的大米，买！ 两元一袋的细盐，买！ 六块一斤的猪板油，买！ 还有不要钱的自来水，随便装！ 晚夏庆幸回了娘家，带领娘家做手工活挣钱。 干旱？荒年？囤满肉蛋米面，坐看抢她田地屋子族老苦兮兮后悔求口吃的！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oebb912d3b8776c8c76bba24b231fc8f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=UmoOo5S%2B3rIgS%2F%2F9zmPsYvVgIvs%3D",
-          "url": "https://fanqienovel.com/page/7641050627694414873"
         },
         {
           "title": "秀才家的傻妻是个小福星",
           "author": "月下斜影",
-          "reads": "6.2万",
+          "reads": "6.1万",
           "intro": "杏花村老陆家有个傻闺女阿福，过了及笄之年仍无人问津，常被村里的长舌妇做笑料谈论。 即便如此，傻闺女阿福仍旧被陆家二老视为掌上明珠。 都说傻人有傻福。 在一次机缘巧合之下，傻阿福救了隔壁村落水的秀才老母，隔了几日便被秀才家求娶。 老陆家一时成了村里人的谈资，村民都觉得秀才读书读傻了，娶个傻子进门，不是自毁前程？都等着看他们的笑话。 等来等去，秀才家的笑话没看见，小两口的日子却是越过越旺……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8cde9982e8317e53e456c108c2f5a1a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=7ieTVtTfSBw3RZIQWdB14FHInNc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8cde9982e8317e53e456c108c2f5a1a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=AwMtI%2FeiS2p1EAnXN3PUAEz5UQw%3D",
           "url": "https://fanqienovel.com/page/7697954211375369278"
         },
         {
@@ -320,15 +298,23 @@
           "author": "一瓶雪花膏",
           "reads": "5.6万",
           "intro": "【无cp+系统+边关+医术+种田+打猎+囤粮+逃荒+群像+马甲】 陆湘湘穿越了。 睁眼就看到新的身体被捅了个对穿，还有一双儿女跪在血泊里哭。 看着身上那血沫横飞的碎肉，她疼的两眼一黑，差点背过气去。 万幸！穿越前她是医学博士，穿越后还带了系统空间，陆湘湘深吸一口气，咬牙给自己清创做手术。 养好伤后，抓鱼打猎卖药材，带着儿女吃饱饭。 只是…… 前夫哥，你的高枝儿，怎么看我的眼神越来越不对劲儿了？ 不好，前夫哥，你要失宠喽…… 要说这边关啊就是不太平，刚过上几天好日子，就遇上寒疫大爆发，送走寒疫，北狄打来了，破城入关，杀烧抢掠…… 陆湘湘立马带着两个孩子开启逃荒模式。 只是…… 跟她走的这几个人，怎么个个不普通啊？ 六十岁的老太太，竟然是江湖上令人闻风丧胆的女杀手？ 不会说话的哑巴，竟然箭术超群，百步穿杨？ 胆小如鼠的黑瘦女人，竟然力大无穷？ 被人强塞到手里的半死少年，竟然是未来战神？还率十万大军把她堵在家里：阿姐，这天下姓什么，你来定！！！ 陆湘湘：有些苦恼哦。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obb4c540f3fca386e97e92af745215490~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=osoZBysIVNqMg8ExTePFWqggOdU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obb4c540f3fca386e97e92af745215490~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=ivTebWe2ZyrsL%2FCsEmTYxtDvV64%3D",
           "url": "https://fanqienovel.com/page/7658703503132462104"
+        },
+        {
+          "title": "古代宝妈通两界，荒年粮肉满仓",
+          "author": "木乔乔",
+          "reads": "5.6万",
+          "intro": "【囤货+从无到有+双向奔赴+爽文+无cp】旱灾丧夫，晚夏和年幼的孩子被族老赶回娘家； 娘家日子也不好，粮食越吃越少，水也快没了，可雨迟迟不来。 娘为了省粮食硬生生饿晕，晚夏心里发苦。 老天，能不能给条活路！ 再睁眼，晚夏看到水哗啦啦的流； “咱这活虽然挣的少，但能带回家做，你一边看娃一边把钱挣了，你说说是不是很好？” “一根八毛，一天挣个十几二十块，家里水电吃饭钱不就够了？” 晚夏举手：我做！ 从此，一块五一斤的大米，买！ 两元一袋的细盐，买！ 六块一斤的猪板油，买！ 还有不要钱的自来水，随便装！ 晚夏庆幸回了娘家，带领娘家做手工活挣钱。 干旱？荒年？囤满肉蛋米面，坐看抢她田地屋子族老苦兮兮后悔求口吃的！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oebb912d3b8776c8c76bba24b231fc8f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=mW%2Fj6dvcyllvfepClVl0LMTq0ak%3D",
+          "url": "https://fanqienovel.com/page/7641050627694414873"
         },
         {
           "title": "睁眼被卖？我搬空家底独自逃荒",
           "author": "昭木",
           "reads": "5.5万",
           "intro": "【天灾+穿越重生+空间+囤货+逃荒+乱世+家长里短】【评分刚出，后面会涨的哈】 （有男主，但是非常晚，在安顿下来之后才相遇了，路上都是独自逃荒的，男女主是各取所需，不存在摘桃子一说。） 周二丫重生了！重生后才发现自己原来还是个穿越者。 这一世，她还没有被卖给隔壁村的傻子当媳妇，也还没有流掉孩子，甚至她的孩子还没到来。 她重生那一日，看着跟往常并没什么区别，天空依旧灰蒙蒙的，冷冽的寒风刺骨，仿佛明天就会迎来一场大雪。 但是只有周二丫知道，今年冬天是不会下雪了，明天春天也不怎么下雨，大干旱很快就要来了，到了明年秋天，就该卖儿鬻女了。 刻薄的爷奶，恶毒的大伯一家，愚孝的爹娘，吃人的世道，老天爷都不给活路的天崩开局，她却想活下去。 她发誓不再重蹈覆辙，决定一人独自逃荒。 这一路上天灾人祸不断，旱灾、蝗灾、饥荒、瘟疫、战乱……，且看她如何跨过一道道难关，最终找到落脚地，开启种田大业。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41ea9e7439dfffc11733bd893a85038f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=lljsolj8UDf1bKCXRJpPA650Rh0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41ea9e7439dfffc11733bd893a85038f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=IRLFNYAv9cQVJXbIrD6yHgdhozQ%3D",
           "url": "https://fanqienovel.com/page/7665695788491623449"
         },
         {
@@ -336,7 +322,7 @@
           "author": "行苇",
           "reads": "4.4万",
           "intro": "温润高大书生vs泼辣记仇小寡妇 古风种田，农家生活，温馨日常，双洁，不虐，互相喜欢却不自知。 男主是教书先生，不考科举，不做官。 沈案搬回老宅住的第一日，村长就告诉他，他旁边住着一个小寡妇。 才刚嫁过来就死了汉子，性子泼辣的厉害，又小气又记仇，让他没事千万别惹她。 他一再小心，自己种的丝瓜仍被那小寡妇用剪刀剔了头。 被他撞见个正着还瞪着一双杏眼问他服不服。 他当然不，不敢说不服。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob353e90aa6b993f82846d345b7c5c0ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=mPm%2FXN%2F08o27d4WhwW8HpjRNg80%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob353e90aa6b993f82846d345b7c5c0ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=GLnHtSlAoDeASmD2nhwE47KEsqo%3D",
           "url": "https://fanqienovel.com/page/7660062221828901912"
         },
         {
@@ -344,31 +330,31 @@
           "author": "柴小妞",
           "reads": "3.6万",
           "intro": "穿越、空间、商城、涅渣、致富. 新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲好每个故事！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc8992f96204d5d31574d9d7c55bf6eb8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=4yIJujF4Uc6sRkZkIAAwmF98X%2BI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc8992f96204d5d31574d9d7c55bf6eb8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=OJVHA008%2FhOXRsUpjzJfh6bJ0NM%3D",
           "url": "https://fanqienovel.com/page/7699112083211684889"
+        },
+        {
+          "title": "睁眼被卖？我搬空全家带爹妹断亲",
+          "author": "一叶灯花",
+          "reads": "3.1万",
+          "intro": "【穿越+种田+虐渣+空间+家长里短+逃荒+爽文】末世的赵小月为寻找物资，被男友推入丧尸群中身死。 一睁眼，成了云州西水村的小农女，开局就被恶毒奶奶设计毁掉清白，卖给老鳏夫。 她打晕恶毒奶奶，反手把恶毒奶奶和老鳏夫锁进一屋。 老鳏夫还想强抢？没门！直接一刀砍了。 带着六岁的妹妹断亲单过，全村人都等着看笑话。 两个丫头片子，能活过冬天？ 住窝棚，没钱没粮，赵小月不慌，手握空间灵泉，上山打猎采药赚钱，别人啃树皮她家顿顿都有肉。 极品眼馋，上门抢夺，她暴打极品，反手搬空极品一家。 没想到失踪半年的爹突然回来了，并带回惊天消息。 灾难来袭，外敌入侵，流民屠村，赵小月赶着驴车，揣着空间，带爹妹一路南下。 做生意，种药材，开铺子，在古代也能把日子过得风生水起。 只是，顺手从死牢里捞出来的男人，为啥看她的眼神总是不对劲？",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8b4fc833fd9b94660a652f8df51db6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=1H3gtaalZ3i7qNh2UrDvqexwtuw%3D",
+          "url": "https://fanqienovel.com/page/7697165812913687577"
         },
         {
           "title": "铜镜通古今，每天两块钱她翻身了",
           "author": "青柠加冰",
           "reads": "3万",
           "intro": "五两银子，叶家要把她卖了给堂哥交束脩。 　　叶茯苓跪在祠堂里，伯母按着她的手往卖身契上戳。亲爹连个屁都不敢放。 　　亲娘李冬梅豁出去了，拿两亩嫁妆田换了一纸和离书，带着她和妹妹净身出户。 　　全家人等着看笑话：三个女人，没田没房没银子，能活几天？ 　　可没人知道，叶茯苓从叶家顺走的那面旧铜镜里，传出一个姑娘的声音。 　　“你能听见吗？我叫罗雨真，你在哪个朝代？” 　　铜镜通古今，每天得两块钱。 　　现代的两块钱，也能让她这个古代人翻身吗？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7373f021e83e8fffab05fc6577f28936~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=SETV53Fi%2Blsic5eaNDhM1C%2B4DAI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7373f021e83e8fffab05fc6577f28936~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607241&x-signature=LCCefhM6ybYUzzHjol%2FoXt5AFMA%3D",
           "url": "https://fanqienovel.com/page/7704967795838028825"
-        },
-        {
-          "title": "睁眼被卖？我搬空全家带爹妹断亲",
-          "author": "一叶灯花",
-          "reads": "3万",
-          "intro": "【穿越+种田+虐渣+空间+家长里短+逃荒+爽文】末世的赵小月为寻找物资，被男友推入丧尸群中身死。 一睁眼，成了云州西水村的小农女，开局就被恶毒奶奶设计毁掉清白，卖给老鳏夫。 她打晕恶毒奶奶，反手把恶毒奶奶和老鳏夫锁进一屋。 老鳏夫还想强抢？没门！直接一刀砍了。 带着六岁的妹妹断亲单过，全村人都等着看笑话。 两个丫头片子，能活过冬天？ 住窝棚，没钱没粮，赵小月不慌，手握空间灵泉，上山打猎采药赚钱，别人啃树皮她家顿顿都有肉。 极品眼馋，上门抢夺，她暴打极品，反手搬空极品一家。 没想到失踪半年的爹突然回来了，并带回惊天消息。 灾难来袭，外敌入侵，流民屠村，赵小月赶着驴车，揣着空间，带爹妹一路南下。 做生意，种药材，开铺子，在古代也能把日子过得风生水起。 只是，顺手从死牢里捞出来的男人，为啥看她的眼神总是不对劲？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8b4fc833fd9b94660a652f8df51db6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518088&x-signature=ddYLfA1j97TgB7WYURf%2BBCxQ8LE%3D",
-          "url": "https://fanqienovel.com/page/7697165812913687577"
         },
         {
           "title": "流放？我赚钱养家废太子貌美如花",
           "author": "今妍如昔",
           "reads": "2.7万",
           "intro": "种田+美食+经商+权谋+1V1+双洁+无空间无系统 闻佳音刚穿成太子妃，就要跟随废太子一起流放。 临时搭建起东宫草台班子：废太子是一号大股东，她担任CEO，护卫侍妾丫环都是员工。 在闻佳音的带领下，三千里流放变成了组团实地考查。 美食、经商、基建、种田、水利、刺绣、出版……闻佳音立志要做北地第一女首富。 北地创业第一桶金是废太子提供的？那他就安安静静当个美男子，她养他。 可是养着养着，她发现废太子越来越不对劲。 “夫君，东宫铁甲军不是卸甲归田了吗？” “娘子赚钱发军饷，他们又回来了。” “夫君，东宫暗卫队不是遣散了吗？” “听说娘子能让他们吃饱饭，他们也回来了。” “夫君，北地藩王怎么也来了？” “连年灾荒，藩王家没有余粮了。听说娘子富甲天下，他们就来投奔了。” 随着废太子的势力越来越大，闻佳音也卷进了这场权谋之争的旋涡，最终凭实力被推上了至高无上的位置。 男人眼神清澈的看着她：“娘子有治国之才，这天下交给你，孤甚是放心。” 两句话简介： 烽烟乱世、连年灾荒、胡骑入侵、藩王割据。 无权无势的废太子和无空间无系统的穿越女并肩作战，一起还这世间海晏河清的故事。",
-          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o6a1a95c6ac0c4faf2007622c8d275aea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=svhmp0Z1tIt%2BQdtFA7J16w%2BOSeM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a1a95c6ac0c4faf2007622c8d275aea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=DgY%2BumBDJzQyzLbXW2l34SUqv6g%3D",
           "url": "https://fanqienovel.com/page/7701955354816433214"
         },
         {
@@ -376,47 +362,47 @@
           "author": "懒懒的一小只",
           "reads": "2.6万",
           "intro": "【女频经营流+种田基建+装神女+不掉马】 　　酒店主理人许书宁连人带自家酒店穿越到古代深山老林，被迫绑定酒店经营系统，要把一星小旅馆经营成六星级酒店，才能退休回家。 　　为了在乱世活下去，她被迫冒充神仙招揽客流。 　　后来，整个天下都在传：栖霞山上有神女，神女住在神宫里。神宫四季如春夜如白昼，有起死回生的仙丹，有日行千里的神兽，还有吃不完的食物。 　　许书宁表示：先别跪，那叫空调、电灯、头孢、皮卡和预制菜…… 　　再后来，各路诸侯纷纷跪在酒店大堂：“请神女下凡拯救苍生。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2c24a611c46c7fa34e5dc22122e70ed0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=ZOtVFiZMKZIn48COpGRoNcFTzM8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2c24a611c46c7fa34e5dc22122e70ed0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=iIh7oF4uAZF8xQmAcP%2BtCvhiOSg%3D",
           "url": "https://fanqienovel.com/page/7698978341826595902"
-        },
-        {
-          "title": "荒年：被卖给傻夫后，我采药暴富",
-          "author": "行苇",
-          "reads": "2.3万",
-          "intro": "荒年，苏柚被三两银子卖给了云坳村心智如三岁孩童的宋序。 进门第一天，大嫂便迫不及待提分家，想甩掉家中所有拖累。 苏柚道：“那就分。” 大家都觉得她疯了。 一个傻相公，一个老婆子，一个未嫁的小姑子。她一个瘦弱小姑娘要带着他们怎么活？ 可苏柚知道自己没有疯。 独眼婆婆教她那采药炮制的本事，就是她的底气。 她带着傻相公、婆婆和小姑子，进山采药，下地种田。 一家子人齐心协力，在别人吃糠咽菜的荒年，把日子过得红火富足。 婆婆和善，小姑活泼。 心智不全、干净温柔的相公也在开始慢慢恢复。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bb1d67095f06ce45971e83d75e4225e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=r9Q915IPTTgIpKcVkrDQzL0Ekvo%3D",
-          "url": "https://fanqienovel.com/page/7698650341734108184"
-        },
-        {
-          "title": "关北开荒记",
-          "author": "勇敢2026",
-          "reads": "2.3万",
-          "intro": "徐家在村里也算是富户，有房有地有牲畜，隔三差五还能吃口肉。 可惜徐景安来得不是时候，他醒来时已经在路上。 因为四叔的一场梦，全家都要搬去苦寒的关北…… 好在关北有关北的好，虽然冷，但是没有瘟疫，洪水也没有兵灾，饥荒。 …… 种田文，金手指非常小，几乎没有。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8fd06e978ea361a1439342416bb0dc4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=amMc%2BeDa3X%2F%2Byuu4xcsADtFU1yo%3D",
-          "url": "https://fanqienovel.com/page/7587694878662872126"
-        },
-        {
-          "title": "我在书院门口开小卖部",
-          "author": "我只想下班",
-          "reads": "2.2万",
-          "intro": "正是大四毕业季，沈妙她们宿舍晚上疯狂吐槽学校黑心小卖部，没想到一夜过去居然自己居然穿越到了古代同名女子沈妙身上。 母亲早早去世，父亲意外离世，无父无母只留下两间破房子。在外人眼中天崩开局，在沈妙这却是天赐良机。 宅子紧靠书院，正对街道，来来往往都是学生，还有什么钱比学生的钱更好赚的？ 上辈子从小到大被学校小卖部坑了不知道多少钱，沈妙决定好好利用绝佳地理位置，开辟京城第一家小卖部，力争将京城所有学子的钱都赚进腰包。 卖文具、卖烤肠、卖早点、卖诗文集、卖考试考点，甚至后面连作业带写都有……主打一个只要你需要，我这应有尽有，没有没关系，第二天准会上架。 你开开心心上学，我开开心心赚钱，小卖部生意蒸蒸日上。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa749a0e78512a4375a2a5a32e0c2a896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=p25X46ZIE3%2Fj46Hr76zbdx66Eqk%3D",
-          "url": "https://fanqienovel.com/page/7550574230903999512"
         },
         {
           "title": "姐妹群穿！杀杀杀！极品跪求饶命",
           "author": "曲梨瑶",
           "reads": "2.5万",
           "intro": "末世五姐妹都各自觉醒了异能，却遭人暗算刺杀身亡。 再次醒来，简若惜成了一穷二白、即将被卖给傻子当童养媳的农家女。 为供大房家的独子念书，大姐被卖到大户人家当丫鬟。 其余姐姐和母亲家里地里的活全包，成为简家的廉价劳动力兼血包。 让简若惜意外的是，前世的四个姐姐居然也一起穿来了，前世觉醒的特殊异能居然都还在。 五姐妹齐心协力，把只会吸血的简家搅得鸡飞狗跳。 爹不做人，那就撺掇母亲和离。 可谁也没想到，不做人的爹被两个女儿暴打一顿后，居然重生了......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85e2ab7b956500b21d29ae19ae660990~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=3qgYqe6elyoTCB%2FJpgHjEtmT6Pk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85e2ab7b956500b21d29ae19ae660990~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=2zahCIIlvI%2B%2BD1n8PB2kDHeZ8d4%3D",
           "url": "https://fanqienovel.com/page/7699763223901244440"
+        },
+        {
+          "title": "关北开荒记",
+          "author": "勇敢2026",
+          "reads": "2.4万",
+          "intro": "徐家在村里也算是富户，有房有地有牲畜，隔三差五还能吃口肉。 可惜徐景安来得不是时候，他醒来时已经在路上。 因为四叔的一场梦，全家都要搬去苦寒的关北…… 好在关北有关北的好，虽然冷，但是没有瘟疫，洪水也没有兵灾，饥荒。 …… 种田文，金手指非常小，几乎没有。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8fd06e978ea361a1439342416bb0dc4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=nJFYqsnCI0dB5P0IfwzFuo2kdGI%3D",
+          "url": "https://fanqienovel.com/page/7587694878662872126"
+        },
+        {
+          "title": "荒年：被卖给傻夫后，我采药暴富",
+          "author": "行苇",
+          "reads": "2.3万",
+          "intro": "荒年，苏柚被三两银子卖给了云坳村心智如三岁孩童的宋序。 进门第一天，大嫂便迫不及待提分家，想甩掉家中所有拖累。 苏柚道：“那就分。” 大家都觉得她疯了。 一个傻相公，一个老婆子，一个未嫁的小姑子。她一个瘦弱小姑娘要带着他们怎么活？ 可苏柚知道自己没有疯。 独眼婆婆教她那采药炮制的本事，就是她的底气。 她带着傻相公、婆婆和小姑子，进山采药，下地种田。 一家子人齐心协力，在别人吃糠咽菜的荒年，把日子过得红火富足。 婆婆和善，小姑活泼。 心智不全、干净温柔的相公也在开始慢慢恢复。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bb1d67095f06ce45971e83d75e4225e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=5uvzfNAcPtACNAYWTO1KI5vGxOc%3D",
+          "url": "https://fanqienovel.com/page/7698650341734108184"
+        },
+        {
+          "title": "我在书院门口开小卖部",
+          "author": "我只想下班",
+          "reads": "2.2万",
+          "intro": "正是大四毕业季，沈妙她们宿舍晚上疯狂吐槽学校黑心小卖部，没想到一夜过去居然自己居然穿越到了古代同名女子沈妙身上。 母亲早早去世，父亲意外离世，无父无母只留下两间破房子。在外人眼中天崩开局，在沈妙这却是天赐良机。 宅子紧靠书院，正对街道，来来往往都是学生，还有什么钱比学生的钱更好赚的？ 上辈子从小到大被学校小卖部坑了不知道多少钱，沈妙决定好好利用绝佳地理位置，开辟京城第一家小卖部，力争将京城所有学子的钱都赚进腰包。 卖文具、卖烤肠、卖早点、卖诗文集、卖考试考点，甚至后面连作业带写都有……主打一个只要你需要，我这应有尽有，没有没关系，第二天准会上架。 你开开心心上学，我开开心心赚钱，小卖部生意蒸蒸日上。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa749a0e78512a4375a2a5a32e0c2a896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=ovSBH064vOXXxf5QE%2B5D5GxOIKE%3D",
+          "url": "https://fanqienovel.com/page/7550574230903999512"
         },
         {
           "title": "侯府小侍妾，流放边关三年生仨",
           "author": "糖布丁",
-          "reads": "2万",
+          "reads": "2.1万",
           "intro": "【穿越+种田致富+打脸爽文+宠妻+对照组】 叶知初穿进一本《流放边关：团宠妹宝带飞全家》的书里，她不是团宠，也不是可爱的妹宝，而是国公府的一名小妾。 虽是妾室，却是夫君身边唯一的女人。 男人家世好，样貌好，身材好，她吃得很好。 穿不完的绫罗绸缎， 吃不完的山珍海味，迎来了人生巅峰。 天有不测风云，好日子没过多久，朝堂风云突变，老皇帝抄家，一家人流放边关。 夫君从人人艳羡的俊俏小郎君，变成了残废，吃喝拉撒全都要她照顾。 好在她随身带有空间，经营的小饭店跟着一起过来的。 饭店全是预制菜，冰箱里的饭菜拿了还有，拿了还有，取之不尽用之不竭。 流放途中变成她的美食之旅途。 只是重生归来的表姐，成为她的拦路虎。 表姐想要抢她的夫君，抢不走夫君就嫁给大哥，变成她的大嫂，处处压她一头。 在流放的路上处处使绊子，去到边关时也时时挖坑，都被她机智化解了，去到边关开小吃店，发家致富。 从支起一个小摊子，到开第一家小店，开很多店铺，富甲一方，成为首富，变成一品诰命夫人。 表姐气红了眼，这该是我的人生剧本。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3909c11d4585d840e33a697cc631fb60~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=qFIWoEiZDfEzJRK%2Be0W%2BSeCtjcM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3909c11d4585d840e33a697cc631fb60~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=YYjz7uicZLefgHwAsVobDXpySig%3D",
           "url": "https://fanqienovel.com/page/7703860374142979097"
         },
         {
@@ -424,7 +410,7 @@
           "author": "迦满",
           "reads": "2.1万",
           "intro": "末世精英队队长林爽引爆炸药跟丧尸潮同归于尽。 再睁眼，穿成了一个失忆的乡下农媳。 相公进山被大虫咬死，死骨未寒。 恶毒爷奶就为了十两银子，要把胎象不稳的她卖给一个死人配阴婚！ 满屋子极品冷眼算计,林爽攥紧拳头冷笑。 她一个从丧尸堆里杀出来的，能叫一个乡下老太婆拿捏了？ 生死关头，末世空间商城绑定成功。 安胎药、粮食、伤药……样样齐全，用生命值就能兑换。 她稳住胎象，当场硬刚恶毒爷奶，几句话吓得满屋极品脸白腿软。 看清公婆本心良善，她决定带着这对老实公婆和几个懂事弟妹，跟吸血老宅彻底分家单过！ 没地？自己开。没种子？空间换。没银子？后山遍坡是值钱的药材！ 开荒种田、下河摸鱼、采卖药材攒家底，粮食满仓，空间的生命值多到用不完。 三胞胎平安落地，一天天长大。 老宅极品不甘心，隔三差五上门找茬，全被林爽打了回去！ 末世大佬在古代乡村，带着公婆小叔子小姑子种田、养崽、住三进大院。 从被卖配阴婚的绝路，活成全村最眼红的泼天富贵！ 而原主的身世背后，还藏着一桩惊天秘密……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of38be8858a20b54d38b53e43d3a5fee7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=ts6JeTR%2FyB3DmLUrun0ntqh1r2c%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of38be8858a20b54d38b53e43d3a5fee7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=1I%2FrrUqZPyKEVwqqvwTRehv%2Fdeg%3D",
           "url": "https://fanqienovel.com/page/7702086918929910846"
         },
         {
@@ -432,7 +418,7 @@
           "author": "喜欢草鞋虫的邓茂",
           "reads": "1.9万",
           "intro": "郑时耘一个被过继出去的农家小子，被家人引领下走上读书科举之路，即便经历艰辛也没有放弃，自乡野布衣步步前行，稳稳的立足朝堂之上。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o027709776a72ce0d91ee60b93a9f0bbc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=On96ernrdh%2BBBjpEnWjsqjtE%2F14%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o027709776a72ce0d91ee60b93a9f0bbc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=jbYMxOfNV%2BYC9yy5q%2BZuz7xICUM%3D",
           "url": "https://fanqienovel.com/page/7688004946754538521"
         },
         {
@@ -440,7 +426,7 @@
           "author": "来顿火锅吧",
           "reads": "1.7万",
           "intro": "【落魄千金小尼姑×忠犬糙汉猎户+先婚后爱+双洁】 永昌元年，朝廷强令僧尼离寺，就地婚配。 小尼姑玉贞被迫还俗，嫁给了山下的猎户。 本以为嫁了个无地无产的穷猎户，就只能跟着他过饥一顿饱一顿的苦日子。 没想到猎户有本事，会疼人，跟了他以后，顿顿都能吃肉吃到饱。 石峰去城里卖猎物，却意外得了个小尼姑做媳妇。 本以为小尼姑清心寡欲好养活，没想到小姑娘娇气又爱哭，贪吃又爱财。 那还能怎么办？自己选的媳妇自然要宠着了。 还好家里有座山，不然还真养不起。 玉贞颤抖地指着整座大山：“你是说，这山都是咱家的？” 石峰宠溺地点头：“所以你放开了吃，管够！” “呆子，就知道吃！难怪你守着宝库还穷得叮当响！” 玉贞想，这么多的山珍野味，自家吃几辈子也吃不完，为什么不拿去换钱呢？ 于是，她开始拉着猎户搞养殖、开食肆，带领全村人把大山里的好东西一路卖到了京城。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43c76fb69991b948fcca4ca0c1891a74~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797518091&x-signature=qarDGZBurDR1qQuF%2BVMFbTJS0Pk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43c76fb69991b948fcca4ca0c1891a74~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797607245&x-signature=y%2B5TqJp5Q3qlO2ThXbLwXJ9gbQ0%3D",
           "url": "https://fanqienovel.com/page/7491235926442527769"
         }
       ]

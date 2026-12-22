@@ -1,230 +1,218 @@
 {
   "type": "职场婚恋",
-  "date": "2026-12-21",
-  "prev_date": "2026-12-20",
+  "date": "2026-12-22",
+  "prev_date": "2026-12-21",
   "category": {
     "name": "职场婚恋",
     "trend": {
-      "new_count": 2,
-      "dropped_count": 2,
-      "new_books": [
-        "我的犯罪心理学老公",
-        "鲨口：逃生！"
-      ],
-      "dropped_books": [
-        {
-          "title": "烈吻，刑警队长欲野难挡",
-          "intro": "【痞帅刑警队长×善良坚韧小学老师】 【破镜重圆+久别重逢+救赎+双洁】 北城大学的校花周茉和警察学院的校草江烈有过一段人人羡慕的恋爱，不过这段恋爱仅仅维持了半年就戛然而止，从此两人分道扬镳。 江烈还没"
-        },
-        {
-          "title": "普女婚嫁守则",
-          "intro": "【理智大女主vs各种类型适婚对象】 　　宋溪差点嫁错人之后，决定进入婚姻之前势必要小心谨慎，擦亮眼睛。 　　恢复单身时。 　　同事介绍的总裁表哥，有颜有权的年轻男同事，邻居介绍的开路虎的国企技术骨干."
-        }
-      ],
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
       "top_risers": [
         {
-          "title": "花木兰重生现代：再成军营女战神",
+          "title": "姐姐被拐17年，我穿回去杀疯了",
           "change": "+2"
+        },
+        {
+          "title": "花木兰重生现代：再成军营女战神",
+          "change": "+1"
         },
         {
           "title": "大领导我们怎么又见面了",
-          "change": "+2"
-        },
-        {
-          "title": "分手三年后重逢，他再度失控",
           "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "被渣后，我转身嫁给了体制内大佬",
-          "change": "-2"
+          "title": "穿成作精原配，寡言老公被撩爆了",
+          "change": "-3"
         },
         {
-          "title": "姐姐被拐17年，我穿回去杀疯了",
+          "title": "夜半贪欢",
           "change": "-1"
         },
         {
-          "title": "林秘书上任，开局正家风！",
+          "title": "分手三年后重逢，他再度失控",
           "change": "-1"
         }
       ],
       "reads_growth": [
         {
           "title": "把主任叫成主人是要被亲哭的",
-          "growth": "+1.6万"
+          "growth": "+1.0万"
+        },
+        {
+          "title": "姐姐被拐17年，我穿回去杀疯了",
+          "growth": "+7000"
         },
         {
           "title": "我的高精力男友",
-          "growth": "+9000"
-        },
-        {
-          "title": "分手三年后重逢，他再度失控",
-          "growth": "+8000"
+          "growth": "+4000"
         }
       ],
-      "summary": "新增2本上榜；2本掉出（《烈吻，刑警队长欲野难挡》、《普女婚嫁守则》）；《花木兰重生现代：再成军营女战神》排名上升+2位；《把主任叫成主人是要被亲哭的》阅读量+1.6万。"
+      "summary": "《姐姐被拐17年，我穿回去杀疯了》排名上升+2位；《把主任叫成主人是要被亲哭的》阅读量+1.0万。"
     },
     "books": [
       {
         "title": "把主任叫成主人是要被亲哭的",
         "author": "小岛雾",
-        "reads": "43.3万",
+        "reads": "44.3万",
         "intro": "【暧昧拉扯➕先荤后爱➕轻松向小甜文】 【哥感腹黑年上男x乐观开朗小太阳】 - 谢予徊是个医生，三甲口腔科副主任，走人才引进路线的天之骄子，履历上唯一的败笔就是他手下的实习生郁桃。 一张乖宝宝脸，上班挺积极，性格很努力。 但慢功出烂活，欲速则一坨。 谢予徊每天两眼一睁就开始收拾烂摊子，感觉马上要从年上步入年迈。 不过，最大的烦恼还得是他的实习生总打错字把他叫成主人 - 郁桃老实了二十年，总算在异性关系上迈出第一步。 ——虽然是在网上。 对方多金帅气身材好，还和郁桃癖好相同。 本着上网不网恋纯属浪费电的原则，郁桃发起了强劲的骚扰。 【桃汁】：主页腹肌照是你？哈哈不好意思刚刚有点事儿没看手机，你有腹肌早点发啊，现在还能聊吗？ 　　… 【桃汁】：我小学欠你二十块，加个好友我还给你呗。 　　… 【桃汁】：免费帮男人看腿相、胸相、乳相、腹肌相，祖上就是干这个的。 谢予徊：“……” 女流氓。 - 后来谢予徊发现，网上骚断腿的女流氓，和现实里的乖宝宝。 是同一个人。 - 直到郁桃被男人抵到床头，才意识到大事不妙。 “主、主任……” 谢予徊向来冷淡，此刻眼中却满是情欲。 “现在才该叫主人。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a3f3b7e42156ee6cefe98b93e5802ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=gNsrd3sV8CGiMWRFoUKlyirYht8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a3f3b7e42156ee6cefe98b93e5802ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=p7Xh3fUbuz9fITkMrEeHz9sG1E0%3D",
         "url": "https://fanqienovel.com/page/7632341088782535742"
       },
       {
         "title": "我的高精力男友",
         "author": "媛壹",
-        "reads": "14.5万",
+        "reads": "14.9万",
         "intro": "（正文已完结）局里局气的大领导VS 娇软国风插花师 双洁甜宠 年龄差10 程其位从选调进入单位，一路高歌猛进，升迁速度及快。 有人说，他是不过仗着程家背景。 但也无人能否认，程其位自身能力极强，能运筹帷幄，更有铁血手腕。 于程其位而言，不过在其位，某其政。 他情感淡泊，唯独对权势稍感兴趣。 所以除了把精力放在公事上， 否则还有什么值得他发泄精力？ 就这样，程其位成了一朵高岭（龄）之花 为了躲避母亲的逼婚，程其位远赴郁州任职。 这是他仕途的重要一步，更是他人生的重要一步。 为啥？因为手控的程其位， 爱上一只手，想让它的主人在他身上四处点火，为所欲为，发泄他的高精力。 一响贪欢，杨枕书得到了一个高精力男友。 夜夜笙歌，不知疲倦。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o59f340b7d75591bee82cf29a5b30ed03~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=VADU43Y0Tcoz0yJQ%2FGMj1GyvBlY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o59f340b7d75591bee82cf29a5b30ed03~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=zwnWRKP8L3pHyqAxiVVLkchZ%2FV0%3D",
         "url": "https://fanqienovel.com/page/7694187288376396862"
       },
       {
         "title": "兵王妹妹回国后，特警队长沦陷了",
         "author": "潋滟琉璃",
-        "reads": "10.5万",
+        "reads": "10.1万",
         "intro": "【双强➕相爱相杀➕1V1双洁➕追妻火葬场】 陆军女子特战队队长VS公安特警突击队队长 * 简晚柠在卡桑执行维和任务时，在救了一个重伤濒死的维和警察，身为同胞，她义无反顾，“贴身”照顾了五天。 但，她也没想到，怎么就稀里糊涂……失身了？ 罢了，看在他长得好看，又是在神智不清的情况下，她不跟他计较了，反正她也不吃亏。 但她明明藏好了他，拼死去引开了武装分子，回来人怎么就不见了？ * 凌澈从鬼门关走一圈，烧了几天几夜都没清醒，他以为自己要死了，谁知临死前居然还做了美梦~ 那几天，他意识模糊，分不清现实跟虚幻，但耳边总时不时响起一个温暖的声音，鼻端还总萦绕着一股似有若无的冷香。 她给他处理伤口，喂他喝水，喂他吃东西，帮他擦身子，看了所有该看的不该看的，然后……消失的无影无踪。 整整两天，她都没回来，凌澈终于相信，他被抛下了，在他重伤濒死，没有任何反抗能力的情况下。 她救他，就是为了玩弄他？ 很好，他会永远记住这个耻辱，总有一天，他要找到她，让她为她的所作所为付出代价！ * 三年后，景洪市。 一次军警联合演习中，凌澈不经意间听到对手声音，正是刻在骨子里三年的那个声音。 原来她叫，简~晚~柠~",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o865875a4edab216efd8f14195d46ea33~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=48ki3BqnuF%2BybqX2A2DAoXsz6KY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o865875a4edab216efd8f14195d46ea33~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=%2BuL5NBzbBxkTEfB6niEbEk%2BhU7c%3D",
         "url": "https://fanqienovel.com/page/7708318370537409560"
+      },
+      {
+        "title": "姐姐被拐17年，我穿回去杀疯了",
+        "author": "深夜走心",
+        "reads": "8.8万",
+        "intro": "正在为姐姐守灵的夏思桃意外穿回20年前，姐姐被拐的那天。 这一天25岁的姐姐夏桃失踪，两年后，做生意的父亲自缢。母亲撑了八年，也走了。 17年后，警方打掉一个拐卖团伙，姐姐被解救回来，神志混乱，没了人样。 再睁眼，19岁的夏思桃躺在一辆面包车里，套着麻袋，手脚被绑。 她穿成了姐姐夏桃，并从人贩子口中得知了姐姐被拐的真相。 原来“重情重义”的企业家姐夫，竟是始作俑者。 那个男人，踩着姐姐和父母的尸骨，继承了夏家的企业，活成人上人，企业家，慈善家，商界名流…… 穿成姐姐的夏思桃，要把那带血的体面，一层一层撕下来。 债，她来讨。 命，她来收。 这一世，正义不会迟到。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o17e9f19e8072662eb434d91cda70ed21~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=aESY2uVHUtXOrbILKh%2Fq%2BQ9E5%2Fo%3D",
+        "url": "https://fanqienovel.com/page/7706190524138392601"
       },
       {
         "title": "夜半贪欢",
         "author": "天难蓝",
-        "reads": "8.6万",
+        "reads": "8.4万",
         "intro": "半死不活×无恶不作 | 酸涩拉扯 | 烂人真心 | HE ⚠️：开篇男非女C，后半段双非，非静止文学，不换男主！ 谈苓二十岁那年第一次见到何度，他是只比她大一岁的领导， 他带她实习，教她做事，替她撑腰，也拉她坠落情网。 深夜情动脑热时，谈苓也妄想过成为他的唯一， 直到他带着门当户对的未婚妻来到她面前，亲手粉碎了这场美梦。 谈苓不吵不闹，收拾行李离开。 何度挡在她面前：“想清楚了？” 谈苓颔首：“这些年谢谢关照，祝何先生婚姻美满。” * 一别五年。 谈苓换了城市生活，有了新的工作，新的男友。 她再一次见到了何度，这次，他是她的新客户。 他拆了她的感情，毁了她的工作，再次将她困入那一方城池。 何度摸着她的脸：“我喜欢听话的女人。” 谈苓疲了，累了，既然挣不脱，那就把他当成班上吧。 她开始逆来顺受，变成了全世界最听话的女人。 可何度却破防了，他贪得无厌，既要又要。 三十二岁生日夜，他借着酒意捂住她的眼睛在床上折磨她： “狼心狗肺的东西，你是不是从来没爱过我？” 黑暗中，谈苓好像听见了他颤抖的哭腔。 可惜这一次，她不会再脑热了。 * 卷名取自周笔畅《花樽与花》",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd7f340f9a968ebcb0dd3465a7fbdcb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=U8A75Qz%2BNFqRXPBGoDICxXrko%2Bc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd7f340f9a968ebcb0dd3465a7fbdcb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=19rAySyQbwIfr5%2B9B%2Bm4z%2Bi%2FmGM%3D",
         "url": "https://fanqienovel.com/page/7619390047594220606"
       },
       {
         "title": "分手三年后重逢，他再度失控",
         "author": "叶畔溪",
-        "reads": "8.2万",
+        "reads": "8.4万",
         "intro": "【久别重逢】【破镜重圆】【双洁】 - 回老家参加姑姑的订婚礼，遇见分手三年的前男友，是种什么体验？ 南熹怎么也没想到，再见到李政锦，会是在这种情况下。 她更没想到，他还是她未来姑父的至亲。 从今往后，他们甚至要生活在同一个屋檐下！ - 重逢后第一场家宴上，他替身旁的女生挡酒，尽显绅士风范。 不经意瞟向她时，却冷漠的如同陌生人一般。 这种别扭又酸涩的感觉，让南熹恍然想起两人分手那晚。 男人语气平静克制，却字字透着悲愤决绝。 他说：“南熹，你这么对我，会后悔的。等到你后悔了，到我面前求我，我也不会跟你复合。” - 南熹也没打算复合。 从跟他提分手的那一刻，她就以为两个人，再也不会有交集了。 可命运偏偏喜欢捉弄人，竟将这一对怨偶，又重组在同一个家庭里。 - 以至于后来的很多很多天， 外人面前，他们客气疏离，惺惺作态 无人的夜晚，他却一改平日的沉稳持重，红着眼将她吻到窒息： “熹熹，你知不知道这几年，我有多想你。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od954a6e1aa52a0b3a35c7c752a2a5ae9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=yrpxfy5jjkwkf1ixescwMesm464%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od954a6e1aa52a0b3a35c7c752a2a5ae9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=rBzeTIhqodZ4qcwesrO1cgtZgwU%3D",
         "url": "https://fanqienovel.com/page/7672700862103309336"
-      },
-      {
-        "title": "姐姐被拐17年，我穿回去杀疯了",
-        "author": "深夜走心",
-        "reads": "8.1万",
-        "intro": "正在为姐姐守灵的夏思桃意外穿回20年前，姐姐被拐的那天。 这一天25岁的姐姐夏桃失踪，两年后，做生意的父亲自缢。母亲撑了八年，也走了。 17年后，警方打掉一个拐卖团伙，姐姐被解救回来，神志混乱，没了人样。 再睁眼，19岁的夏思桃躺在一辆面包车里，套着麻袋，手脚被绑。 她穿成了姐姐夏桃，并从人贩子口中得知了姐姐被拐的真相。 原来“重情重义”的企业家姐夫，竟是始作俑者。 那个男人，踩着姐姐和父母的尸骨，继承了夏家的企业，活成人上人，企业家，慈善家，商界名流…… 穿成姐姐的夏思桃，要把那带血的体面，一层一层撕下来。 债，她来讨。 命，她来收。 这一世，正义不会迟到。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o17e9f19e8072662eb434d91cda70ed21~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=frOQnlQQSw4BmebFvzsVdwgMLwg%3D",
-        "url": "https://fanqienovel.com/page/7706190524138392601"
       },
       {
         "title": "婆婆生三胎让我养，我甩出离婚证",
         "author": "芒果吃土豆",
-        "reads": "6.5万",
+        "reads": "6.7万",
         "intro": "53岁婆婆执意生三胎； 大伯哥游手好闲，一身外债； 大嫂打胎，小叔子出钱......就离谱！ 愚孝老公大包大揽，说没花沈漾一分钱，她没资格干涉。 沈漾：行！ —————— 当包子？不可能的。 有人带娃，有人做饭，有人提供大房子，对孩子和自己有利就行，反正早就不爱了。 直到老公失业，一大家子想吸沈漾的血 沈漾：不好意思，早就领离婚证，不是夫妻共同财产呢！ —————— PS：女主有钱有颜有儿子，踹了渣男独美！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o503c18481ad89dcd8ac2527b81f5deb2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=hazCLF2ZanmxaZkNlAMOOZ8gdYQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o503c18481ad89dcd8ac2527b81f5deb2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=AJ%2FXffuk2W1tkxQo1XKWDKgOO6s%3D",
         "url": "https://fanqienovel.com/page/7703163856666758169"
       },
       {
         "title": "林秘书上任，开局正家风！",
         "author": "最爱跳楼机",
-        "reads": "6.4万",
+        "reads": "6.2万",
         "intro": "非传统霸总｜清醒事业型女主｜豪门职场拉扯 别人当秘书，想着近水楼台。 林秘书上任，先立规矩。 公司里的明枪暗箭，她接得住；家里的花花肠子，她压得下。 三心二意的人，她最瞧不上。 可偏偏那位声名在外的总裁，不按套路出牌，天天在她面前刷存在感。 工作归工作，想撩我？没门。 她步步登高，后来别人见到她，都会说声林总，久仰大名。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o32a8b82691d59d2603a30ee6faab88c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=8BH9h4CGgUQqMhaFI2N5JrvhCTA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o32a8b82691d59d2603a30ee6faab88c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=DzS3BcKVVUoaytbaAlXaZhhkROg%3D",
         "url": "https://fanqienovel.com/page/7655998956110892094"
       },
       {
         "title": "拒帮小叔养子被逼离婚，婆家悔疯",
         "author": "嗨鲸落",
-        "reads": "4.8万",
+        "reads": "5.1万",
         "intro": "（家庭+妈宝男+恶婆婆+重男轻女+无能小叔子） 弟媳生孩子难产，陈静姝一时心软，答应暂时帮小叔子看孩子。 谁知，这一看就是三年。 好不容易熬到侄子三岁，送到婆婆家上幼儿园。 这时，小叔子却恋爱了，女方不允许他带个拖油瓶。 婆婆逼陈静姝收养侄子，大娘变亲娘。 陈静姝拒绝，养的好了，是她该做的，养不好，她就是恶毒女人。 婆家一听陈静姝拒绝，立马炸了。 公公：“这是我们老周家的事，轮不到你个外人做主。” 婆婆：“早知道你的心这么狠，我当初就不该让我儿子娶你这个赔钱货。” 小叔子：“让你收养我儿子是看得起你，别不知好歹。” 妈宝男老公：“那是我爸妈，我能怎么办？咱就收养了孩子，不行吗？” 陈静姝的心被伤成渣渣，她最终决定。 离婚。 公婆：“吓谁呢，你个没工作的女人，还带着个拖油瓶，离了婚要饭去吧。” 小叔子：“你头天离婚，我第二天就给我哥找个肤白貌美大长腿。” 真等到离婚了，婆婆全家肠子都悔青了。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od5a8adcaf10a3e673a571a13f55a103e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=0Mep3DNefic5XOj77c8QYMksWes%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od5a8adcaf10a3e673a571a13f55a103e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=jWgK8B5Jg5Tn8X6JNsK9VLTHjNc%3D",
         "url": "https://fanqienovel.com/page/7685739146882583577"
       },
       {
         "title": "老实人怎么谈恋爱，都那么老实了",
         "author": "江畔独步灬寻花",
-        "reads": "4.4万",
+        "reads": "4.5万",
         "intro": "老实人女主vs老，实人男主 城市套路太深，老实人怎么能招架的住呢。 进城第一天就被套路。城里人真是太坏了。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obf438ade7be989be85507515ed45c102~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=u1%2Blf6R7bwXP%2BqSne%2FO%2FdhLYDp8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obf438ade7be989be85507515ed45c102~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=2AQjviKn0Ckb1e8oilMfJhDaYcQ%3D",
         "url": "https://fanqienovel.com/page/7673477305678711832"
-      },
-      {
-        "title": "昭喜",
-        "author": "小灵是个零",
-        "reads": "4.1万",
-        "intro": "见家长那天，婆婆嫌她工作不稳、爸妈种地、哥哥没结婚是负担。男友低头扒饭，屁都不敢放。 赵昭喜筷子一放：“这婚不结了。” 转头蹭闺蜜旅游，喝多了把人堵门口亲了一口——亲的是闺蜜那个离异部门经理。 后来他在饭桌上说：“我想和你以结婚为目的相处看看。” 她刚点头，麻烦就来了：她爸妈嫌他老，他爸妈催着见。 他倒好，只说了一句：你慢慢想，我等你。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od74a0bfc9b30532b684f3157a34c58b8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=9N7Mvk1L60OlSMj39t1IAObaw7M%3D",
-        "url": "https://fanqienovel.com/page/7654909656392797209"
       },
       {
         "title": "花木兰重生现代：再成军营女战神",
         "author": "古代小王子",
-        "reads": "4万",
+        "reads": "4.2万",
         "intro": "花木兰穿越了。 从战马、长刀与烽火连天的古战场，一觉来到了高楼林立、科技发达的现代社会。 好消息是，千年后的华夏山河无恙，女子也能堂堂正正参军。 坏消息是，这具身体娇弱得跑两公里都气喘，原主人还因为一个男人提出分手，吞下了整瓶安眠药。 花木兰无法理解。 “为了一个男人，连命都不要了？” 既然苍天让她重新活一次，她便替这个女孩好好活下去。 剪掉长发，报名参军，进入海军陆战队，再以特种部队为目标。 当她走进征兵处，工作人员看着身份证陷入沉思。 “你真叫花木兰？” “是。” “为什么来当兵？” “因为我会。” 众人都笑了。 直到在海军陆战队，她一拳打飞一个特种兵后，所有人这才意识到。 这花木兰，比古代那个，还要猛！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b65493c13bb458db87afa825469d656~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=cs4GKnCBUWmFQ2qzYMJ6Tj6BAvs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b65493c13bb458db87afa825469d656~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=KRjQkY8TV%2Fx3OeVDSbBmpJxUtpo%3D",
         "url": "https://fanqienovel.com/page/7713309410805697560"
+      },
+      {
+        "title": "昭喜",
+        "author": "小灵是个零",
+        "reads": "4.2万",
+        "intro": "见家长那天，婆婆嫌她工作不稳、爸妈种地、哥哥没结婚是负担。男友低头扒饭，屁都不敢放。 赵昭喜筷子一放：“这婚不结了。” 转头蹭闺蜜旅游，喝多了把人堵门口亲了一口——亲的是闺蜜那个离异部门经理。 后来他在饭桌上说：“我想和你以结婚为目的相处看看。” 她刚点头，麻烦就来了：她爸妈嫌他老，他爸妈催着见。 他倒好，只说了一句：你慢慢想，我等你。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od74a0bfc9b30532b684f3157a34c58b8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=1RXba9CPz0RxcWwDxXSuGfrlqZg%3D",
+        "url": "https://fanqienovel.com/page/7654909656392797209"
       },
       {
         "title": "姐妹错姻缘",
         "author": "黄土地里的向日葵",
-        "reads": "3.7万",
-        "intro": "大喜之日，新娘李亚红在成亲当天凭空消失，跟着刘建强奔赴城里。 万般无奈之下，妹妹李亚丽顶替姐姐，嫁给许良。 所有人都以为，李亚红是主动奔赴爱情，李亚丽只是被迫填坑。 可没人知道，私奔不是解脱，替嫁也未必是认命。 一边是豆腐摊、黄泥路、一场暴雨里慢慢靠近的人心； 一边是狭小出租屋、落空的许诺、和被生活一次次逼得撞得南墙。 姐妹二人各自踏上选择的路，甜蜜的誓言底下藏着暗流，看似安稳的烟火里也藏着柔情。 她们以为握在手里的日子，或许从一开始，就是一场预料之外的生活。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o572e1d93709a31a6f9734644f62379ab~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=XIzmfIv55wFtpSVGIv5MUc47DMU%3D",
-        "url": "https://fanqienovel.com/page/7699795497103395864"
-      },
-      {
-        "title": "被渣后，我转身嫁给了体制内大佬",
-        "author": "兔三三",
         "reads": "3.6万",
-        "intro": "稳重深情大行长&仙气上进小柜员 【体制内婚恋&一见钟情&年龄差&上位者低头&拉扯感】 荆墨是华旗银行总行行长，背景深厚，令人望而却步。 自从夏栀被调去新网点开业验收，遇见这位大行长以后，一切都变得不一样了…… PS：男主第一段婚姻是协议结婚，他不喜欢女方，女方也另有所爱，两人没发生过任何关系，追求女主时男主已经离婚三年",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa18dc44fad49b6625748f1838d1afe0a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=XZ9rTdtxeXeduja1B3ERyEkC5Pw%3D",
-        "url": "https://fanqienovel.com/page/7697556454047222809"
+        "intro": "大喜之日，新娘李亚红在成亲当天凭空消失，跟着刘建强奔赴城里。 万般无奈之下，妹妹李亚丽顶替姐姐，嫁给许良。 所有人都以为，李亚红是主动奔赴爱情，李亚丽只是被迫填坑。 可没人知道，私奔不是解脱，替嫁也未必是认命。 一边是豆腐摊、黄泥路、一场暴雨里慢慢靠近的人心； 一边是狭小出租屋、落空的许诺、和被生活一次次逼得撞得南墙。 姐妹二人各自踏上选择的路，甜蜜的誓言底下藏着暗流，看似安稳的烟火里也藏着柔情。 她们以为握在手里的日子，或许从一开始，就是一场预料之外的生活。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o572e1d93709a31a6f9734644f62379ab~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=XJ8Urvh1avkOeJ1FhbcS%2BWB35HU%3D",
+        "url": "https://fanqienovel.com/page/7699795497103395864"
       },
       {
         "title": "大领导我们怎么又见面了",
         "author": "卢小久",
-        "reads": "3.4万",
+        "reads": "3.5万",
         "intro": "「体制内双洁 腹黑斯文大领导&明媚坚韧小职员 」 「年龄差 老房子着火 又甜又宠 上位者低头」 阮盈秋和冯定怀第一次见面时场面有些尴尬。 父母双亡的外甥女韩棠在学校把人揍了，她作为第一监护人要去向对方家长赔礼道歉。然后，冯定怀就是学生家长。 也就是这次见面，开启了两人那剪不断理还乱的新篇章。 所以后来阮盈秋时不时就会想。 如果那次，韩棠打的是别人，那她和冯定怀还有交集？还有以后吗？ 冯定怀给的答案是否定的，他说： “命运安排你走向我，肯定不会只安排一次，他会一次次把你推到我身边，任我守着分寸，也躲不开这份命中注定。” “秋秋，你就该是我的。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0ffbd05adb040f332fa98d9b0674061~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=WDnQxBp2Fzlet9m8woF0mdf0XTs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0ffbd05adb040f332fa98d9b0674061~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=HTOAcRJVitufeAsfJwER0G0oFBw%3D",
         "url": "https://fanqienovel.com/page/7625043105279904792"
+      },
+      {
+        "title": "被渣后，我转身嫁给了体制内大佬",
+        "author": "兔三三",
+        "reads": "3.5万",
+        "intro": "稳重深情大行长&仙气上进小柜员 【体制内婚恋&一见钟情&年龄差&上位者低头&拉扯感】 荆墨是华旗银行总行行长，背景深厚，令人望而却步。 自从夏栀被调去新网点开业验收，遇见这位大行长以后，一切都变得不一样了…… PS：男主第一段婚姻是协议结婚，他不喜欢女方，女方也另有所爱，两人没发生过任何关系，追求女主时男主已经离婚三年",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa18dc44fad49b6625748f1838d1afe0a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=lVgyCArxh7aFjzyhAYxeiLK3mPM%3D",
+        "url": "https://fanqienovel.com/page/7697556454047222809"
       },
       {
         "title": "你怎么知道我追到了漂亮老婆",
         "author": "夜深欣澜",
-        "reads": "3.3万",
-        "intro": "评分刚出，会涨~天然萌女老师vs明骚男医生 【身心双洁1v1/男明恋/男追女/细水长流/同居日常】 陆观庭这辈子就喜欢过一个女生，他主动了两次，两次都没成功。他不信邪，又主动第三次，这次终于要到了联系方式——注：是作为表弟的家长要到了他班主任的联系方式。 纪清栀对此有话要说： 第一次：她以为是蓝发精神小伙要留联系方式到时候霸凌她恐吓她。 （陆观庭：没有纹身，是贴的！我当时真以为自己这样帅炸了……） 第二次：她以为是杀猪盘的新手段，毕竟只有骗子才会为了诱惑你上钩，一来就天上掉馅饼。 （陆观庭：我老婆真是视金钱如粪土，境界好高啊！但她不喜欢金手镯，还会喜欢什么呢？） 第三次…… 后来以为大舅哥是她男朋友的误会解除，两人还过上了合租生活。 陆观庭毫不知情，出差回来就看见纪清栀穿着睡裙从侧卧出来。 第一眼：靠，以为是梦差点就亲上去了。 第二眼：怎么不把主卧连带着自己也租出去？他很乖的，愿意倒给她钱。要霸总他能装，要奶狗他也能演。至于少年感爹系，他本来就是…… 老天待他不薄，追到手后，他见人就说：“你怎么知道我追到了漂亮老婆？” 众人看着他顶着一张清冷厌世脸笑得见牙不见眼，纷纷表示没眼看。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2cc7337e598dfe83afc756d476155ba1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=SGHvW46o0%2FQ2klO3FLHH6gGVWhE%3D",
-        "url": "https://fanqienovel.com/page/7686509519483964441"
-      },
-      {
-        "title": "穿成作精原配，寡言老公被撩爆了",
-        "author": "任元月",
         "reads": "3.1万",
-        "intro": "（漫剧已上线）女追夫+男暗恋有点小自卑+婚后撩夫日常流+年龄差5岁 姜妤晞一觉醒来穿书，成了破产豪门千金，即书中法医男主~叶警言的作精妻子。 叶警言曾是原主父亲资助过的贫困生，长相极英俊，性子却沉默寡言。 原主父亲临死前将原主托付给了叶警言。 可原主不甘心啊，不想跟叶警言过普通人的生活，于是日日挖苦刁难他，张口闭口都是离婚。 后来原主出轨假富二代傅青州，执意要离婚。为了离婚，原主竟逼他去跳楼！ 叶警言为挽留原主真跳了！ 就在他坠楼的刹那，姜妤晞穿越而来，亲眼目睹惨剧。 重伤的叶警言以为自己终身残疾，心灰意冷，同意离婚。 姜妤晞熟知原书结局：傅青州根本不是富二代，而是常混夜店的。 原主被他欺骗，染上疾病，最后惨死在街头。 为改写书中悲惨命运，姜妤晞坚决不肯离婚。 望着眼前重伤但容貌依旧出众的老公，她开启了花式撩夫…… “老公掌心好暖！想被捧在掌心！” “老公鼻梁好挺！想在上面滑滑梯！” “老公怀抱好暖！就这样相拥到地老天荒吧……” 素来隐忍克制的男人，一次次被撩的心神大乱，终于绷不住了！ “老婆，不离婚了！我们生个宝宝吧！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob832398954607547e3644f99367268fe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=0jiKTwpaLtx1%2BVdjcrnh3sO07a4%3D",
-        "url": "https://fanqienovel.com/page/7660712492263279641"
+        "intro": "评分刚出，会涨~天然萌女老师vs明骚男医生 【身心双洁1v1/男明恋/男追女/细水长流/同居日常】 陆观庭这辈子就喜欢过一个女生，他主动了两次，两次都没成功。他不信邪，又主动第三次，这次终于要到了联系方式——注：是作为表弟的家长要到了他班主任的联系方式。 纪清栀对此有话要说： 第一次：她以为是蓝发精神小伙要留联系方式到时候霸凌她恐吓她。 （陆观庭：没有纹身，是贴的！我当时真以为自己这样帅炸了……） 第二次：她以为是杀猪盘的新手段，毕竟只有骗子才会为了诱惑你上钩，一来就天上掉馅饼。 （陆观庭：我老婆真是视金钱如粪土，境界好高啊！但她不喜欢金手镯，还会喜欢什么呢？） 第三次…… 后来以为大舅哥是她男朋友的误会解除，两人还过上了合租生活。 陆观庭毫不知情，出差回来就看见纪清栀穿着睡裙从侧卧出来。 第一眼：靠，以为是梦差点就亲上去了。 第二眼：怎么不把主卧连带着自己也租出去？他很乖的，愿意倒给她钱。要霸总他能装，要奶狗他也能演。至于少年感爹系，他本来就是…… 老天待他不薄，追到手后，他见人就说：“你怎么知道我追到了漂亮老婆？” 众人看着他顶着一张清冷厌世脸笑得见牙不见眼，纷纷表示没眼看。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2cc7337e598dfe83afc756d476155ba1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=8eth344xi4%2Bl60k2Lv28LFkVJ5s%3D",
+        "url": "https://fanqienovel.com/page/7686509519483964441"
       },
       {
         "title": "天崩开局人生自救指南",
         "author": "香菜kmsm",
         "reads": "2.8万",
         "intro": "本文无CP，前部分日常生活，后部分娱乐圈。人生的天崩开局有两种，一种是生在厕所里，一种是拥有一对把孩子当赚钱工具的父母。 赵可曾无数次的像，自己明明上辈子生活不错，为什么要重生到这辈子受罪。 但是幸运的是，生物学父母意外死亡，六岁的赵可带着年幼的妹妹，要怎样过好这第二次的人生呢？ 首先，当然不是跟一群小学生们玩猫抓老鼠吧！ 但是渐渐的，赵可也发现并没有那么简单，怎么感觉身边出现的许多人，那么有小说主角之感？？ 作者手术归来复健之作，写点背景设定简单的，偏日常流水账，后期可能涉及娱乐圈。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9e340ea1d9939c59b3e13f84150f5456~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=rAhNyCU1zfNW0Bi%2BggtZgWfXDwo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9e340ea1d9939c59b3e13f84150f5456~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=DtifrxJFGN4CLWDvfmWyIq3UAZw%3D",
         "url": "https://fanqienovel.com/page/7700606319031487512"
       },
       {
         "title": "我的犯罪心理学老公",
         "author": "余随便",
-        "reads": "2.4万",
+        "reads": "2.7万",
         "intro": "当红女明星×犯罪心理学教授（HE SC） 【病娇+强制爱+控制欲+心理创伤+年龄差】 　吴姝藏了三年。 　藏着自己的婚姻，藏着一个叫温叙白的男人。 　他是犯罪心理学教授，在外温文尔雅，看她的眼神永远淡淡的，像隔着一层雾。他们分房睡，各过各的，像合租的陌生人。 　她以为这段婚姻随时会结束。 　直到那个晚上，他推开她的房门，手里拿着那根熟悉的皮鞭。他反手锁上门，一步步走近，目光还是那样温润，声音却低得像从胸腔里碾出来的： 　“姝姝，三年了。” 　“我们是不是该好好谈谈了？” 　…… 　我恨不得把你藏起来，像藏珍珠一样藏好 　PS：纯自娱自乐文。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2da6d5422e8cb12645b3220dd5b5caef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=KXCZ5vBVLfo%2BI4%2FDk4y7hHT99Vo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2da6d5422e8cb12645b3220dd5b5caef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=RH%2BsliAVWG6uPzxaFbzIUqesgQg%3D",
         "url": "https://fanqienovel.com/page/7712810624924797977"
       },
       {
         "title": "鲨口：逃生！",
         "author": "身高骑马180",
-        "reads": "2.4万",
+        "reads": "2.7万",
         "intro": "被接回豪门那天，沈念就知道这个家不欢迎她。假千金怕她抢走位置，也怕她抢走未婚夫，于是带她出海“散心”，在禁海区把她推下海。鲨鱼在脚下游了三天，她活了下来，也记住了那只手。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe25dba40a245552acc1c82f3cd05e296~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=6JJmYYfV0LY3eCIp6eMHpSXzNAk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe25dba40a245552acc1c82f3cd05e296~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=KodYrWc2qJMWv%2Bz9e21NdWgO5Ho%3D",
         "url": "https://fanqienovel.com/page/7712030121850309694"
+      },
+      {
+        "title": "穿成作精原配，寡言老公被撩爆了",
+        "author": "任元月",
+        "reads": "2.6万",
+        "intro": "（漫剧已上线）女追夫+男暗恋有点小自卑+婚后撩夫日常流+年龄差5岁 姜妤晞一觉醒来穿书，成了破产豪门千金，即书中法医男主~叶警言的作精妻子。 叶警言曾是原主父亲资助过的贫困生，长相极英俊，性子却沉默寡言。 原主父亲临死前将原主托付给了叶警言。 可原主不甘心啊，不想跟叶警言过普通人的生活，于是日日挖苦刁难他，张口闭口都是离婚。 后来原主出轨假富二代傅青州，执意要离婚。为了离婚，原主竟逼他去跳楼！ 叶警言为挽留原主真跳了！ 就在他坠楼的刹那，姜妤晞穿越而来，亲眼目睹惨剧。 重伤的叶警言以为自己终身残疾，心灰意冷，同意离婚。 姜妤晞熟知原书结局：傅青州根本不是富二代，而是常混夜店的。 原主被他欺骗，染上疾病，最后惨死在街头。 为改写书中悲惨命运，姜妤晞坚决不肯离婚。 望着眼前重伤但容貌依旧出众的老公，她开启了花式撩夫…… “老公掌心好暖！想被捧在掌心！” “老公鼻梁好挺！想在上面滑滑梯！” “老公怀抱好暖！就这样相拥到地老天荒吧……” 素来隐忍克制的男人，一次次被撩的心神大乱，终于绷不住了！ “老婆，不离婚了！我们生个宝宝吧！”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob832398954607547e3644f99367268fe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=e4zuz56NbDdEKGaXNDqvanzL5OY%3D",
+        "url": "https://fanqienovel.com/page/7660712492263279641"
       }
     ]
   },
@@ -232,226 +220,214 @@
     {
       "name": "职场婚恋",
       "trend": {
-        "new_count": 2,
-        "dropped_count": 2,
-        "new_books": [
-          "我的犯罪心理学老公",
-          "鲨口：逃生！"
-        ],
-        "dropped_books": [
-          {
-            "title": "烈吻，刑警队长欲野难挡",
-            "intro": "【痞帅刑警队长×善良坚韧小学老师】 【破镜重圆+久别重逢+救赎+双洁】 北城大学的校花周茉和警察学院的校草江烈有过一段人人羡慕的恋爱，不过这段恋爱仅仅维持了半年就戛然而止，从此两人分道扬镳。 江烈还没"
-          },
-          {
-            "title": "普女婚嫁守则",
-            "intro": "【理智大女主vs各种类型适婚对象】 　　宋溪差点嫁错人之后，决定进入婚姻之前势必要小心谨慎，擦亮眼睛。 　　恢复单身时。 　　同事介绍的总裁表哥，有颜有权的年轻男同事，邻居介绍的开路虎的国企技术骨干."
-          }
-        ],
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
         "top_risers": [
           {
-            "title": "花木兰重生现代：再成军营女战神",
+            "title": "姐姐被拐17年，我穿回去杀疯了",
             "change": "+2"
+          },
+          {
+            "title": "花木兰重生现代：再成军营女战神",
+            "change": "+1"
           },
           {
             "title": "大领导我们怎么又见面了",
-            "change": "+2"
-          },
-          {
-            "title": "分手三年后重逢，他再度失控",
             "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "被渣后，我转身嫁给了体制内大佬",
-            "change": "-2"
+            "title": "穿成作精原配，寡言老公被撩爆了",
+            "change": "-3"
           },
           {
-            "title": "姐姐被拐17年，我穿回去杀疯了",
+            "title": "夜半贪欢",
             "change": "-1"
           },
           {
-            "title": "林秘书上任，开局正家风！",
+            "title": "分手三年后重逢，他再度失控",
             "change": "-1"
           }
         ],
         "reads_growth": [
           {
             "title": "把主任叫成主人是要被亲哭的",
-            "growth": "+1.6万"
+            "growth": "+1.0万"
+          },
+          {
+            "title": "姐姐被拐17年，我穿回去杀疯了",
+            "growth": "+7000"
           },
           {
             "title": "我的高精力男友",
-            "growth": "+9000"
-          },
-          {
-            "title": "分手三年后重逢，他再度失控",
-            "growth": "+8000"
+            "growth": "+4000"
           }
         ],
-        "summary": "新增2本上榜；2本掉出（《烈吻，刑警队长欲野难挡》、《普女婚嫁守则》）；《花木兰重生现代：再成军营女战神》排名上升+2位；《把主任叫成主人是要被亲哭的》阅读量+1.6万。"
+        "summary": "《姐姐被拐17年，我穿回去杀疯了》排名上升+2位；《把主任叫成主人是要被亲哭的》阅读量+1.0万。"
       },
       "books": [
         {
           "title": "把主任叫成主人是要被亲哭的",
           "author": "小岛雾",
-          "reads": "43.3万",
+          "reads": "44.3万",
           "intro": "【暧昧拉扯➕先荤后爱➕轻松向小甜文】 【哥感腹黑年上男x乐观开朗小太阳】 - 谢予徊是个医生，三甲口腔科副主任，走人才引进路线的天之骄子，履历上唯一的败笔就是他手下的实习生郁桃。 一张乖宝宝脸，上班挺积极，性格很努力。 但慢功出烂活，欲速则一坨。 谢予徊每天两眼一睁就开始收拾烂摊子，感觉马上要从年上步入年迈。 不过，最大的烦恼还得是他的实习生总打错字把他叫成主人 - 郁桃老实了二十年，总算在异性关系上迈出第一步。 ——虽然是在网上。 对方多金帅气身材好，还和郁桃癖好相同。 本着上网不网恋纯属浪费电的原则，郁桃发起了强劲的骚扰。 【桃汁】：主页腹肌照是你？哈哈不好意思刚刚有点事儿没看手机，你有腹肌早点发啊，现在还能聊吗？ 　　… 【桃汁】：我小学欠你二十块，加个好友我还给你呗。 　　… 【桃汁】：免费帮男人看腿相、胸相、乳相、腹肌相，祖上就是干这个的。 谢予徊：“……” 女流氓。 - 后来谢予徊发现，网上骚断腿的女流氓，和现实里的乖宝宝。 是同一个人。 - 直到郁桃被男人抵到床头，才意识到大事不妙。 “主、主任……” 谢予徊向来冷淡，此刻眼中却满是情欲。 “现在才该叫主人。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a3f3b7e42156ee6cefe98b93e5802ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=gNsrd3sV8CGiMWRFoUKlyirYht8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a3f3b7e42156ee6cefe98b93e5802ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=p7Xh3fUbuz9fITkMrEeHz9sG1E0%3D",
           "url": "https://fanqienovel.com/page/7632341088782535742"
         },
         {
           "title": "我的高精力男友",
           "author": "媛壹",
-          "reads": "14.5万",
+          "reads": "14.9万",
           "intro": "（正文已完结）局里局气的大领导VS 娇软国风插花师 双洁甜宠 年龄差10 程其位从选调进入单位，一路高歌猛进，升迁速度及快。 有人说，他是不过仗着程家背景。 但也无人能否认，程其位自身能力极强，能运筹帷幄，更有铁血手腕。 于程其位而言，不过在其位，某其政。 他情感淡泊，唯独对权势稍感兴趣。 所以除了把精力放在公事上， 否则还有什么值得他发泄精力？ 就这样，程其位成了一朵高岭（龄）之花 为了躲避母亲的逼婚，程其位远赴郁州任职。 这是他仕途的重要一步，更是他人生的重要一步。 为啥？因为手控的程其位， 爱上一只手，想让它的主人在他身上四处点火，为所欲为，发泄他的高精力。 一响贪欢，杨枕书得到了一个高精力男友。 夜夜笙歌，不知疲倦。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o59f340b7d75591bee82cf29a5b30ed03~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=VADU43Y0Tcoz0yJQ%2FGMj1GyvBlY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o59f340b7d75591bee82cf29a5b30ed03~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=zwnWRKP8L3pHyqAxiVVLkchZ%2FV0%3D",
           "url": "https://fanqienovel.com/page/7694187288376396862"
         },
         {
           "title": "兵王妹妹回国后，特警队长沦陷了",
           "author": "潋滟琉璃",
-          "reads": "10.5万",
+          "reads": "10.1万",
           "intro": "【双强➕相爱相杀➕1V1双洁➕追妻火葬场】 陆军女子特战队队长VS公安特警突击队队长 * 简晚柠在卡桑执行维和任务时，在救了一个重伤濒死的维和警察，身为同胞，她义无反顾，“贴身”照顾了五天。 但，她也没想到，怎么就稀里糊涂……失身了？ 罢了，看在他长得好看，又是在神智不清的情况下，她不跟他计较了，反正她也不吃亏。 但她明明藏好了他，拼死去引开了武装分子，回来人怎么就不见了？ * 凌澈从鬼门关走一圈，烧了几天几夜都没清醒，他以为自己要死了，谁知临死前居然还做了美梦~ 那几天，他意识模糊，分不清现实跟虚幻，但耳边总时不时响起一个温暖的声音，鼻端还总萦绕着一股似有若无的冷香。 她给他处理伤口，喂他喝水，喂他吃东西，帮他擦身子，看了所有该看的不该看的，然后……消失的无影无踪。 整整两天，她都没回来，凌澈终于相信，他被抛下了，在他重伤濒死，没有任何反抗能力的情况下。 她救他，就是为了玩弄他？ 很好，他会永远记住这个耻辱，总有一天，他要找到她，让她为她的所作所为付出代价！ * 三年后，景洪市。 一次军警联合演习中，凌澈不经意间听到对手声音，正是刻在骨子里三年的那个声音。 原来她叫，简~晚~柠~",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o865875a4edab216efd8f14195d46ea33~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=48ki3BqnuF%2BybqX2A2DAoXsz6KY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o865875a4edab216efd8f14195d46ea33~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=%2BuL5NBzbBxkTEfB6niEbEk%2BhU7c%3D",
           "url": "https://fanqienovel.com/page/7708318370537409560"
+        },
+        {
+          "title": "姐姐被拐17年，我穿回去杀疯了",
+          "author": "深夜走心",
+          "reads": "8.8万",
+          "intro": "正在为姐姐守灵的夏思桃意外穿回20年前，姐姐被拐的那天。 这一天25岁的姐姐夏桃失踪，两年后，做生意的父亲自缢。母亲撑了八年，也走了。 17年后，警方打掉一个拐卖团伙，姐姐被解救回来，神志混乱，没了人样。 再睁眼，19岁的夏思桃躺在一辆面包车里，套着麻袋，手脚被绑。 她穿成了姐姐夏桃，并从人贩子口中得知了姐姐被拐的真相。 原来“重情重义”的企业家姐夫，竟是始作俑者。 那个男人，踩着姐姐和父母的尸骨，继承了夏家的企业，活成人上人，企业家，慈善家，商界名流…… 穿成姐姐的夏思桃，要把那带血的体面，一层一层撕下来。 债，她来讨。 命，她来收。 这一世，正义不会迟到。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o17e9f19e8072662eb434d91cda70ed21~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=aESY2uVHUtXOrbILKh%2Fq%2BQ9E5%2Fo%3D",
+          "url": "https://fanqienovel.com/page/7706190524138392601"
         },
         {
           "title": "夜半贪欢",
           "author": "天难蓝",
-          "reads": "8.6万",
+          "reads": "8.4万",
           "intro": "半死不活×无恶不作 | 酸涩拉扯 | 烂人真心 | HE ⚠️：开篇男非女C，后半段双非，非静止文学，不换男主！ 谈苓二十岁那年第一次见到何度，他是只比她大一岁的领导， 他带她实习，教她做事，替她撑腰，也拉她坠落情网。 深夜情动脑热时，谈苓也妄想过成为他的唯一， 直到他带着门当户对的未婚妻来到她面前，亲手粉碎了这场美梦。 谈苓不吵不闹，收拾行李离开。 何度挡在她面前：“想清楚了？” 谈苓颔首：“这些年谢谢关照，祝何先生婚姻美满。” * 一别五年。 谈苓换了城市生活，有了新的工作，新的男友。 她再一次见到了何度，这次，他是她的新客户。 他拆了她的感情，毁了她的工作，再次将她困入那一方城池。 何度摸着她的脸：“我喜欢听话的女人。” 谈苓疲了，累了，既然挣不脱，那就把他当成班上吧。 她开始逆来顺受，变成了全世界最听话的女人。 可何度却破防了，他贪得无厌，既要又要。 三十二岁生日夜，他借着酒意捂住她的眼睛在床上折磨她： “狼心狗肺的东西，你是不是从来没爱过我？” 黑暗中，谈苓好像听见了他颤抖的哭腔。 可惜这一次，她不会再脑热了。 * 卷名取自周笔畅《花樽与花》",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd7f340f9a968ebcb0dd3465a7fbdcb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=U8A75Qz%2BNFqRXPBGoDICxXrko%2Bc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd7f340f9a968ebcb0dd3465a7fbdcb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=19rAySyQbwIfr5%2B9B%2Bm4z%2Bi%2FmGM%3D",
           "url": "https://fanqienovel.com/page/7619390047594220606"
         },
         {
           "title": "分手三年后重逢，他再度失控",
           "author": "叶畔溪",
-          "reads": "8.2万",
+          "reads": "8.4万",
           "intro": "【久别重逢】【破镜重圆】【双洁】 - 回老家参加姑姑的订婚礼，遇见分手三年的前男友，是种什么体验？ 南熹怎么也没想到，再见到李政锦，会是在这种情况下。 她更没想到，他还是她未来姑父的至亲。 从今往后，他们甚至要生活在同一个屋檐下！ - 重逢后第一场家宴上，他替身旁的女生挡酒，尽显绅士风范。 不经意瞟向她时，却冷漠的如同陌生人一般。 这种别扭又酸涩的感觉，让南熹恍然想起两人分手那晚。 男人语气平静克制，却字字透着悲愤决绝。 他说：“南熹，你这么对我，会后悔的。等到你后悔了，到我面前求我，我也不会跟你复合。” - 南熹也没打算复合。 从跟他提分手的那一刻，她就以为两个人，再也不会有交集了。 可命运偏偏喜欢捉弄人，竟将这一对怨偶，又重组在同一个家庭里。 - 以至于后来的很多很多天， 外人面前，他们客气疏离，惺惺作态 无人的夜晚，他却一改平日的沉稳持重，红着眼将她吻到窒息： “熹熹，你知不知道这几年，我有多想你。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od954a6e1aa52a0b3a35c7c752a2a5ae9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=yrpxfy5jjkwkf1ixescwMesm464%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od954a6e1aa52a0b3a35c7c752a2a5ae9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=rBzeTIhqodZ4qcwesrO1cgtZgwU%3D",
           "url": "https://fanqienovel.com/page/7672700862103309336"
-        },
-        {
-          "title": "姐姐被拐17年，我穿回去杀疯了",
-          "author": "深夜走心",
-          "reads": "8.1万",
-          "intro": "正在为姐姐守灵的夏思桃意外穿回20年前，姐姐被拐的那天。 这一天25岁的姐姐夏桃失踪，两年后，做生意的父亲自缢。母亲撑了八年，也走了。 17年后，警方打掉一个拐卖团伙，姐姐被解救回来，神志混乱，没了人样。 再睁眼，19岁的夏思桃躺在一辆面包车里，套着麻袋，手脚被绑。 她穿成了姐姐夏桃，并从人贩子口中得知了姐姐被拐的真相。 原来“重情重义”的企业家姐夫，竟是始作俑者。 那个男人，踩着姐姐和父母的尸骨，继承了夏家的企业，活成人上人，企业家，慈善家，商界名流…… 穿成姐姐的夏思桃，要把那带血的体面，一层一层撕下来。 债，她来讨。 命，她来收。 这一世，正义不会迟到。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o17e9f19e8072662eb434d91cda70ed21~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=frOQnlQQSw4BmebFvzsVdwgMLwg%3D",
-          "url": "https://fanqienovel.com/page/7706190524138392601"
         },
         {
           "title": "婆婆生三胎让我养，我甩出离婚证",
           "author": "芒果吃土豆",
-          "reads": "6.5万",
+          "reads": "6.7万",
           "intro": "53岁婆婆执意生三胎； 大伯哥游手好闲，一身外债； 大嫂打胎，小叔子出钱......就离谱！ 愚孝老公大包大揽，说没花沈漾一分钱，她没资格干涉。 沈漾：行！ —————— 当包子？不可能的。 有人带娃，有人做饭，有人提供大房子，对孩子和自己有利就行，反正早就不爱了。 直到老公失业，一大家子想吸沈漾的血 沈漾：不好意思，早就领离婚证，不是夫妻共同财产呢！ —————— PS：女主有钱有颜有儿子，踹了渣男独美！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o503c18481ad89dcd8ac2527b81f5deb2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=hazCLF2ZanmxaZkNlAMOOZ8gdYQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o503c18481ad89dcd8ac2527b81f5deb2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=AJ%2FXffuk2W1tkxQo1XKWDKgOO6s%3D",
           "url": "https://fanqienovel.com/page/7703163856666758169"
         },
         {
           "title": "林秘书上任，开局正家风！",
           "author": "最爱跳楼机",
-          "reads": "6.4万",
+          "reads": "6.2万",
           "intro": "非传统霸总｜清醒事业型女主｜豪门职场拉扯 别人当秘书，想着近水楼台。 林秘书上任，先立规矩。 公司里的明枪暗箭，她接得住；家里的花花肠子，她压得下。 三心二意的人，她最瞧不上。 可偏偏那位声名在外的总裁，不按套路出牌，天天在她面前刷存在感。 工作归工作，想撩我？没门。 她步步登高，后来别人见到她，都会说声林总，久仰大名。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o32a8b82691d59d2603a30ee6faab88c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=8BH9h4CGgUQqMhaFI2N5JrvhCTA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o32a8b82691d59d2603a30ee6faab88c2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=DzS3BcKVVUoaytbaAlXaZhhkROg%3D",
           "url": "https://fanqienovel.com/page/7655998956110892094"
         },
         {
           "title": "拒帮小叔养子被逼离婚，婆家悔疯",
           "author": "嗨鲸落",
-          "reads": "4.8万",
+          "reads": "5.1万",
           "intro": "（家庭+妈宝男+恶婆婆+重男轻女+无能小叔子） 弟媳生孩子难产，陈静姝一时心软，答应暂时帮小叔子看孩子。 谁知，这一看就是三年。 好不容易熬到侄子三岁，送到婆婆家上幼儿园。 这时，小叔子却恋爱了，女方不允许他带个拖油瓶。 婆婆逼陈静姝收养侄子，大娘变亲娘。 陈静姝拒绝，养的好了，是她该做的，养不好，她就是恶毒女人。 婆家一听陈静姝拒绝，立马炸了。 公公：“这是我们老周家的事，轮不到你个外人做主。” 婆婆：“早知道你的心这么狠，我当初就不该让我儿子娶你这个赔钱货。” 小叔子：“让你收养我儿子是看得起你，别不知好歹。” 妈宝男老公：“那是我爸妈，我能怎么办？咱就收养了孩子，不行吗？” 陈静姝的心被伤成渣渣，她最终决定。 离婚。 公婆：“吓谁呢，你个没工作的女人，还带着个拖油瓶，离了婚要饭去吧。” 小叔子：“你头天离婚，我第二天就给我哥找个肤白貌美大长腿。” 真等到离婚了，婆婆全家肠子都悔青了。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od5a8adcaf10a3e673a571a13f55a103e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=0Mep3DNefic5XOj77c8QYMksWes%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od5a8adcaf10a3e673a571a13f55a103e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=jWgK8B5Jg5Tn8X6JNsK9VLTHjNc%3D",
           "url": "https://fanqienovel.com/page/7685739146882583577"
         },
         {
           "title": "老实人怎么谈恋爱，都那么老实了",
           "author": "江畔独步灬寻花",
-          "reads": "4.4万",
+          "reads": "4.5万",
           "intro": "老实人女主vs老，实人男主 城市套路太深，老实人怎么能招架的住呢。 进城第一天就被套路。城里人真是太坏了。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obf438ade7be989be85507515ed45c102~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437267&x-signature=u1%2Blf6R7bwXP%2BqSne%2FO%2FdhLYDp8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obf438ade7be989be85507515ed45c102~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527154&x-signature=2AQjviKn0Ckb1e8oilMfJhDaYcQ%3D",
           "url": "https://fanqienovel.com/page/7673477305678711832"
-        },
-        {
-          "title": "昭喜",
-          "author": "小灵是个零",
-          "reads": "4.1万",
-          "intro": "见家长那天，婆婆嫌她工作不稳、爸妈种地、哥哥没结婚是负担。男友低头扒饭，屁都不敢放。 赵昭喜筷子一放：“这婚不结了。” 转头蹭闺蜜旅游，喝多了把人堵门口亲了一口——亲的是闺蜜那个离异部门经理。 后来他在饭桌上说：“我想和你以结婚为目的相处看看。” 她刚点头，麻烦就来了：她爸妈嫌他老，他爸妈催着见。 他倒好，只说了一句：你慢慢想，我等你。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od74a0bfc9b30532b684f3157a34c58b8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=9N7Mvk1L60OlSMj39t1IAObaw7M%3D",
-          "url": "https://fanqienovel.com/page/7654909656392797209"
         },
         {
           "title": "花木兰重生现代：再成军营女战神",
           "author": "古代小王子",
-          "reads": "4万",
+          "reads": "4.2万",
           "intro": "花木兰穿越了。 从战马、长刀与烽火连天的古战场，一觉来到了高楼林立、科技发达的现代社会。 好消息是，千年后的华夏山河无恙，女子也能堂堂正正参军。 坏消息是，这具身体娇弱得跑两公里都气喘，原主人还因为一个男人提出分手，吞下了整瓶安眠药。 花木兰无法理解。 “为了一个男人，连命都不要了？” 既然苍天让她重新活一次，她便替这个女孩好好活下去。 剪掉长发，报名参军，进入海军陆战队，再以特种部队为目标。 当她走进征兵处，工作人员看着身份证陷入沉思。 “你真叫花木兰？” “是。” “为什么来当兵？” “因为我会。” 众人都笑了。 直到在海军陆战队，她一拳打飞一个特种兵后，所有人这才意识到。 这花木兰，比古代那个，还要猛！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b65493c13bb458db87afa825469d656~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=cs4GKnCBUWmFQ2qzYMJ6Tj6BAvs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b65493c13bb458db87afa825469d656~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=KRjQkY8TV%2Fx3OeVDSbBmpJxUtpo%3D",
           "url": "https://fanqienovel.com/page/7713309410805697560"
+        },
+        {
+          "title": "昭喜",
+          "author": "小灵是个零",
+          "reads": "4.2万",
+          "intro": "见家长那天，婆婆嫌她工作不稳、爸妈种地、哥哥没结婚是负担。男友低头扒饭，屁都不敢放。 赵昭喜筷子一放：“这婚不结了。” 转头蹭闺蜜旅游，喝多了把人堵门口亲了一口——亲的是闺蜜那个离异部门经理。 后来他在饭桌上说：“我想和你以结婚为目的相处看看。” 她刚点头，麻烦就来了：她爸妈嫌他老，他爸妈催着见。 他倒好，只说了一句：你慢慢想，我等你。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od74a0bfc9b30532b684f3157a34c58b8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=1RXba9CPz0RxcWwDxXSuGfrlqZg%3D",
+          "url": "https://fanqienovel.com/page/7654909656392797209"
         },
         {
           "title": "姐妹错姻缘",
           "author": "黄土地里的向日葵",
-          "reads": "3.7万",
-          "intro": "大喜之日，新娘李亚红在成亲当天凭空消失，跟着刘建强奔赴城里。 万般无奈之下，妹妹李亚丽顶替姐姐，嫁给许良。 所有人都以为，李亚红是主动奔赴爱情，李亚丽只是被迫填坑。 可没人知道，私奔不是解脱，替嫁也未必是认命。 一边是豆腐摊、黄泥路、一场暴雨里慢慢靠近的人心； 一边是狭小出租屋、落空的许诺、和被生活一次次逼得撞得南墙。 姐妹二人各自踏上选择的路，甜蜜的誓言底下藏着暗流，看似安稳的烟火里也藏着柔情。 她们以为握在手里的日子，或许从一开始，就是一场预料之外的生活。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o572e1d93709a31a6f9734644f62379ab~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=XIzmfIv55wFtpSVGIv5MUc47DMU%3D",
-          "url": "https://fanqienovel.com/page/7699795497103395864"
-        },
-        {
-          "title": "被渣后，我转身嫁给了体制内大佬",
-          "author": "兔三三",
           "reads": "3.6万",
-          "intro": "稳重深情大行长&仙气上进小柜员 【体制内婚恋&一见钟情&年龄差&上位者低头&拉扯感】 荆墨是华旗银行总行行长，背景深厚，令人望而却步。 自从夏栀被调去新网点开业验收，遇见这位大行长以后，一切都变得不一样了…… PS：男主第一段婚姻是协议结婚，他不喜欢女方，女方也另有所爱，两人没发生过任何关系，追求女主时男主已经离婚三年",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa18dc44fad49b6625748f1838d1afe0a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=XZ9rTdtxeXeduja1B3ERyEkC5Pw%3D",
-          "url": "https://fanqienovel.com/page/7697556454047222809"
+          "intro": "大喜之日，新娘李亚红在成亲当天凭空消失，跟着刘建强奔赴城里。 万般无奈之下，妹妹李亚丽顶替姐姐，嫁给许良。 所有人都以为，李亚红是主动奔赴爱情，李亚丽只是被迫填坑。 可没人知道，私奔不是解脱，替嫁也未必是认命。 一边是豆腐摊、黄泥路、一场暴雨里慢慢靠近的人心； 一边是狭小出租屋、落空的许诺、和被生活一次次逼得撞得南墙。 姐妹二人各自踏上选择的路，甜蜜的誓言底下藏着暗流，看似安稳的烟火里也藏着柔情。 她们以为握在手里的日子，或许从一开始，就是一场预料之外的生活。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o572e1d93709a31a6f9734644f62379ab~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=XJ8Urvh1avkOeJ1FhbcS%2BWB35HU%3D",
+          "url": "https://fanqienovel.com/page/7699795497103395864"
         },
         {
           "title": "大领导我们怎么又见面了",
           "author": "卢小久",
-          "reads": "3.4万",
+          "reads": "3.5万",
           "intro": "「体制内双洁 腹黑斯文大领导&明媚坚韧小职员 」 「年龄差 老房子着火 又甜又宠 上位者低头」 阮盈秋和冯定怀第一次见面时场面有些尴尬。 父母双亡的外甥女韩棠在学校把人揍了，她作为第一监护人要去向对方家长赔礼道歉。然后，冯定怀就是学生家长。 也就是这次见面，开启了两人那剪不断理还乱的新篇章。 所以后来阮盈秋时不时就会想。 如果那次，韩棠打的是别人，那她和冯定怀还有交集？还有以后吗？ 冯定怀给的答案是否定的，他说： “命运安排你走向我，肯定不会只安排一次，他会一次次把你推到我身边，任我守着分寸，也躲不开这份命中注定。” “秋秋，你就该是我的。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0ffbd05adb040f332fa98d9b0674061~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=WDnQxBp2Fzlet9m8woF0mdf0XTs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0ffbd05adb040f332fa98d9b0674061~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=HTOAcRJVitufeAsfJwER0G0oFBw%3D",
           "url": "https://fanqienovel.com/page/7625043105279904792"
+        },
+        {
+          "title": "被渣后，我转身嫁给了体制内大佬",
+          "author": "兔三三",
+          "reads": "3.5万",
+          "intro": "稳重深情大行长&仙气上进小柜员 【体制内婚恋&一见钟情&年龄差&上位者低头&拉扯感】 荆墨是华旗银行总行行长，背景深厚，令人望而却步。 自从夏栀被调去新网点开业验收，遇见这位大行长以后，一切都变得不一样了…… PS：男主第一段婚姻是协议结婚，他不喜欢女方，女方也另有所爱，两人没发生过任何关系，追求女主时男主已经离婚三年",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa18dc44fad49b6625748f1838d1afe0a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=lVgyCArxh7aFjzyhAYxeiLK3mPM%3D",
+          "url": "https://fanqienovel.com/page/7697556454047222809"
         },
         {
           "title": "你怎么知道我追到了漂亮老婆",
           "author": "夜深欣澜",
-          "reads": "3.3万",
-          "intro": "评分刚出，会涨~天然萌女老师vs明骚男医生 【身心双洁1v1/男明恋/男追女/细水长流/同居日常】 陆观庭这辈子就喜欢过一个女生，他主动了两次，两次都没成功。他不信邪，又主动第三次，这次终于要到了联系方式——注：是作为表弟的家长要到了他班主任的联系方式。 纪清栀对此有话要说： 第一次：她以为是蓝发精神小伙要留联系方式到时候霸凌她恐吓她。 （陆观庭：没有纹身，是贴的！我当时真以为自己这样帅炸了……） 第二次：她以为是杀猪盘的新手段，毕竟只有骗子才会为了诱惑你上钩，一来就天上掉馅饼。 （陆观庭：我老婆真是视金钱如粪土，境界好高啊！但她不喜欢金手镯，还会喜欢什么呢？） 第三次…… 后来以为大舅哥是她男朋友的误会解除，两人还过上了合租生活。 陆观庭毫不知情，出差回来就看见纪清栀穿着睡裙从侧卧出来。 第一眼：靠，以为是梦差点就亲上去了。 第二眼：怎么不把主卧连带着自己也租出去？他很乖的，愿意倒给她钱。要霸总他能装，要奶狗他也能演。至于少年感爹系，他本来就是…… 老天待他不薄，追到手后，他见人就说：“你怎么知道我追到了漂亮老婆？” 众人看着他顶着一张清冷厌世脸笑得见牙不见眼，纷纷表示没眼看。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2cc7337e598dfe83afc756d476155ba1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=SGHvW46o0%2FQ2klO3FLHH6gGVWhE%3D",
-          "url": "https://fanqienovel.com/page/7686509519483964441"
-        },
-        {
-          "title": "穿成作精原配，寡言老公被撩爆了",
-          "author": "任元月",
           "reads": "3.1万",
-          "intro": "（漫剧已上线）女追夫+男暗恋有点小自卑+婚后撩夫日常流+年龄差5岁 姜妤晞一觉醒来穿书，成了破产豪门千金，即书中法医男主~叶警言的作精妻子。 叶警言曾是原主父亲资助过的贫困生，长相极英俊，性子却沉默寡言。 原主父亲临死前将原主托付给了叶警言。 可原主不甘心啊，不想跟叶警言过普通人的生活，于是日日挖苦刁难他，张口闭口都是离婚。 后来原主出轨假富二代傅青州，执意要离婚。为了离婚，原主竟逼他去跳楼！ 叶警言为挽留原主真跳了！ 就在他坠楼的刹那，姜妤晞穿越而来，亲眼目睹惨剧。 重伤的叶警言以为自己终身残疾，心灰意冷，同意离婚。 姜妤晞熟知原书结局：傅青州根本不是富二代，而是常混夜店的。 原主被他欺骗，染上疾病，最后惨死在街头。 为改写书中悲惨命运，姜妤晞坚决不肯离婚。 望着眼前重伤但容貌依旧出众的老公，她开启了花式撩夫…… “老公掌心好暖！想被捧在掌心！” “老公鼻梁好挺！想在上面滑滑梯！” “老公怀抱好暖！就这样相拥到地老天荒吧……” 素来隐忍克制的男人，一次次被撩的心神大乱，终于绷不住了！ “老婆，不离婚了！我们生个宝宝吧！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob832398954607547e3644f99367268fe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=0jiKTwpaLtx1%2BVdjcrnh3sO07a4%3D",
-          "url": "https://fanqienovel.com/page/7660712492263279641"
+          "intro": "评分刚出，会涨~天然萌女老师vs明骚男医生 【身心双洁1v1/男明恋/男追女/细水长流/同居日常】 陆观庭这辈子就喜欢过一个女生，他主动了两次，两次都没成功。他不信邪，又主动第三次，这次终于要到了联系方式——注：是作为表弟的家长要到了他班主任的联系方式。 纪清栀对此有话要说： 第一次：她以为是蓝发精神小伙要留联系方式到时候霸凌她恐吓她。 （陆观庭：没有纹身，是贴的！我当时真以为自己这样帅炸了……） 第二次：她以为是杀猪盘的新手段，毕竟只有骗子才会为了诱惑你上钩，一来就天上掉馅饼。 （陆观庭：我老婆真是视金钱如粪土，境界好高啊！但她不喜欢金手镯，还会喜欢什么呢？） 第三次…… 后来以为大舅哥是她男朋友的误会解除，两人还过上了合租生活。 陆观庭毫不知情，出差回来就看见纪清栀穿着睡裙从侧卧出来。 第一眼：靠，以为是梦差点就亲上去了。 第二眼：怎么不把主卧连带着自己也租出去？他很乖的，愿意倒给她钱。要霸总他能装，要奶狗他也能演。至于少年感爹系，他本来就是…… 老天待他不薄，追到手后，他见人就说：“你怎么知道我追到了漂亮老婆？” 众人看着他顶着一张清冷厌世脸笑得见牙不见眼，纷纷表示没眼看。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2cc7337e598dfe83afc756d476155ba1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=8eth344xi4%2Bl60k2Lv28LFkVJ5s%3D",
+          "url": "https://fanqienovel.com/page/7686509519483964441"
         },
         {
           "title": "天崩开局人生自救指南",
           "author": "香菜kmsm",
           "reads": "2.8万",
           "intro": "本文无CP，前部分日常生活，后部分娱乐圈。人生的天崩开局有两种，一种是生在厕所里，一种是拥有一对把孩子当赚钱工具的父母。 赵可曾无数次的像，自己明明上辈子生活不错，为什么要重生到这辈子受罪。 但是幸运的是，生物学父母意外死亡，六岁的赵可带着年幼的妹妹，要怎样过好这第二次的人生呢？ 首先，当然不是跟一群小学生们玩猫抓老鼠吧！ 但是渐渐的，赵可也发现并没有那么简单，怎么感觉身边出现的许多人，那么有小说主角之感？？ 作者手术归来复健之作，写点背景设定简单的，偏日常流水账，后期可能涉及娱乐圈。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9e340ea1d9939c59b3e13f84150f5456~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=rAhNyCU1zfNW0Bi%2BggtZgWfXDwo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9e340ea1d9939c59b3e13f84150f5456~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=DtifrxJFGN4CLWDvfmWyIq3UAZw%3D",
           "url": "https://fanqienovel.com/page/7700606319031487512"
         },
         {
           "title": "我的犯罪心理学老公",
           "author": "余随便",
-          "reads": "2.4万",
+          "reads": "2.7万",
           "intro": "当红女明星×犯罪心理学教授（HE SC） 【病娇+强制爱+控制欲+心理创伤+年龄差】 　吴姝藏了三年。 　藏着自己的婚姻，藏着一个叫温叙白的男人。 　他是犯罪心理学教授，在外温文尔雅，看她的眼神永远淡淡的，像隔着一层雾。他们分房睡，各过各的，像合租的陌生人。 　她以为这段婚姻随时会结束。 　直到那个晚上，他推开她的房门，手里拿着那根熟悉的皮鞭。他反手锁上门，一步步走近，目光还是那样温润，声音却低得像从胸腔里碾出来的： 　“姝姝，三年了。” 　“我们是不是该好好谈谈了？” 　…… 　我恨不得把你藏起来，像藏珍珠一样藏好 　PS：纯自娱自乐文。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2da6d5422e8cb12645b3220dd5b5caef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=KXCZ5vBVLfo%2BI4%2FDk4y7hHT99Vo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2da6d5422e8cb12645b3220dd5b5caef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=RH%2BsliAVWG6uPzxaFbzIUqesgQg%3D",
           "url": "https://fanqienovel.com/page/7712810624924797977"
         },
         {
           "title": "鲨口：逃生！",
           "author": "身高骑马180",
-          "reads": "2.4万",
+          "reads": "2.7万",
           "intro": "被接回豪门那天，沈念就知道这个家不欢迎她。假千金怕她抢走位置，也怕她抢走未婚夫，于是带她出海“散心”，在禁海区把她推下海。鲨鱼在脚下游了三天，她活了下来，也记住了那只手。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe25dba40a245552acc1c82f3cd05e296~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437270&x-signature=6JJmYYfV0LY3eCIp6eMHpSXzNAk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe25dba40a245552acc1c82f3cd05e296~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=KodYrWc2qJMWv%2Bz9e21NdWgO5Ho%3D",
           "url": "https://fanqienovel.com/page/7712030121850309694"
+        },
+        {
+          "title": "穿成作精原配，寡言老公被撩爆了",
+          "author": "任元月",
+          "reads": "2.6万",
+          "intro": "（漫剧已上线）女追夫+男暗恋有点小自卑+婚后撩夫日常流+年龄差5岁 姜妤晞一觉醒来穿书，成了破产豪门千金，即书中法医男主~叶警言的作精妻子。 叶警言曾是原主父亲资助过的贫困生，长相极英俊，性子却沉默寡言。 原主父亲临死前将原主托付给了叶警言。 可原主不甘心啊，不想跟叶警言过普通人的生活，于是日日挖苦刁难他，张口闭口都是离婚。 后来原主出轨假富二代傅青州，执意要离婚。为了离婚，原主竟逼他去跳楼！ 叶警言为挽留原主真跳了！ 就在他坠楼的刹那，姜妤晞穿越而来，亲眼目睹惨剧。 重伤的叶警言以为自己终身残疾，心灰意冷，同意离婚。 姜妤晞熟知原书结局：傅青州根本不是富二代，而是常混夜店的。 原主被他欺骗，染上疾病，最后惨死在街头。 为改写书中悲惨命运，姜妤晞坚决不肯离婚。 望着眼前重伤但容貌依旧出众的老公，她开启了花式撩夫…… “老公掌心好暖！想被捧在掌心！” “老公鼻梁好挺！想在上面滑滑梯！” “老公怀抱好暖！就这样相拥到地老天荒吧……” 素来隐忍克制的男人，一次次被撩的心神大乱，终于绷不住了！ “老婆，不离婚了！我们生个宝宝吧！”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob832398954607547e3644f99367268fe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527158&x-signature=e4zuz56NbDdEKGaXNDqvanzL5OY%3D",
+          "url": "https://fanqienovel.com/page/7660712492263279641"
         }
       ]
     }

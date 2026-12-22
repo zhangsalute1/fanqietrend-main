@@ -1,77 +1,72 @@
 {
   "type": "科幻末世",
-  "date": "2026-12-21",
-  "prev_date": "2026-12-20",
+  "date": "2026-12-22",
+  "prev_date": "2026-12-21",
   "category": {
     "name": "科幻末世",
     "trend": {
-      "new_count": 2,
-      "dropped_count": 2,
+      "new_count": 1,
+      "dropped_count": 1,
       "new_books": [
-        "求生游戏：开局抽到SSS级职业",
-        "国运，四岁欧皇出征，所向披靡"
+        "木屋求生，我靠盗墓男团囤货躺赢"
       ],
       "dropped_books": [
         {
-          "title": "末世菟丝花，大小姐又被疯狂觊觎",
-          "intro": "【末世｜万人迷｜菟丝花｜雄竞｜群狼环伺｜】 黎媱媱被人掳走的第二天，全球灾变，末日降临。 绑匪消失得无影无踪，毫无自保能力的黎媱媱懵了。 很快孤身一人，在末世求生的她。 发现比丧尸、变异动植物更可怕的"
-        },
-        {
-          "title": "游戏入侵：这个奶妈有点毒",
-          "intro": "【全息网游+游戏入侵+重生虐渣+打怪升级+灵泉空间+有CP】 姜星澜重生回到游戏入侵前的120天。 渣男贱女先等等，先让亲爸送一台定制游戏仓。 上一世，她眼盲心瞎信错了人，众叛亲离家破人亡。 这一世。"
+          "title": "无限求生：开局就被嫩牛五方围观",
+          "intro": "【多副本求生+嫩牛五方+CP女主all向+团宠互宠+OOC+成长型女主】 温小满被拉进无限求生游戏里，开局新手副本——荒岛求生。 第一天，她绑定写日记系统，要她写满1000字日记，不行用她见不得人的同"
         }
       ],
       "top_risers": [
         {
-          "title": "末世公路：女寝四人组全重生了",
-          "change": "+4"
+          "title": "国运，四岁欧皇出征，所向披靡",
+          "change": "+8"
         },
         {
-          "title": "全民求生：榜一她底牌无穷多",
-          "change": "+2"
+          "title": "末世：恶毒前女友勾男主又爱又恨",
+          "change": "+1"
         },
         {
-          "title": "逼我当恶女？反手把系统上交国家",
+          "title": "末世了，还好我是人外",
           "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "无限求生：开局就被嫩牛五方围观",
-          "change": "-4"
+          "title": "全民求生：榜一她底牌无穷多",
+          "change": "-3"
         },
         {
-          "title": "末世：快跑！小哑巴她又说话了",
-          "change": "-1"
+          "title": "求生游戏：开局抽到SSS级职业",
+          "change": "-3"
         },
         {
-          "title": "极寒末世：重生囤货深山躺平",
-          "change": "-1"
+          "title": "不对劲！巫女治愈天赋有这么凶吗",
+          "change": "-2"
         }
       ],
       "reads_growth": [
+        {
+          "title": "国运，四岁欧皇出征，所向披靡",
+          "growth": "+1.5万"
+        },
         {
           "title": "末世公路：女寝四人组全重生了",
           "growth": "+5000"
         },
         {
-          "title": "末世小娇软，疯批老公强制爱",
-          "growth": "+3000"
-        },
-        {
-          "title": "末世开宾馆，小岁宝成末日团宠",
+          "title": "末世：恶毒前女友勾男主又爱又恨",
           "growth": "+3000"
         }
       ],
-      "summary": "新增2本上榜；2本掉出（《末世菟丝花，大小姐又被疯狂觊觎》、《游戏入侵：这个奶妈有点毒》）；《末世公路：女寝四人组全重生了》排名上升+4位；《末世公路：女寝四人组全重生了》阅读量+5000。"
+      "summary": "新增1本上榜；1本掉出（《无限求生：开局就被嫩牛五方围观》）；《国运，四岁欧皇出征，所向披靡》排名上升+8位；《国运，四岁欧皇出征，所向披靡》阅读量+1.5万。"
     },
     "books": [
       {
         "title": "穿越异世：我带瓶邪黑花木筏求生",
         "author": "昭月松",
-        "reads": "9.7万",
+        "reads": "9.1万",
         "intro": "评分才出，会涨。【团宠女主｜从互相猜忌到生死相依】 乔月一脚踩空摔进海上求生游戏，开局就只有一张小木筏。 系统喊她领金手指，她兴冲冲点完，还没来得及高兴，天上哐哐砸下来四个大活人！ 夭寿啊！ 系统一本正经告诉她，这就是它给她找来的的专属金手指，顶配保镖天团——能打的、脑子好使的、会做生意的，还有一个能兼职保姆的。 可看着眼前四个人高马大的男人，乔月心里只有一个念头：天爷啊！这是什么鬼热闹，我命休矣……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o003d15653da66894299930298a30cf99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=Oq2GVQlbMDTxrrOJMRgKALpq%2F00%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o003d15653da66894299930298a30cf99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=AQ%2BDspyiSYKoEn8Dc4oaD4glhCs%3D",
         "url": "https://fanqienovel.com/page/7696058436592602136"
       },
       {
@@ -79,152 +74,152 @@
         "author": "可爱的黄钰",
         "reads": "7.7万",
         "intro": "【上交国家】+【全员演戏】+【狂薅系统】+【搞笑基建】 穿成末世文里抢女主玉佩、把女主推入尸潮的恶毒女配，距离天灾降临还有三个月，人工智障系统却逼叶瓷提前开启恶女剧本！ 只要欺负男女主，就能获得十万吨大米、无限扩容空间和满级异能晶核？ 叶瓷反手拨通国家机密热线，连夜把系统和末世预警一起上交！ 高层震动，全国防灾基建秘密启动，更在深山老林里斥巨资打造了超大型“末世实景演戏基地”，把原书男女主直接请进剧组编制！ 从此，上千名特种兵天天化着特效丧尸妆排队领盒饭，国宝级大导演亲自掌镜调光。 叶瓷刚凶神恶煞地抢走女主手里半块压缩饼干，系统叮咚一声，国家战略仓库瞬间塞满百万吨粮油与成箱晶核！ 当三个月后末世真正降临，刚冲出街头的丧尸看着全员满级异能、正围着装甲车涮火锅的十亿军民彻底懵了： 说好的末世求生，怎么变成你们单方面进货了？！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1bdd4a5774ea301c192914851bdfd69f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=3KpmTcc1Q8DN4FKEXLnJDoQ92KI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1bdd4a5774ea301c192914851bdfd69f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=4dN%2BkfNhm51cXJYjfnYm6l3CmYw%3D",
         "url": "https://fanqienovel.com/page/7713204722294852633"
-      },
-      {
-        "title": "末世：快跑！小哑巴她又说话了",
-        "author": "木土土028",
-        "reads": "7.9万",
-        "intro": "穿越修仙界百年后，俞晚又穿了！ 好消息：穿回来了！ 坏消息：穿错了！ 更坏的消息：她的修为......都！没！啦！！！ 更更坏的消息：她又变回小哑巴了！ 不过天无绝人之路，俞晚用修为开辟的芥子空间还在。 直到看到同病房的病友的怪异表现，俞晚才知道这里是本末世小说生成的小世界。 刚回来就即将面对秩序崩坏的世界，俞晚表示：......这简直太爽了！ 我的我的，都是我的！ 俞晚趁着别人还没反应过来疯狂囤货。 直到撞上主角团和主角团替身。 此后看戏囤物资两不误，身边还有个人给她把瓜喂到嘴边。 丧尸是不用打的，物资是全进她口袋的，还有人上赶着给俞晚表演，这日子简直不要太曼妙。 ...... 众人都知道零队里有个手无缚鸡之力的哑巴菟丝花 走哪都被零队带着护着，保护得跟个眼珠子似的 尤其是零队队长，别人稍微多看一眼都要被他的眼刀横扫 原以为那女人是零队几人养的女宠 直到有一天女人落单被几个壮汉围住......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94a78353aaa70657109f79bfd0797a6b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=U4ewXicXgyudwbu6KU8rV9vXd5o%3D",
-        "url": "https://fanqienovel.com/page/7696168299968597054"
       },
       {
         "title": "末世：恶毒前女友勾男主又爱又恨",
         "author": "妩眠夏",
-        "reads": "7.3万",
+        "reads": "7.6万",
         "intro": "【空间｜美媚娇女主｜见色起意｜末世求生｜非女强｜极限拉扯｜纯恨夫妻】 见色起意利己娇软美人&恨海情天偏执大佬 虞婳死后发现，自己是一本末世文中男主霍渊的恶毒前女友。 除了一张过分娇媚惹眼的脸，她还有一副恶毒心肠。 她骗他、虐他、榨干他，最后为了讨好奸夫把他推进丧尸堆。 结果霍渊没死，还觉醒超强异能，强势回归后让人把她千刀万剐了。 而闺蜜沈欣妍是救赎男主的小太阳，她让他重新相信爱情，并凭着超强实力，在末世把她宠上了天。 再睁眼，她回到了末世爆发一个月前。 霍渊还是那个一天打三份工、任她打骂的失忆恋爱脑。 虞婳决定洗心革面，抱紧未来战力天花板的大腿先保命。 她装乖、装软、装深情，哄得他眉眼低垂：“婳婳，你要是一直这么乖多好。” 她以为稳了。 直到末日爆发，耳边传来丧尸嘶吼，她颤抖着从他怀里坐起：“阿渊，我害怕。” 他低头替她穿上袜子，笑得温柔：“上一世你推我的时候，也这么说。” 虞婳腿一软，现在跑还来得及吗？ #她在装乖保命，他在磨刀霍霍 #男主一人的恨海情天 #要不你还是把我删了吧 食用指南： 1、女主美美美； 2、上辈子有误会，两世双洁； 3、男女主性格有瑕疵，非完美人设。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o883bc0aa61397d953a9981cb75031e4f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=CrWkjDy3cASYsimrq7fT0%2Bw9prM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o883bc0aa61397d953a9981cb75031e4f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=sMnO9madSeuGv07TIX2O74ba5n8%3D",
         "url": "https://fanqienovel.com/page/7705069886959012888"
       },
       {
-        "title": "极寒末世：重生囤货深山躺平",
-        "author": "薄言归沐",
-        "reads": "6.9万",
-        "intro": "【末世+重生+囤货+躺平+平淡+美食】 无cp、无系统、无空间与丧尸。 上一世，极寒来袭，沈青被冻死在京市的出租屋里。 再次睁眼，她带着记忆回到末日半年前。 辞职、退租、拿着存款直奔北方深山。 买木屋、买皮卡、买物资、买装备，能买的全都买，能囤的全都囤。 所有人都觉得她疯了，只有沈青知道，提前囤好一切，才能熬过这场浩劫。 极寒降临那天，窗外零下七十度，她在屋里热乎乎地涮着羊肉追着剧。 这辈子，她只想好好活着。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/33c7f07366ecbe163bd813ef70e7d9b3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=RkdDxG7MUX5TKoTToek4D9zhoYw%3D",
-        "url": "https://fanqienovel.com/page/7615206986673572926"
+        "title": "末世：快跑！小哑巴她又说话了",
+        "author": "木土土028",
+        "reads": "7万",
+        "intro": "穿越修仙界百年后，俞晚又穿了！ 好消息：穿回来了！ 坏消息：穿错了！ 更坏的消息：她的修为......都！没！啦！！！ 更更坏的消息：她又变回小哑巴了！ 不过天无绝人之路，俞晚用修为开辟的芥子空间还在。 直到看到同病房的病友的怪异表现，俞晚才知道这里是本末世小说生成的小世界。 刚回来就即将面对秩序崩坏的世界，俞晚表示：......这简直太爽了！ 我的我的，都是我的！ 俞晚趁着别人还没反应过来疯狂囤货。 直到撞上主角团和主角团替身。 此后看戏囤物资两不误，身边还有个人给她把瓜喂到嘴边。 丧尸是不用打的，物资是全进她口袋的，还有人上赶着给俞晚表演，这日子简直不要太曼妙。 ...... 众人都知道零队里有个手无缚鸡之力的哑巴菟丝花 走哪都被零队带着护着，保护得跟个眼珠子似的 尤其是零队队长，别人稍微多看一眼都要被他的眼刀横扫 原以为那女人是零队几人养的女宠 直到有一天女人落单被几个壮汉围住......",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94a78353aaa70657109f79bfd0797a6b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=RqdsUm67L9DCP1mxqHMG5DQFEaE%3D",
+        "url": "https://fanqienovel.com/page/7696168299968597054"
       },
       {
         "title": "末世了，还好我是人外",
         "author": "矢车菊",
-        "reads": "6.7万",
+        "reads": "6.6万",
         "intro": "夏知一觉醒来发现天塌了。 末世降临，未知病毒席卷全球，现实版生化危机上演。而她记忆全无，孤身出现在荒无人烟的国道上。 好在她的身体各部位有自己的想法。 头发能自由生长和活动，热衷于给她洗衣做饭、打扫卫生。骨头能操控全身，随时随地切号代打。不小心划破皮，流出来的血会朝她比心，然后自己钻回体内，再顺手帮忙将伤口堵上…… 丧尸未必有她可怕。 Ps：女主十六，未成年，所以不谈恋爱，亲情友情向，守序善良阵营，有能力的情况下会救人，非独狼，有同伴。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odc90c515a916dd9cc25cc7f985621b7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=XTdK76i%2BDWP%2B7qPMXCjF35EGEGE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odc90c515a916dd9cc25cc7f985621b7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=%2BoEE4A%2BLyg2Lyu9AqtT5bcq21BE%3D",
         "url": "https://fanqienovel.com/page/7702996595410734142"
+      },
+      {
+        "title": "极寒末世：重生囤货深山躺平",
+        "author": "薄言归沐",
+        "reads": "6.4万",
+        "intro": "【末世+重生+囤货+宠物+平淡+美食】 无cp、无系统、无空间与丧尸。 上一世，极寒来袭，沈青被冻死在京市的出租屋里。 再次睁眼，她带着记忆回到末日半年前。 辞职、退租、拿着存款直奔北方深山。 买木屋、买皮卡、买物资、买装备，能买的全都买，能囤的全都囤。 所有人都觉得她疯了，只有沈青知道，提前囤好一切，才能熬过这场浩劫。 极寒降临那天，窗外零下七十度，她在屋里热乎乎地涮着羊肉追着剧。 这辈子，她只想好好活着。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/33c7f07366ecbe163bd813ef70e7d9b3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=rUv7Uiqtg%2FKIWrliRyXkwh0nrxs%3D",
+        "url": "https://fanqienovel.com/page/7615206986673572926"
       },
       {
         "title": "开局平衡车，带瓶邪黑花公路求生",
         "author": "半扇秋",
-        "reads": "5.6万",
+        "reads": "4.8万",
         "intro": "【all女主，瓶邪黑花x女主，四个男主，团宠互宠】 林秋语被扔进了公路求生游戏，开局一辆平衡车。 她还没来得及慌，面前凭空掉下来四个大活人。 一个背刀的，一个戴墨镜的，一个穿粉衬衫的，一个看起来最正常的。 她认识他们，书里认识的。 公路求生游戏，别人是单机，她开局多带四个队友。 还是四个长得过分好看的队友。 后来—— 林秋语：我本来只想躺平，结果躺在了四个男人中间。 #公路尽头是什么，没人知道，但回头的时候，他们都在# 【阅读指北】 ①尽量不OOC ②有感情有剧情有温馨日常 ③成长型女主，不弱不降智，带着四个大佬求生 ④感情线慢热，陪伴中升温",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7eb6d05a8e0d414b077a64e9e81a2253~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=YwujGZMKK4KoH25ZUkUnJyOibOE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7eb6d05a8e0d414b077a64e9e81a2253~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=tKtfMYgFFQ%2BWwHECU9Tr1kUtkak%3D",
         "url": "https://fanqienovel.com/page/7683783784923155480"
       },
       {
         "title": "末世小娇软，疯批老公强制爱",
         "author": "一一三三",
-        "reads": "4.6万",
+        "reads": "4.8万",
         "intro": "【丧尸游戏+末世天灾+甜宠+强制爱+满级大佬】 （娇软作精VS疯批型舔狗） 黎珠一重生就马上认命了，上辈子逃跑的下场就是羊入虎口，下场凄凉。 她每天都在温暖舒适的被窝里起来，吃着奢侈的食物过得有滋有味，当然这一切都是曾经的舔狗现在的债主给她的，而她每天晚上都得和他一起睡。 可权盛州总跟精力旺盛用不完一样，她腰酸腿软哭着让他禁欲。 “好珠珠，你再敢看他，以后就不用出门了。” 权盛州毫不掩饰自己的占有欲，特别是明知道她不喜欢自己，满心满眼都是她的白月光，他就更想把她关起来耐心的教她怎么爱自己的老公。 黎珠张牙舞爪地骂他：“王八蛋禽兽，我不跟你过了！” 权盛州脸色阴沉手指在她纤细的脖子上收紧：“你再说一次！” 黎珠吓死了，这个混蛋发疯真的很可怕上次她真的快被他玩死了。 “呜呜呜～不要～” 她一定要逃跑，这个疯子迟早会杀了自己。 当胆小的黎珠向男神求救，却被老公当场抓包。 权盛州笑着把她抱回去，一边脱衣服一边说。 “黎珠，老公对你还不好吗？” “你竟敢向他求救，你当我是死人吗？” “给我生个孩子。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o407a56f94c8ec2276f2a460b6fb01a7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=%2F4sNk7HSmhkxOICsY8XG50p4XtI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o407a56f94c8ec2276f2a460b6fb01a7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=n%2F9iWynwQWZVljPuJ0nPLb2%2F8ZM%3D",
         "url": "https://fanqienovel.com/page/7704633594580306968"
       },
       {
         "title": "什么？成为星际皇族也要抱大腿",
         "author": "当星河闪烁",
-        "reads": "4.6万",
+        "reads": "4.7万",
         "intro": "【无CP+养成+妈宝女+星际+金手指】 第二次英年早逝穿越到星际世界的海伦娜，本以为自己成为了星际皇族可以横着走。 　　没几年却发现相比较外界，居然是皇族内部更加危险。 　　不得已之下的海伦娜只能是给自己找一个黄金大腿。 　　有什么金大腿能比手握整个帝国的皇帝更粗的呢。 　　北星域最耀眼的太阳、日曜帝国无上荣光的皇帝、战胜三位数手足上位的铁血君主、我亲爱的与我血脉相连的母亲。 　　帕特里夏·菲尼克斯 　　请允许我诚挚向您说一句：妈妈，捞捞！ 　　这其实是一个活了两辈子都没活明白，第三世决定给自己找大腿好躺平的小废物日常。 　　妈妈一开始会很嫌弃，但是很快就会真香哒！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6ca251b155b82b5f6885c80ec3b1a7dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=vQJQqnvsxOX4ACBRqC7oI5O6xbE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6ca251b155b82b5f6885c80ec3b1a7dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=DirtdcJj9DoBLudqEzguA28ygmY%3D",
         "url": "https://fanqienovel.com/page/7702848602170723390"
       },
       {
         "title": "末世开宾馆，小岁宝成末日团宠",
         "author": "酥染玖",
-        "reads": "3.8万",
+        "reads": "4.1万",
         "intro": "三岁小萌娃岁岁在爸妈死后绑定了末世宾馆系统，只要开宾馆升级便能复活爸妈。小岁宝勤勤恳恳开宾馆升级，总算是复活了家人，一不小心还成了末世团宠。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0965db61cf553e5f9a1137563786aa90~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=LG%2BJhj1%2F%2BMBZ07PJppm6ubl9zGU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0965db61cf553e5f9a1137563786aa90~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=bi%2B5zQXBchsvG9jyj5L9SBUkYGQ%3D",
         "url": "https://fanqienovel.com/page/7707102550721317912"
+      },
+      {
+        "title": "国运，四岁欧皇出征，所向披靡",
+        "author": "双月满花",
+        "reads": "3.9万",
+        "intro": "【萌宝+国运+打脸+无敌+囤物资】 　 末世，国运降临整个蓝星，神州国的出现了一个意想不到的选手：一个刚刚过了三岁生日的小奶娃。 　　神州国的人看到以后，只祈求小奶娃能够活过七天的新手保护期就足矣。 　　各国起初都在幸灾乐祸的嘲笑，结果他们也悲催的发现，他们国家也有同样年纪的选手，现在也是欲哭无泪了。 　　然而，神州国的人没有想到，这么个奶萌奶萌的小家伙，居然如此的腹黑不说，实力远超任何选手。 　　其他国家的选手躲在安全屋不出来，神州国的小选手已经收获颇丰了。 　　其他国家的小选手大选手都淘汰的时候，神州国的小选手已经带着哥哥一路直奔胜利。 　　各国惩罚不断，天灾不断，神州国：今天种粮食，明天养猪，这日子不就好起来了吗？ 　　顾凌龙：其实我觉得我不厉害的，真的，只是运气所向披靡罢了。 　　顾凌浩：啊对对对，我弟弟说的都是对的。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0d1108e6f76cdde29423df09ce25aee1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=oqxVR4EbV%2BzUt3NmF%2BziXQP6HK0%3D",
+        "url": "https://fanqienovel.com/page/7711579514505006142"
       },
       {
         "title": "全球饥荒：我在农场种出亿万吨粮",
         "author": "九头乌鸦",
-        "reads": "3.8万",
+        "reads": "3.9万",
         "intro": "【种田+上交国家+国运+副本+养崽+农场+微群像+宠物+无cp】 未来的蓝星，因宇宙辐射环境污染，土壤失活，全球绝大部分粮食无法种植，饥荒全球蔓延，农场副本开启。 江书言成为被选入农场副本其中的一位选手，她是没有丰富的种地经验，但是她有丰富的玩游戏经验。 \"龙国选手竟然种出来500斤的麦子……\" \"还有三千斤的大菠萝……\" \"一万斤的大西瓜……\" 震惊国外，震惊网友，震惊全世界……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaeed2689af837ba06cdc1bbb25d88ed7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=CEGE4bWQ4S0MTpqPyyKBo8BUlpY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaeed2689af837ba06cdc1bbb25d88ed7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=rba3r54wqqrzkuwjzuTUqrejlqo%3D",
         "url": "https://fanqienovel.com/page/7684656445807135769"
       },
       {
         "title": "漂亮系统怎么被盗笔团包围了",
         "author": "AA恶魔狼批发商",
-        "reads": "3.6万",
+        "reads": "3.7万",
         "intro": "【男全洁，黑花瓶邪X天然黑系统，张家男团看情况收，胖子走亲情向，ooc归我，女主万人迷加万统迷】 【嗑代随意】 沈绒作为新手上路的一只求生系统，刚落地崩坏末世，就干脆利落地绑定了一个叫张起灵的男人。 强大，淡定，长得还帅，一看就知道是当她宿主的料。只不过……宿主的好朋友是不是有一点多？怎么不是在找人，就是在找人的路上？ 系统思考，系统死机。 很快，沈绒就发现这个宿主虽然厉害，但是他很“脆皮”啊，怎么还能当场绝症发作的？ 好不容易拯救了宿主，她忽然发现——自己似乎被“主角团”包围了。 张起灵不是在找人，就是在找人的路上，终于把家人朋友凑齐后，他发现，这群人都开始觊觎他的求生系统。 瓶：这是我的系统…… 瞎：绒绒宝宝，这是瞎子贡献的积分～ 邪：绒绒看我，你要小狗不要？ 花：做任务吗？不用分成，积分全归你 …… 沈绒很喜欢大家为了她的晋级积分拼命的样子，求生系统就是要配这么有冲劲儿的一群人才对啊！ 只不过，为什么这群人不要积分不要物资，反倒是开始期许起她一个系统的感情来了？ 沈绒默默在内部论坛上发了一个帖——求助，系统可以和人类谈恋爱吗？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob11e8fc11c745bc321d8ab5fd02fa378~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=uCC9MY6Y%2FA%2BCsI4lGJk%2BT2qfJtA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob11e8fc11c745bc321d8ab5fd02fa378~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=zFrxk23TSlsZo9aSMMoNOI3od5U%3D",
         "url": "https://fanqienovel.com/page/7693002429146614808"
       },
       {
         "title": "反派还在被脑补成救世主",
         "author": "星随行云",
-        "reads": "3.5万",
+        "reads": "3.7万",
         "intro": "【美强惨+微迪化+废土群像+白月光+漫画弹幕+无CP】刚开分低 云见寒穿越废土末世，成了注定要被挫骨扬灰的冷酷反派守卫长。 面对必死的结局，他觉醒“等价交换”异能——只要透支生命，就能换取任何想换取的东西。 本想冷眼旁观走完剧情赶紧死，事事冲在作死的最前面。 然而在外人眼里，当异种围城、高层叛逃的绝境降临，是他以器官衰竭、重伤濒死为代价，降下绝对零度冰封十万异种。 战后，他在无人处擦去唇角的鲜血，却不知这一幕早已被漫画记录下来！ 海量热度化作生命值，强行为他吊命。 而在漫画世界里，画风更是彻底跑偏了。 当他替人承受污染的体检报告曝光，全员陷入了极度的震撼。 原著男主三观重塑：“原来你不仅不坏，还一直在替我们承受反噬？！” 桀骜不驯的雇佣兵头狼单膝跪地，甘当狂犬：“这条命，以后就是守卫长大人的！” 疯批毒医、社恐气象员、武道狂人……各路天才化身最狂热的信徒，，誓死捍卫他们那破碎又心软的王！ 云见寒：我为什么四不掉，系统你有头猪吗？ 棋棋：哈哈，那什么，是因为什么呢（目移）。 【本文包含全性向（即BG、BL、GB、GL）内容，因为隔壁的读者说我写的不是很炒cp所以专门开一本练习，主更",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6aad2d6d6a30dd2231dc92a75cfcf336~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=H3%2F%2BzQIuDcQh6mINL2BcUyB149A%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6aad2d6d6a30dd2231dc92a75cfcf336~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=QdBBbhfOYMghR4xesIDgkKtWSMU%3D",
         "url": "https://fanqienovel.com/page/7675903423107058713"
-      },
-      {
-        "title": "不对劲！巫女治愈天赋有这么凶吗",
-        "author": "追星星的影子",
-        "reads": "3.3万",
-        "intro": "尤琉琉，前世卷生卷死，卷到心脏骤停，睁眼穿成星际财阀家的大小姐。 这辈子她只有一个目标：躺平。能躺着绝不坐着，能让人喂绝不动手，连精神力都开发出了“皮肤保养”的奇葩用法。父母宠，哥哥惯，管家机器人Q7全天候伺候，日子美得冒泡。 直到帝国铁律砸下来：年满十八，必须觉醒天赋。觉醒成功，强制军校。 尤琉琉：……我谢谢您嘞。 觉醒当天，她打着哈欠把手往觉醒石上一按—— SSS级治愈天赋，暗属性变异，千年来独一份。 全场炸了。尤琉琉也炸了。她只想混吃等死，谁要当什么绝世天才啊？！ 更离谱的是，第一军校特殊班全员变态。 暴龙萝莉、中二金毛、傲娇锤姐、狐狸精半兽人……还有一个表面冷冰冰、背地里精神体小熊猫往她怀里扑的丝线男。 尤琉琉：等等，摸精神体等于摸本人？你早说啊！ 开学第一天，她伸了个懒腰被人抱进教室。第一堂课，她掏出一锅黑魔药：“治愈药剂，喝吗？” 全校师生：这治愈系怎么比攻击系还吓人？！ 后来比赛遇袭，她笛声一响，虫群铺天盖地。敌方跪地求饶：“你到底什么系的？！” 尤琉琉甜甜一笑：“治愈系啊。奶妈也能是毒奶喔～” 注意： 女主真·懒癌晚期，能躺不坐，能坐不站。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od7028d7071189e390eca3ec48b3c7021~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=hZnJSfuXclqc0TccC5n9iIN0L9A%3D",
-        "url": "https://fanqienovel.com/page/7642317092523346969"
       },
       {
         "title": "末世公路：女寝四人组全重生了",
         "author": "暗夜溯流光",
-        "reads": "2.9万",
+        "reads": "3.4万",
         "intro": "【末世公路+全员重生+极速囤货+群像+不圣母】 末世公路的第二年，夏星阑，童穗，季知瑜，温乔惨死在绝望的求生路上，一睁眼，她们竟然全都重生了！ 更刺激的是，此时距离红月降临、全人类被传送进末世公路，只剩下最后半个小时！ 没有丝毫犹豫，四名女大学生瞬间达成共识。 重生第一件事：全员集结，绝不掉队！ 重生第二件事：争分夺秒，提前锁定靠谱载具！ 重生第三件事：掏空所有家当，在最短的时间内疯狂扫货，能买多少买多少！ 三十分钟极速备战，红月如期降临，末世公路正式开启。 这一次，她们要并肩作战，一起走到公路尽头！ 可三人看着面前的摇摇马小火车，一同看向季知瑜。 “大小姐，这就是你找的载具？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b34370c3d939bd884be9940ff1a92e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=BYgS%2F3YUvEZBf4roGa5j8ePjApo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b34370c3d939bd884be9940ff1a92e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=f8dFKKTe6AqHJIhC0V1FQlw4Cjw%3D",
         "url": "https://fanqienovel.com/page/7712021662299851838"
+      },
+      {
+        "title": "不对劲！巫女治愈天赋有这么凶吗",
+        "author": "追星星的影子",
+        "reads": "3.2万",
+        "intro": "尤琉琉，前世卷生卷死，卷到心脏骤停，睁眼穿成星际财阀家的大小姐。 这辈子她只有一个目标：躺平。能躺着绝不坐着，能让人喂绝不动手，连精神力都开发出了“皮肤保养”的奇葩用法。父母宠，哥哥惯，管家机器人Q7全天候伺候，日子美得冒泡。 直到帝国铁律砸下来：年满十八，必须觉醒天赋。觉醒成功，强制军校。 尤琉琉：……我谢谢您嘞。 觉醒当天，她打着哈欠把手往觉醒石上一按—— SSS级治愈天赋，暗属性变异，千年来独一份。 全场炸了。尤琉琉也炸了。她只想混吃等死，谁要当什么绝世天才啊？！ 更离谱的是，第一军校特殊班全员变态。 暴龙萝莉、中二金毛、傲娇锤姐、狐狸精半兽人……还有一个表面冷冰冰、背地里精神体小熊猫往她怀里扑的丝线男。 尤琉琉：等等，摸精神体等于摸本人？你早说啊！ 开学第一天，她伸了个懒腰被人抱进教室。第一堂课，她掏出一锅黑魔药：“治愈药剂，喝吗？” 全校师生：这治愈系怎么比攻击系还吓人？！ 后来比赛遇袭，她笛声一响，虫群铺天盖地。敌方跪地求饶：“你到底什么系的？！” 尤琉琉甜甜一笑：“治愈系啊。奶妈也能是毒奶喔～” 注意： 女主真·懒癌晚期，能躺不坐，能坐不站。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od7028d7071189e390eca3ec48b3c7021~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=18CiUVK27%2BvLhKQy54060KSPTuQ%3D",
+        "url": "https://fanqienovel.com/page/7642317092523346969"
+      },
+      {
+        "title": "木屋求生，我靠盗墓男团囤货躺赢",
+        "author": "洋槐蜜冻",
+        "reads": "3万",
+        "intro": "【无限流】【全民求生】【基建】【囤货】【九门男团】【南部档案】【爽文】【全服第一】【打怪升级】 欢迎来到全民求生末日游戏。 目前为新手保护期。 沈善缘眼前一黑，睁眼发现自己被拉进了末日求生游戏。 想要在游戏中活下去。 唯一的办法就是升级木屋，升级营地，升级武器，升级防线。 沈善缘命苦地看着宠物车里的三只猫猫。 气笑了。 她打开系统平台。 刚准备因为自己魅力值是♾️和幸运值是[100/100]感到自喜时。 下一秒就看到自己的武力值为[20/100]。 嘎巴一声。 准备等死。 有活命的风险吗？ 但就在这时，从树林中走出六个男人和一个女人。 走在最前面的人，笑眼弯弯的介绍自己叫张海琪。 其他人紧随其后。 张启山。 张日山。 张小鱼。 张小烬。 张海侠。 张海楼。 好熟悉的名字。 等等！ 这不是进游戏前大火的盗墓主角团吗？ 沈善缘眨眨眼。 想到剧中几人强悍的身手。 又盯着七人美到有些失真的容貌。 大佬们，组队考虑一下？ 作为开局武力值仅20的求生者。 沈善缘在众人眼中却是全服武力值第一、宠物榜第一、营地建造者第一的大佬。 而这一切，都要从游戏开始说起。 【求生从一间破木屋开始】",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2occ8bb8cb0c498dea49f4ff4dde2d856c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=iA4Ult6a1GtyN4pKx57XGKR%2B470%3D",
+        "url": "https://fanqienovel.com/page/7707251373665946686"
+      },
+      {
+        "title": "不是国运求生？怎么龙国顿顿吃肉",
+        "author": "小绵羊不眠",
+        "reads": "2.6万",
+        "intro": "【国运末世+修仙+种田囤物资+大女主+打脸+微群像】 　　国运降临，全球资源封锁。 　　想活下去，各国只能派天选者到荒野收集资源。 　　可偏偏，龙国第19次天选，抽中了一个路都走不稳，还有老年痴呆的八旬老太。 　　龙国人的心沉到谷底。 　　各国打压嘲讽：“看来龙国和这八旬老太一样，气数已尽啊！” 　　别国选手忙着寻庇护所，找物资时，她在打坐练太极。 　　别国选手忙着打妖兽，寻宝箱时，她在炼丹画符纸。 　　积分排行榜，东瀛国高居榜一，龙国遥遥落后。 　　龙国人心凉了半截，不敢再抱有希望。 　　各国也幸灾乐祸：龙国和这老太一样，气数已尽！ 　　可某天，众人发现，龙国积分忽然飙升至榜一。 　　众人回看直播，才发现老太身骑异兽，脚踩飞剑，随手甩出几张符纸，就能把异兽炸死。 　　别国彻底破防，这就是你们说的走不动道的八旬老太？ 　　龙国：骑异兽，踩飞剑，的确没用脚走......",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b6d45f1a2eb69d025f3917c5b2c55d0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=cl1Lg1MYxpwDHTEybSCic%2FjAkXw%3D",
+        "url": "https://fanqienovel.com/page/7707959526422481944"
       },
       {
         "title": "全民求生：榜一她底牌无穷多",
         "author": "薄荷味牙膏",
         "reads": "2.5万",
         "intro": "【无CP+缩圈跑毒+升级流+爽文】 游戏降临，只有通过副本才能到达安全区，江雾重生后卡到三个顶级职业，成为【收尸人】【科学家】和【医生】。 【收尸人】可回收任何生物尸体，焚烧后概率获得其生前的特殊技能或基础属性点为报酬。 江雾：那我多捡几具副本npc的尸体，岂不是无敌了？ 【医生】每天概率产生一颗功效未知的s级药丸。 江雾：一不小心职业联动，解刨尸体后，我将成为每天产100颗药的疯狂医生。 【科学家】每发现一条未知真理，奖励一条命。 江雾：卡着游戏降临初期狂刷108条命，这把我真不知道怎么输！（叉腰癫狂大笑） 凭借着三个逆天职业加成，江雾霸榜全服第一、刷爆十星副本、建立个人安全区、sss级奖励拿到手软…… * 黑雾弥漫，万族争夺安全区，人族是公认最弱种族，蓝星成为了万族首抢之地。 江雾作为人族第一人，在星际论坛上慷慨激昂地发表了欢迎词。 “蓝星资源丰富无比，人族战力菜的抠脚，快来吧，再晚连汤都喝不上了。” 万族都以为人族是被吓疯了，兴冲冲来到蓝星准备占领安全区。 蓝星上的副本NPC们喜极而泣——终于有人来接它们（挨打）的班了！ 避雷：1.女主有善心，会力所能及帮助他人。 2.待补充。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1abbf1fe2e59ff4e28f75501d23a0ad8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=JKrF8XTp8uiouXCgSok%2FV%2BCdF7w%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1abbf1fe2e59ff4e28f75501d23a0ad8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=NitNIXA%2B%2FQMJXljCvfHYRCbS974%3D",
         "url": "https://fanqienovel.com/page/7703582980987423806"
       },
       {
         "title": "求生游戏：开局抽到SSS级职业",
         "author": "南九狸",
-        "reads": "2.4万",
+        "reads": "2.5万",
         "intro": "被狗追到求生游戏中的闻溪，开局将属性点全加在了防御上。 作为连鱼都没杀过的普通人，末世之中无法狠下心来，于是只求自保。 防御点满，任何阴谋诡计都无法对她产生伤害。 敌人：“有话好好说，能不能先让你的仆人把刀放下？” * 求生游戏，狠不下心就只能被淘汰。 幸运的是，闻溪解锁特殊职业——SSS级召唤师。 杀人非要自己动手吗？嗯？防御点满后，麻麻再也不用担心我有短板了。 （无cp，独狼，有善心，但不是烂好心）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83e8f04e58b79afed27b9e7e8aa5f137~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=%2Fp%2FJaScAs5vtF9n5%2BnfSv2mt9PE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83e8f04e58b79afed27b9e7e8aa5f137~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=J83%2BCaTBq3p0qAvXuwrJG1bKe58%3D",
         "url": "https://fanqienovel.com/page/7704677430992047166"
-      },
-      {
-        "title": "不是国运求生？怎么龙国顿顿吃肉",
-        "author": "小绵羊不眠",
-        "reads": "2.4万",
-        "intro": "【国运末世+修仙+种田囤物资+大女主+打脸+微群像】 　　国运降临，全球资源封锁。 　　想活下去，各国只能派天选者到荒野收集资源。 　　可偏偏，龙国第19次天选，抽中了一个路都走不稳，还有老年痴呆的八旬老太。 　　龙国人的心沉到谷底。 　　各国打压嘲讽：“看来龙国和这八旬老太一样，气数已尽啊！” 　　别国选手忙着寻庇护所，找物资时，她在打坐练太极。 　　别国选手忙着打妖兽，寻宝箱时，她在炼丹画符纸。 　　积分排行榜，东瀛国高居榜一，龙国遥遥落后。 　　龙国人心凉了半截，不敢再抱有希望。 　　各国也幸灾乐祸：龙国和这老太一样，气数已尽！ 　　可某天，众人发现，龙国积分忽然飙升至榜一。 　　众人回看直播，才发现老太身骑异兽，脚踩飞剑，随手甩出几张符纸，就能把异兽炸死。 　　别国彻底破防，这就是你们说的走不动道的八旬老太？ 　　龙国：骑异兽，踩飞剑，的确没用脚走......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b6d45f1a2eb69d025f3917c5b2c55d0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=r%2BebshnfqXdVrikUN0uLOfkJ6qQ%3D",
-        "url": "https://fanqienovel.com/page/7707959526422481944"
-      },
-      {
-        "title": "国运，四岁欧皇出征，所向披靡",
-        "author": "双月满花",
-        "reads": "2.4万",
-        "intro": "【萌宝+国运+打脸+无敌+囤物资】 　 末世，国运降临整个蓝星，神州国的出现了一个意想不到的选手：一个刚刚过了三岁生日的小奶娃。 　　神州国的人看到以后，只祈求小奶娃能够活过七天的新手保护期就足矣。 　　各国起初都在幸灾乐祸的嘲笑，结果他们也悲催的发现，他们国家也有同样年纪的选手，现在也是欲哭无泪了。 　　然而，神州国的人没有想到，这么个奶萌奶萌的小家伙，居然如此的腹黑不说，实力远超任何选手。 　　其他国家的选手躲在安全屋不出来，神州国的小选手已经收获颇丰了。 　　其他国家的小选手大选手都淘汰的时候，神州国的小选手已经带着哥哥一路直奔胜利。 　　各国惩罚不断，天灾不断，神州国：今天种粮食，明天养猪，这日子不就好起来了吗？ 　　顾凌龙：其实我觉得我不厉害的，真的，只是运气所向披靡罢了。 　　顾凌浩：啊对对对，我弟弟说的都是对的。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0d1108e6f76cdde29423df09ce25aee1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=Vzry5QqPLzMoUyCeSaxIaL9Bccc%3D",
-        "url": "https://fanqienovel.com/page/7711579514505006142"
-      },
-      {
-        "title": "无限求生：开局就被嫩牛五方围观",
-        "author": "波波奶茶不加茶",
-        "reads": "2.4万",
-        "intro": "【多副本求生+嫩牛五方+CP女主all向+团宠互宠+OOC+成长型女主】 温小满被拉进无限求生游戏里，开局新手副本——荒岛求生。 第一天，她绑定写日记系统，要她写满1000字日记，不行用她见不得人的同人小故事来凑数，就能获得她需求的物资。 于是她写激情了，看日记的嫩牛五方红温了。 第二天，她继续激情满满，嫩牛五方觉得这个写日记的有病！ 第三天，第四天，直到第七天，温小满看到被自己召唤出来的嫩牛五方，只觉得天塌了，YY的人成真了。 一番了解后，温小满拍了拍胸口：还好，还好，这五个家伙不是她日记写出来的，是从原著来的，她小命保住了。 不过，当着本尊的面，写他的爱恨情仇，怎么感觉有些小刺激呢？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96100cc42b1dc32717e6383901f1de57~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=kxqS3P2vlfUuORjvPmfP0aDmZFY%3D",
-        "url": "https://fanqienovel.com/page/7696968798724688920"
       }
     ]
   },
@@ -232,73 +227,68 @@
     {
       "name": "科幻末世",
       "trend": {
-        "new_count": 2,
-        "dropped_count": 2,
+        "new_count": 1,
+        "dropped_count": 1,
         "new_books": [
-          "求生游戏：开局抽到SSS级职业",
-          "国运，四岁欧皇出征，所向披靡"
+          "木屋求生，我靠盗墓男团囤货躺赢"
         ],
         "dropped_books": [
           {
-            "title": "末世菟丝花，大小姐又被疯狂觊觎",
-            "intro": "【末世｜万人迷｜菟丝花｜雄竞｜群狼环伺｜】 黎媱媱被人掳走的第二天，全球灾变，末日降临。 绑匪消失得无影无踪，毫无自保能力的黎媱媱懵了。 很快孤身一人，在末世求生的她。 发现比丧尸、变异动植物更可怕的"
-          },
-          {
-            "title": "游戏入侵：这个奶妈有点毒",
-            "intro": "【全息网游+游戏入侵+重生虐渣+打怪升级+灵泉空间+有CP】 姜星澜重生回到游戏入侵前的120天。 渣男贱女先等等，先让亲爸送一台定制游戏仓。 上一世，她眼盲心瞎信错了人，众叛亲离家破人亡。 这一世。"
+            "title": "无限求生：开局就被嫩牛五方围观",
+            "intro": "【多副本求生+嫩牛五方+CP女主all向+团宠互宠+OOC+成长型女主】 温小满被拉进无限求生游戏里，开局新手副本——荒岛求生。 第一天，她绑定写日记系统，要她写满1000字日记，不行用她见不得人的同"
           }
         ],
         "top_risers": [
           {
-            "title": "末世公路：女寝四人组全重生了",
-            "change": "+4"
+            "title": "国运，四岁欧皇出征，所向披靡",
+            "change": "+8"
           },
           {
-            "title": "全民求生：榜一她底牌无穷多",
-            "change": "+2"
+            "title": "末世：恶毒前女友勾男主又爱又恨",
+            "change": "+1"
           },
           {
-            "title": "逼我当恶女？反手把系统上交国家",
+            "title": "末世了，还好我是人外",
             "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "无限求生：开局就被嫩牛五方围观",
-            "change": "-4"
+            "title": "全民求生：榜一她底牌无穷多",
+            "change": "-3"
           },
           {
-            "title": "末世：快跑！小哑巴她又说话了",
-            "change": "-1"
+            "title": "求生游戏：开局抽到SSS级职业",
+            "change": "-3"
           },
           {
-            "title": "极寒末世：重生囤货深山躺平",
-            "change": "-1"
+            "title": "不对劲！巫女治愈天赋有这么凶吗",
+            "change": "-2"
           }
         ],
         "reads_growth": [
+          {
+            "title": "国运，四岁欧皇出征，所向披靡",
+            "growth": "+1.5万"
+          },
           {
             "title": "末世公路：女寝四人组全重生了",
             "growth": "+5000"
           },
           {
-            "title": "末世小娇软，疯批老公强制爱",
-            "growth": "+3000"
-          },
-          {
-            "title": "末世开宾馆，小岁宝成末日团宠",
+            "title": "末世：恶毒前女友勾男主又爱又恨",
             "growth": "+3000"
           }
         ],
-        "summary": "新增2本上榜；2本掉出（《末世菟丝花，大小姐又被疯狂觊觎》、《游戏入侵：这个奶妈有点毒》）；《末世公路：女寝四人组全重生了》排名上升+4位；《末世公路：女寝四人组全重生了》阅读量+5000。"
+        "summary": "新增1本上榜；1本掉出（《无限求生：开局就被嫩牛五方围观》）；《国运，四岁欧皇出征，所向披靡》排名上升+8位；《国运，四岁欧皇出征，所向披靡》阅读量+1.5万。"
       },
       "books": [
         {
           "title": "穿越异世：我带瓶邪黑花木筏求生",
           "author": "昭月松",
-          "reads": "9.7万",
+          "reads": "9.1万",
           "intro": "评分才出，会涨。【团宠女主｜从互相猜忌到生死相依】 乔月一脚踩空摔进海上求生游戏，开局就只有一张小木筏。 系统喊她领金手指，她兴冲冲点完，还没来得及高兴，天上哐哐砸下来四个大活人！ 夭寿啊！ 系统一本正经告诉她，这就是它给她找来的的专属金手指，顶配保镖天团——能打的、脑子好使的、会做生意的，还有一个能兼职保姆的。 可看着眼前四个人高马大的男人，乔月心里只有一个念头：天爷啊！这是什么鬼热闹，我命休矣……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o003d15653da66894299930298a30cf99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=Oq2GVQlbMDTxrrOJMRgKALpq%2F00%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o003d15653da66894299930298a30cf99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=AQ%2BDspyiSYKoEn8Dc4oaD4glhCs%3D",
           "url": "https://fanqienovel.com/page/7696058436592602136"
         },
         {
@@ -306,152 +296,152 @@
           "author": "可爱的黄钰",
           "reads": "7.7万",
           "intro": "【上交国家】+【全员演戏】+【狂薅系统】+【搞笑基建】 穿成末世文里抢女主玉佩、把女主推入尸潮的恶毒女配，距离天灾降临还有三个月，人工智障系统却逼叶瓷提前开启恶女剧本！ 只要欺负男女主，就能获得十万吨大米、无限扩容空间和满级异能晶核？ 叶瓷反手拨通国家机密热线，连夜把系统和末世预警一起上交！ 高层震动，全国防灾基建秘密启动，更在深山老林里斥巨资打造了超大型“末世实景演戏基地”，把原书男女主直接请进剧组编制！ 从此，上千名特种兵天天化着特效丧尸妆排队领盒饭，国宝级大导演亲自掌镜调光。 叶瓷刚凶神恶煞地抢走女主手里半块压缩饼干，系统叮咚一声，国家战略仓库瞬间塞满百万吨粮油与成箱晶核！ 当三个月后末世真正降临，刚冲出街头的丧尸看着全员满级异能、正围着装甲车涮火锅的十亿军民彻底懵了： 说好的末世求生，怎么变成你们单方面进货了？！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1bdd4a5774ea301c192914851bdfd69f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=3KpmTcc1Q8DN4FKEXLnJDoQ92KI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1bdd4a5774ea301c192914851bdfd69f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=4dN%2BkfNhm51cXJYjfnYm6l3CmYw%3D",
           "url": "https://fanqienovel.com/page/7713204722294852633"
-        },
-        {
-          "title": "末世：快跑！小哑巴她又说话了",
-          "author": "木土土028",
-          "reads": "7.9万",
-          "intro": "穿越修仙界百年后，俞晚又穿了！ 好消息：穿回来了！ 坏消息：穿错了！ 更坏的消息：她的修为......都！没！啦！！！ 更更坏的消息：她又变回小哑巴了！ 不过天无绝人之路，俞晚用修为开辟的芥子空间还在。 直到看到同病房的病友的怪异表现，俞晚才知道这里是本末世小说生成的小世界。 刚回来就即将面对秩序崩坏的世界，俞晚表示：......这简直太爽了！ 我的我的，都是我的！ 俞晚趁着别人还没反应过来疯狂囤货。 直到撞上主角团和主角团替身。 此后看戏囤物资两不误，身边还有个人给她把瓜喂到嘴边。 丧尸是不用打的，物资是全进她口袋的，还有人上赶着给俞晚表演，这日子简直不要太曼妙。 ...... 众人都知道零队里有个手无缚鸡之力的哑巴菟丝花 走哪都被零队带着护着，保护得跟个眼珠子似的 尤其是零队队长，别人稍微多看一眼都要被他的眼刀横扫 原以为那女人是零队几人养的女宠 直到有一天女人落单被几个壮汉围住......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94a78353aaa70657109f79bfd0797a6b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=U4ewXicXgyudwbu6KU8rV9vXd5o%3D",
-          "url": "https://fanqienovel.com/page/7696168299968597054"
         },
         {
           "title": "末世：恶毒前女友勾男主又爱又恨",
           "author": "妩眠夏",
-          "reads": "7.3万",
+          "reads": "7.6万",
           "intro": "【空间｜美媚娇女主｜见色起意｜末世求生｜非女强｜极限拉扯｜纯恨夫妻】 见色起意利己娇软美人&恨海情天偏执大佬 虞婳死后发现，自己是一本末世文中男主霍渊的恶毒前女友。 除了一张过分娇媚惹眼的脸，她还有一副恶毒心肠。 她骗他、虐他、榨干他，最后为了讨好奸夫把他推进丧尸堆。 结果霍渊没死，还觉醒超强异能，强势回归后让人把她千刀万剐了。 而闺蜜沈欣妍是救赎男主的小太阳，她让他重新相信爱情，并凭着超强实力，在末世把她宠上了天。 再睁眼，她回到了末世爆发一个月前。 霍渊还是那个一天打三份工、任她打骂的失忆恋爱脑。 虞婳决定洗心革面，抱紧未来战力天花板的大腿先保命。 她装乖、装软、装深情，哄得他眉眼低垂：“婳婳，你要是一直这么乖多好。” 她以为稳了。 直到末日爆发，耳边传来丧尸嘶吼，她颤抖着从他怀里坐起：“阿渊，我害怕。” 他低头替她穿上袜子，笑得温柔：“上一世你推我的时候，也这么说。” 虞婳腿一软，现在跑还来得及吗？ #她在装乖保命，他在磨刀霍霍 #男主一人的恨海情天 #要不你还是把我删了吧 食用指南： 1、女主美美美； 2、上辈子有误会，两世双洁； 3、男女主性格有瑕疵，非完美人设。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o883bc0aa61397d953a9981cb75031e4f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=CrWkjDy3cASYsimrq7fT0%2Bw9prM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o883bc0aa61397d953a9981cb75031e4f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=sMnO9madSeuGv07TIX2O74ba5n8%3D",
           "url": "https://fanqienovel.com/page/7705069886959012888"
         },
         {
-          "title": "极寒末世：重生囤货深山躺平",
-          "author": "薄言归沐",
-          "reads": "6.9万",
-          "intro": "【末世+重生+囤货+躺平+平淡+美食】 无cp、无系统、无空间与丧尸。 上一世，极寒来袭，沈青被冻死在京市的出租屋里。 再次睁眼，她带着记忆回到末日半年前。 辞职、退租、拿着存款直奔北方深山。 买木屋、买皮卡、买物资、买装备，能买的全都买，能囤的全都囤。 所有人都觉得她疯了，只有沈青知道，提前囤好一切，才能熬过这场浩劫。 极寒降临那天，窗外零下七十度，她在屋里热乎乎地涮着羊肉追着剧。 这辈子，她只想好好活着。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/33c7f07366ecbe163bd813ef70e7d9b3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=RkdDxG7MUX5TKoTToek4D9zhoYw%3D",
-          "url": "https://fanqienovel.com/page/7615206986673572926"
+          "title": "末世：快跑！小哑巴她又说话了",
+          "author": "木土土028",
+          "reads": "7万",
+          "intro": "穿越修仙界百年后，俞晚又穿了！ 好消息：穿回来了！ 坏消息：穿错了！ 更坏的消息：她的修为......都！没！啦！！！ 更更坏的消息：她又变回小哑巴了！ 不过天无绝人之路，俞晚用修为开辟的芥子空间还在。 直到看到同病房的病友的怪异表现，俞晚才知道这里是本末世小说生成的小世界。 刚回来就即将面对秩序崩坏的世界，俞晚表示：......这简直太爽了！ 我的我的，都是我的！ 俞晚趁着别人还没反应过来疯狂囤货。 直到撞上主角团和主角团替身。 此后看戏囤物资两不误，身边还有个人给她把瓜喂到嘴边。 丧尸是不用打的，物资是全进她口袋的，还有人上赶着给俞晚表演，这日子简直不要太曼妙。 ...... 众人都知道零队里有个手无缚鸡之力的哑巴菟丝花 走哪都被零队带着护着，保护得跟个眼珠子似的 尤其是零队队长，别人稍微多看一眼都要被他的眼刀横扫 原以为那女人是零队几人养的女宠 直到有一天女人落单被几个壮汉围住......",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94a78353aaa70657109f79bfd0797a6b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=RqdsUm67L9DCP1mxqHMG5DQFEaE%3D",
+          "url": "https://fanqienovel.com/page/7696168299968597054"
         },
         {
           "title": "末世了，还好我是人外",
           "author": "矢车菊",
-          "reads": "6.7万",
+          "reads": "6.6万",
           "intro": "夏知一觉醒来发现天塌了。 末世降临，未知病毒席卷全球，现实版生化危机上演。而她记忆全无，孤身出现在荒无人烟的国道上。 好在她的身体各部位有自己的想法。 头发能自由生长和活动，热衷于给她洗衣做饭、打扫卫生。骨头能操控全身，随时随地切号代打。不小心划破皮，流出来的血会朝她比心，然后自己钻回体内，再顺手帮忙将伤口堵上…… 丧尸未必有她可怕。 Ps：女主十六，未成年，所以不谈恋爱，亲情友情向，守序善良阵营，有能力的情况下会救人，非独狼，有同伴。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odc90c515a916dd9cc25cc7f985621b7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=XTdK76i%2BDWP%2B7qPMXCjF35EGEGE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odc90c515a916dd9cc25cc7f985621b7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=%2BoEE4A%2BLyg2Lyu9AqtT5bcq21BE%3D",
           "url": "https://fanqienovel.com/page/7702996595410734142"
+        },
+        {
+          "title": "极寒末世：重生囤货深山躺平",
+          "author": "薄言归沐",
+          "reads": "6.4万",
+          "intro": "【末世+重生+囤货+宠物+平淡+美食】 无cp、无系统、无空间与丧尸。 上一世，极寒来袭，沈青被冻死在京市的出租屋里。 再次睁眼，她带着记忆回到末日半年前。 辞职、退租、拿着存款直奔北方深山。 买木屋、买皮卡、买物资、买装备，能买的全都买，能囤的全都囤。 所有人都觉得她疯了，只有沈青知道，提前囤好一切，才能熬过这场浩劫。 极寒降临那天，窗外零下七十度，她在屋里热乎乎地涮着羊肉追着剧。 这辈子，她只想好好活着。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/33c7f07366ecbe163bd813ef70e7d9b3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=rUv7Uiqtg%2FKIWrliRyXkwh0nrxs%3D",
+          "url": "https://fanqienovel.com/page/7615206986673572926"
         },
         {
           "title": "开局平衡车，带瓶邪黑花公路求生",
           "author": "半扇秋",
-          "reads": "5.6万",
+          "reads": "4.8万",
           "intro": "【all女主，瓶邪黑花x女主，四个男主，团宠互宠】 林秋语被扔进了公路求生游戏，开局一辆平衡车。 她还没来得及慌，面前凭空掉下来四个大活人。 一个背刀的，一个戴墨镜的，一个穿粉衬衫的，一个看起来最正常的。 她认识他们，书里认识的。 公路求生游戏，别人是单机，她开局多带四个队友。 还是四个长得过分好看的队友。 后来—— 林秋语：我本来只想躺平，结果躺在了四个男人中间。 #公路尽头是什么，没人知道，但回头的时候，他们都在# 【阅读指北】 ①尽量不OOC ②有感情有剧情有温馨日常 ③成长型女主，不弱不降智，带着四个大佬求生 ④感情线慢热，陪伴中升温",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7eb6d05a8e0d414b077a64e9e81a2253~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=YwujGZMKK4KoH25ZUkUnJyOibOE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7eb6d05a8e0d414b077a64e9e81a2253~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=tKtfMYgFFQ%2BWwHECU9Tr1kUtkak%3D",
           "url": "https://fanqienovel.com/page/7683783784923155480"
         },
         {
           "title": "末世小娇软，疯批老公强制爱",
           "author": "一一三三",
-          "reads": "4.6万",
+          "reads": "4.8万",
           "intro": "【丧尸游戏+末世天灾+甜宠+强制爱+满级大佬】 （娇软作精VS疯批型舔狗） 黎珠一重生就马上认命了，上辈子逃跑的下场就是羊入虎口，下场凄凉。 她每天都在温暖舒适的被窝里起来，吃着奢侈的食物过得有滋有味，当然这一切都是曾经的舔狗现在的债主给她的，而她每天晚上都得和他一起睡。 可权盛州总跟精力旺盛用不完一样，她腰酸腿软哭着让他禁欲。 “好珠珠，你再敢看他，以后就不用出门了。” 权盛州毫不掩饰自己的占有欲，特别是明知道她不喜欢自己，满心满眼都是她的白月光，他就更想把她关起来耐心的教她怎么爱自己的老公。 黎珠张牙舞爪地骂他：“王八蛋禽兽，我不跟你过了！” 权盛州脸色阴沉手指在她纤细的脖子上收紧：“你再说一次！” 黎珠吓死了，这个混蛋发疯真的很可怕上次她真的快被他玩死了。 “呜呜呜～不要～” 她一定要逃跑，这个疯子迟早会杀了自己。 当胆小的黎珠向男神求救，却被老公当场抓包。 权盛州笑着把她抱回去，一边脱衣服一边说。 “黎珠，老公对你还不好吗？” “你竟敢向他求救，你当我是死人吗？” “给我生个孩子。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o407a56f94c8ec2276f2a460b6fb01a7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=%2F4sNk7HSmhkxOICsY8XG50p4XtI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o407a56f94c8ec2276f2a460b6fb01a7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=n%2F9iWynwQWZVljPuJ0nPLb2%2F8ZM%3D",
           "url": "https://fanqienovel.com/page/7704633594580306968"
         },
         {
           "title": "什么？成为星际皇族也要抱大腿",
           "author": "当星河闪烁",
-          "reads": "4.6万",
+          "reads": "4.7万",
           "intro": "【无CP+养成+妈宝女+星际+金手指】 第二次英年早逝穿越到星际世界的海伦娜，本以为自己成为了星际皇族可以横着走。 　　没几年却发现相比较外界，居然是皇族内部更加危险。 　　不得已之下的海伦娜只能是给自己找一个黄金大腿。 　　有什么金大腿能比手握整个帝国的皇帝更粗的呢。 　　北星域最耀眼的太阳、日曜帝国无上荣光的皇帝、战胜三位数手足上位的铁血君主、我亲爱的与我血脉相连的母亲。 　　帕特里夏·菲尼克斯 　　请允许我诚挚向您说一句：妈妈，捞捞！ 　　这其实是一个活了两辈子都没活明白，第三世决定给自己找大腿好躺平的小废物日常。 　　妈妈一开始会很嫌弃，但是很快就会真香哒！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6ca251b155b82b5f6885c80ec3b1a7dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=vQJQqnvsxOX4ACBRqC7oI5O6xbE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6ca251b155b82b5f6885c80ec3b1a7dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=DirtdcJj9DoBLudqEzguA28ygmY%3D",
           "url": "https://fanqienovel.com/page/7702848602170723390"
         },
         {
           "title": "末世开宾馆，小岁宝成末日团宠",
           "author": "酥染玖",
-          "reads": "3.8万",
+          "reads": "4.1万",
           "intro": "三岁小萌娃岁岁在爸妈死后绑定了末世宾馆系统，只要开宾馆升级便能复活爸妈。小岁宝勤勤恳恳开宾馆升级，总算是复活了家人，一不小心还成了末世团宠。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0965db61cf553e5f9a1137563786aa90~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437104&x-signature=LG%2BJhj1%2F%2BMBZ07PJppm6ubl9zGU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0965db61cf553e5f9a1137563786aa90~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526992&x-signature=bi%2B5zQXBchsvG9jyj5L9SBUkYGQ%3D",
           "url": "https://fanqienovel.com/page/7707102550721317912"
+        },
+        {
+          "title": "国运，四岁欧皇出征，所向披靡",
+          "author": "双月满花",
+          "reads": "3.9万",
+          "intro": "【萌宝+国运+打脸+无敌+囤物资】 　 末世，国运降临整个蓝星，神州国的出现了一个意想不到的选手：一个刚刚过了三岁生日的小奶娃。 　　神州国的人看到以后，只祈求小奶娃能够活过七天的新手保护期就足矣。 　　各国起初都在幸灾乐祸的嘲笑，结果他们也悲催的发现，他们国家也有同样年纪的选手，现在也是欲哭无泪了。 　　然而，神州国的人没有想到，这么个奶萌奶萌的小家伙，居然如此的腹黑不说，实力远超任何选手。 　　其他国家的选手躲在安全屋不出来，神州国的小选手已经收获颇丰了。 　　其他国家的小选手大选手都淘汰的时候，神州国的小选手已经带着哥哥一路直奔胜利。 　　各国惩罚不断，天灾不断，神州国：今天种粮食，明天养猪，这日子不就好起来了吗？ 　　顾凌龙：其实我觉得我不厉害的，真的，只是运气所向披靡罢了。 　　顾凌浩：啊对对对，我弟弟说的都是对的。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0d1108e6f76cdde29423df09ce25aee1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=oqxVR4EbV%2BzUt3NmF%2BziXQP6HK0%3D",
+          "url": "https://fanqienovel.com/page/7711579514505006142"
         },
         {
           "title": "全球饥荒：我在农场种出亿万吨粮",
           "author": "九头乌鸦",
-          "reads": "3.8万",
+          "reads": "3.9万",
           "intro": "【种田+上交国家+国运+副本+养崽+农场+微群像+宠物+无cp】 未来的蓝星，因宇宙辐射环境污染，土壤失活，全球绝大部分粮食无法种植，饥荒全球蔓延，农场副本开启。 江书言成为被选入农场副本其中的一位选手，她是没有丰富的种地经验，但是她有丰富的玩游戏经验。 \"龙国选手竟然种出来500斤的麦子……\" \"还有三千斤的大菠萝……\" \"一万斤的大西瓜……\" 震惊国外，震惊网友，震惊全世界……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaeed2689af837ba06cdc1bbb25d88ed7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=CEGE4bWQ4S0MTpqPyyKBo8BUlpY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaeed2689af837ba06cdc1bbb25d88ed7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=rba3r54wqqrzkuwjzuTUqrejlqo%3D",
           "url": "https://fanqienovel.com/page/7684656445807135769"
         },
         {
           "title": "漂亮系统怎么被盗笔团包围了",
           "author": "AA恶魔狼批发商",
-          "reads": "3.6万",
+          "reads": "3.7万",
           "intro": "【男全洁，黑花瓶邪X天然黑系统，张家男团看情况收，胖子走亲情向，ooc归我，女主万人迷加万统迷】 【嗑代随意】 沈绒作为新手上路的一只求生系统，刚落地崩坏末世，就干脆利落地绑定了一个叫张起灵的男人。 强大，淡定，长得还帅，一看就知道是当她宿主的料。只不过……宿主的好朋友是不是有一点多？怎么不是在找人，就是在找人的路上？ 系统思考，系统死机。 很快，沈绒就发现这个宿主虽然厉害，但是他很“脆皮”啊，怎么还能当场绝症发作的？ 好不容易拯救了宿主，她忽然发现——自己似乎被“主角团”包围了。 张起灵不是在找人，就是在找人的路上，终于把家人朋友凑齐后，他发现，这群人都开始觊觎他的求生系统。 瓶：这是我的系统…… 瞎：绒绒宝宝，这是瞎子贡献的积分～ 邪：绒绒看我，你要小狗不要？ 花：做任务吗？不用分成，积分全归你 …… 沈绒很喜欢大家为了她的晋级积分拼命的样子，求生系统就是要配这么有冲劲儿的一群人才对啊！ 只不过，为什么这群人不要积分不要物资，反倒是开始期许起她一个系统的感情来了？ 沈绒默默在内部论坛上发了一个帖——求助，系统可以和人类谈恋爱吗？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob11e8fc11c745bc321d8ab5fd02fa378~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=uCC9MY6Y%2FA%2BCsI4lGJk%2BT2qfJtA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob11e8fc11c745bc321d8ab5fd02fa378~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=zFrxk23TSlsZo9aSMMoNOI3od5U%3D",
           "url": "https://fanqienovel.com/page/7693002429146614808"
         },
         {
           "title": "反派还在被脑补成救世主",
           "author": "星随行云",
-          "reads": "3.5万",
+          "reads": "3.7万",
           "intro": "【美强惨+微迪化+废土群像+白月光+漫画弹幕+无CP】刚开分低 云见寒穿越废土末世，成了注定要被挫骨扬灰的冷酷反派守卫长。 面对必死的结局，他觉醒“等价交换”异能——只要透支生命，就能换取任何想换取的东西。 本想冷眼旁观走完剧情赶紧死，事事冲在作死的最前面。 然而在外人眼里，当异种围城、高层叛逃的绝境降临，是他以器官衰竭、重伤濒死为代价，降下绝对零度冰封十万异种。 战后，他在无人处擦去唇角的鲜血，却不知这一幕早已被漫画记录下来！ 海量热度化作生命值，强行为他吊命。 而在漫画世界里，画风更是彻底跑偏了。 当他替人承受污染的体检报告曝光，全员陷入了极度的震撼。 原著男主三观重塑：“原来你不仅不坏，还一直在替我们承受反噬？！” 桀骜不驯的雇佣兵头狼单膝跪地，甘当狂犬：“这条命，以后就是守卫长大人的！” 疯批毒医、社恐气象员、武道狂人……各路天才化身最狂热的信徒，，誓死捍卫他们那破碎又心软的王！ 云见寒：我为什么四不掉，系统你有头猪吗？ 棋棋：哈哈，那什么，是因为什么呢（目移）。 【本文包含全性向（即BG、BL、GB、GL）内容，因为隔壁的读者说我写的不是很炒cp所以专门开一本练习，主更",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6aad2d6d6a30dd2231dc92a75cfcf336~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=H3%2F%2BzQIuDcQh6mINL2BcUyB149A%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6aad2d6d6a30dd2231dc92a75cfcf336~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=QdBBbhfOYMghR4xesIDgkKtWSMU%3D",
           "url": "https://fanqienovel.com/page/7675903423107058713"
-        },
-        {
-          "title": "不对劲！巫女治愈天赋有这么凶吗",
-          "author": "追星星的影子",
-          "reads": "3.3万",
-          "intro": "尤琉琉，前世卷生卷死，卷到心脏骤停，睁眼穿成星际财阀家的大小姐。 这辈子她只有一个目标：躺平。能躺着绝不坐着，能让人喂绝不动手，连精神力都开发出了“皮肤保养”的奇葩用法。父母宠，哥哥惯，管家机器人Q7全天候伺候，日子美得冒泡。 直到帝国铁律砸下来：年满十八，必须觉醒天赋。觉醒成功，强制军校。 尤琉琉：……我谢谢您嘞。 觉醒当天，她打着哈欠把手往觉醒石上一按—— SSS级治愈天赋，暗属性变异，千年来独一份。 全场炸了。尤琉琉也炸了。她只想混吃等死，谁要当什么绝世天才啊？！ 更离谱的是，第一军校特殊班全员变态。 暴龙萝莉、中二金毛、傲娇锤姐、狐狸精半兽人……还有一个表面冷冰冰、背地里精神体小熊猫往她怀里扑的丝线男。 尤琉琉：等等，摸精神体等于摸本人？你早说啊！ 开学第一天，她伸了个懒腰被人抱进教室。第一堂课，她掏出一锅黑魔药：“治愈药剂，喝吗？” 全校师生：这治愈系怎么比攻击系还吓人？！ 后来比赛遇袭，她笛声一响，虫群铺天盖地。敌方跪地求饶：“你到底什么系的？！” 尤琉琉甜甜一笑：“治愈系啊。奶妈也能是毒奶喔～” 注意： 女主真·懒癌晚期，能躺不坐，能坐不站。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od7028d7071189e390eca3ec48b3c7021~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=hZnJSfuXclqc0TccC5n9iIN0L9A%3D",
-          "url": "https://fanqienovel.com/page/7642317092523346969"
         },
         {
           "title": "末世公路：女寝四人组全重生了",
           "author": "暗夜溯流光",
-          "reads": "2.9万",
+          "reads": "3.4万",
           "intro": "【末世公路+全员重生+极速囤货+群像+不圣母】 末世公路的第二年，夏星阑，童穗，季知瑜，温乔惨死在绝望的求生路上，一睁眼，她们竟然全都重生了！ 更刺激的是，此时距离红月降临、全人类被传送进末世公路，只剩下最后半个小时！ 没有丝毫犹豫，四名女大学生瞬间达成共识。 重生第一件事：全员集结，绝不掉队！ 重生第二件事：争分夺秒，提前锁定靠谱载具！ 重生第三件事：掏空所有家当，在最短的时间内疯狂扫货，能买多少买多少！ 三十分钟极速备战，红月如期降临，末世公路正式开启。 这一次，她们要并肩作战，一起走到公路尽头！ 可三人看着面前的摇摇马小火车，一同看向季知瑜。 “大小姐，这就是你找的载具？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b34370c3d939bd884be9940ff1a92e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=BYgS%2F3YUvEZBf4roGa5j8ePjApo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b34370c3d939bd884be9940ff1a92e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=f8dFKKTe6AqHJIhC0V1FQlw4Cjw%3D",
           "url": "https://fanqienovel.com/page/7712021662299851838"
+        },
+        {
+          "title": "不对劲！巫女治愈天赋有这么凶吗",
+          "author": "追星星的影子",
+          "reads": "3.2万",
+          "intro": "尤琉琉，前世卷生卷死，卷到心脏骤停，睁眼穿成星际财阀家的大小姐。 这辈子她只有一个目标：躺平。能躺着绝不坐着，能让人喂绝不动手，连精神力都开发出了“皮肤保养”的奇葩用法。父母宠，哥哥惯，管家机器人Q7全天候伺候，日子美得冒泡。 直到帝国铁律砸下来：年满十八，必须觉醒天赋。觉醒成功，强制军校。 尤琉琉：……我谢谢您嘞。 觉醒当天，她打着哈欠把手往觉醒石上一按—— SSS级治愈天赋，暗属性变异，千年来独一份。 全场炸了。尤琉琉也炸了。她只想混吃等死，谁要当什么绝世天才啊？！ 更离谱的是，第一军校特殊班全员变态。 暴龙萝莉、中二金毛、傲娇锤姐、狐狸精半兽人……还有一个表面冷冰冰、背地里精神体小熊猫往她怀里扑的丝线男。 尤琉琉：等等，摸精神体等于摸本人？你早说啊！ 开学第一天，她伸了个懒腰被人抱进教室。第一堂课，她掏出一锅黑魔药：“治愈药剂，喝吗？” 全校师生：这治愈系怎么比攻击系还吓人？！ 后来比赛遇袭，她笛声一响，虫群铺天盖地。敌方跪地求饶：“你到底什么系的？！” 尤琉琉甜甜一笑：“治愈系啊。奶妈也能是毒奶喔～” 注意： 女主真·懒癌晚期，能躺不坐，能坐不站。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od7028d7071189e390eca3ec48b3c7021~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=18CiUVK27%2BvLhKQy54060KSPTuQ%3D",
+          "url": "https://fanqienovel.com/page/7642317092523346969"
+        },
+        {
+          "title": "木屋求生，我靠盗墓男团囤货躺赢",
+          "author": "洋槐蜜冻",
+          "reads": "3万",
+          "intro": "【无限流】【全民求生】【基建】【囤货】【九门男团】【南部档案】【爽文】【全服第一】【打怪升级】 欢迎来到全民求生末日游戏。 目前为新手保护期。 沈善缘眼前一黑，睁眼发现自己被拉进了末日求生游戏。 想要在游戏中活下去。 唯一的办法就是升级木屋，升级营地，升级武器，升级防线。 沈善缘命苦地看着宠物车里的三只猫猫。 气笑了。 她打开系统平台。 刚准备因为自己魅力值是♾️和幸运值是[100/100]感到自喜时。 下一秒就看到自己的武力值为[20/100]。 嘎巴一声。 准备等死。 有活命的风险吗？ 但就在这时，从树林中走出六个男人和一个女人。 走在最前面的人，笑眼弯弯的介绍自己叫张海琪。 其他人紧随其后。 张启山。 张日山。 张小鱼。 张小烬。 张海侠。 张海楼。 好熟悉的名字。 等等！ 这不是进游戏前大火的盗墓主角团吗？ 沈善缘眨眨眼。 想到剧中几人强悍的身手。 又盯着七人美到有些失真的容貌。 大佬们，组队考虑一下？ 作为开局武力值仅20的求生者。 沈善缘在众人眼中却是全服武力值第一、宠物榜第一、营地建造者第一的大佬。 而这一切，都要从游戏开始说起。 【求生从一间破木屋开始】",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2occ8bb8cb0c498dea49f4ff4dde2d856c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=iA4Ult6a1GtyN4pKx57XGKR%2B470%3D",
+          "url": "https://fanqienovel.com/page/7707251373665946686"
+        },
+        {
+          "title": "不是国运求生？怎么龙国顿顿吃肉",
+          "author": "小绵羊不眠",
+          "reads": "2.6万",
+          "intro": "【国运末世+修仙+种田囤物资+大女主+打脸+微群像】 　　国运降临，全球资源封锁。 　　想活下去，各国只能派天选者到荒野收集资源。 　　可偏偏，龙国第19次天选，抽中了一个路都走不稳，还有老年痴呆的八旬老太。 　　龙国人的心沉到谷底。 　　各国打压嘲讽：“看来龙国和这八旬老太一样，气数已尽啊！” 　　别国选手忙着寻庇护所，找物资时，她在打坐练太极。 　　别国选手忙着打妖兽，寻宝箱时，她在炼丹画符纸。 　　积分排行榜，东瀛国高居榜一，龙国遥遥落后。 　　龙国人心凉了半截，不敢再抱有希望。 　　各国也幸灾乐祸：龙国和这老太一样，气数已尽！ 　　可某天，众人发现，龙国积分忽然飙升至榜一。 　　众人回看直播，才发现老太身骑异兽，脚踩飞剑，随手甩出几张符纸，就能把异兽炸死。 　　别国彻底破防，这就是你们说的走不动道的八旬老太？ 　　龙国：骑异兽，踩飞剑，的确没用脚走......",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b6d45f1a2eb69d025f3917c5b2c55d0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=cl1Lg1MYxpwDHTEybSCic%2FjAkXw%3D",
+          "url": "https://fanqienovel.com/page/7707959526422481944"
         },
         {
           "title": "全民求生：榜一她底牌无穷多",
           "author": "薄荷味牙膏",
           "reads": "2.5万",
           "intro": "【无CP+缩圈跑毒+升级流+爽文】 游戏降临，只有通过副本才能到达安全区，江雾重生后卡到三个顶级职业，成为【收尸人】【科学家】和【医生】。 【收尸人】可回收任何生物尸体，焚烧后概率获得其生前的特殊技能或基础属性点为报酬。 江雾：那我多捡几具副本npc的尸体，岂不是无敌了？ 【医生】每天概率产生一颗功效未知的s级药丸。 江雾：一不小心职业联动，解刨尸体后，我将成为每天产100颗药的疯狂医生。 【科学家】每发现一条未知真理，奖励一条命。 江雾：卡着游戏降临初期狂刷108条命，这把我真不知道怎么输！（叉腰癫狂大笑） 凭借着三个逆天职业加成，江雾霸榜全服第一、刷爆十星副本、建立个人安全区、sss级奖励拿到手软…… * 黑雾弥漫，万族争夺安全区，人族是公认最弱种族，蓝星成为了万族首抢之地。 江雾作为人族第一人，在星际论坛上慷慨激昂地发表了欢迎词。 “蓝星资源丰富无比，人族战力菜的抠脚，快来吧，再晚连汤都喝不上了。” 万族都以为人族是被吓疯了，兴冲冲来到蓝星准备占领安全区。 蓝星上的副本NPC们喜极而泣——终于有人来接它们（挨打）的班了！ 避雷：1.女主有善心，会力所能及帮助他人。 2.待补充。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1abbf1fe2e59ff4e28f75501d23a0ad8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=JKrF8XTp8uiouXCgSok%2FV%2BCdF7w%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1abbf1fe2e59ff4e28f75501d23a0ad8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=NitNIXA%2B%2FQMJXljCvfHYRCbS974%3D",
           "url": "https://fanqienovel.com/page/7703582980987423806"
         },
         {
           "title": "求生游戏：开局抽到SSS级职业",
           "author": "南九狸",
-          "reads": "2.4万",
+          "reads": "2.5万",
           "intro": "被狗追到求生游戏中的闻溪，开局将属性点全加在了防御上。 作为连鱼都没杀过的普通人，末世之中无法狠下心来，于是只求自保。 防御点满，任何阴谋诡计都无法对她产生伤害。 敌人：“有话好好说，能不能先让你的仆人把刀放下？” * 求生游戏，狠不下心就只能被淘汰。 幸运的是，闻溪解锁特殊职业——SSS级召唤师。 杀人非要自己动手吗？嗯？防御点满后，麻麻再也不用担心我有短板了。 （无cp，独狼，有善心，但不是烂好心）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83e8f04e58b79afed27b9e7e8aa5f137~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=%2Fp%2FJaScAs5vtF9n5%2BnfSv2mt9PE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83e8f04e58b79afed27b9e7e8aa5f137~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798526995&x-signature=J83%2BCaTBq3p0qAvXuwrJG1bKe58%3D",
           "url": "https://fanqienovel.com/page/7704677430992047166"
-        },
-        {
-          "title": "不是国运求生？怎么龙国顿顿吃肉",
-          "author": "小绵羊不眠",
-          "reads": "2.4万",
-          "intro": "【国运末世+修仙+种田囤物资+大女主+打脸+微群像】 　　国运降临，全球资源封锁。 　　想活下去，各国只能派天选者到荒野收集资源。 　　可偏偏，龙国第19次天选，抽中了一个路都走不稳，还有老年痴呆的八旬老太。 　　龙国人的心沉到谷底。 　　各国打压嘲讽：“看来龙国和这八旬老太一样，气数已尽啊！” 　　别国选手忙着寻庇护所，找物资时，她在打坐练太极。 　　别国选手忙着打妖兽，寻宝箱时，她在炼丹画符纸。 　　积分排行榜，东瀛国高居榜一，龙国遥遥落后。 　　龙国人心凉了半截，不敢再抱有希望。 　　各国也幸灾乐祸：龙国和这老太一样，气数已尽！ 　　可某天，众人发现，龙国积分忽然飙升至榜一。 　　众人回看直播，才发现老太身骑异兽，脚踩飞剑，随手甩出几张符纸，就能把异兽炸死。 　　别国彻底破防，这就是你们说的走不动道的八旬老太？ 　　龙国：骑异兽，踩飞剑，的确没用脚走......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b6d45f1a2eb69d025f3917c5b2c55d0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=r%2BebshnfqXdVrikUN0uLOfkJ6qQ%3D",
-          "url": "https://fanqienovel.com/page/7707959526422481944"
-        },
-        {
-          "title": "国运，四岁欧皇出征，所向披靡",
-          "author": "双月满花",
-          "reads": "2.4万",
-          "intro": "【萌宝+国运+打脸+无敌+囤物资】 　 末世，国运降临整个蓝星，神州国的出现了一个意想不到的选手：一个刚刚过了三岁生日的小奶娃。 　　神州国的人看到以后，只祈求小奶娃能够活过七天的新手保护期就足矣。 　　各国起初都在幸灾乐祸的嘲笑，结果他们也悲催的发现，他们国家也有同样年纪的选手，现在也是欲哭无泪了。 　　然而，神州国的人没有想到，这么个奶萌奶萌的小家伙，居然如此的腹黑不说，实力远超任何选手。 　　其他国家的选手躲在安全屋不出来，神州国的小选手已经收获颇丰了。 　　其他国家的小选手大选手都淘汰的时候，神州国的小选手已经带着哥哥一路直奔胜利。 　　各国惩罚不断，天灾不断，神州国：今天种粮食，明天养猪，这日子不就好起来了吗？ 　　顾凌龙：其实我觉得我不厉害的，真的，只是运气所向披靡罢了。 　　顾凌浩：啊对对对，我弟弟说的都是对的。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0d1108e6f76cdde29423df09ce25aee1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=Vzry5QqPLzMoUyCeSaxIaL9Bccc%3D",
-          "url": "https://fanqienovel.com/page/7711579514505006142"
-        },
-        {
-          "title": "无限求生：开局就被嫩牛五方围观",
-          "author": "波波奶茶不加茶",
-          "reads": "2.4万",
-          "intro": "【多副本求生+嫩牛五方+CP女主all向+团宠互宠+OOC+成长型女主】 温小满被拉进无限求生游戏里，开局新手副本——荒岛求生。 第一天，她绑定写日记系统，要她写满1000字日记，不行用她见不得人的同人小故事来凑数，就能获得她需求的物资。 于是她写激情了，看日记的嫩牛五方红温了。 第二天，她继续激情满满，嫩牛五方觉得这个写日记的有病！ 第三天，第四天，直到第七天，温小满看到被自己召唤出来的嫩牛五方，只觉得天塌了，YY的人成真了。 一番了解后，温小满拍了拍胸口：还好，还好，这五个家伙不是她日记写出来的，是从原著来的，她小命保住了。 不过，当着本尊的面，写他的爱恨情仇，怎么感觉有些小刺激呢？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96100cc42b1dc32717e6383901f1de57~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798437108&x-signature=kxqS3P2vlfUuORjvPmfP0aDmZFY%3D",
-          "url": "https://fanqienovel.com/page/7696968798724688920"
         }
       ]
     }

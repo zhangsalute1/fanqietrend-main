@@ -1,218 +1,217 @@
 {
   "type": "民国言情",
-  "date": "2026-12-22",
-  "prev_date": "2026-12-21",
+  "date": "2026-12-23",
+  "prev_date": "2026-12-22",
   "category": {
     "name": "民国言情",
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
+      "new_count": 2,
+      "dropped_count": 2,
+      "new_books": [
+        "谍影，1940",
+        "盗墓之黄泉的角色扮演"
+      ],
+      "dropped_books": [
+        {
+          "title": "今古传奇之转房，",
+          "intro": "转房，又名转房婚，丈夫死后，寡妇改嫁给亡夫家的男性亲属。 民国三十六年，三弟高云浩投身革命，不久便传来战死沙场的噩耗。 新婚不久的新娘李素云，贤惠能干，舍不得离开公婆，决意守寡一辈子。 高家父母不忍她"
+        },
+        {
+          "title": "穿越战火遇见你",
+          "intro": "一觉醒来，林溪发现自己坐过了站。 手机没有信号，车厢里的乘客消失得无影无踪，窗外的世界更是陌生得可怕。直到一群持枪士兵闯进列车，她才意识到，自己来到的根本不是熟悉的年代。 战争正在逼近，身份无法查证，"
+        }
+      ],
       "top_risers": [
         {
-          "title": "穿越民国病美人，被九门团宠了",
+          "title": "错宠，冷面少帅以身赎罪",
+          "change": "+4"
+        },
+        {
+          "title": "谍战：我在敌营撒霉运",
           "change": "+2"
         },
         {
-          "title": "换嫁后，狼性少帅夜夜来敲门！",
-          "change": "+1"
-        },
-        {
-          "title": "盗笔：大力出奇迹强制爱理想型",
-          "change": "+1"
+          "title": "穿越民国病美人，被九门团宠了",
+          "change": "+2"
         }
       ],
-      "top_fallers": [
-        {
-          "title": "抗战1938：社恐在民国开宝箱",
-          "change": "-1"
-        },
-        {
-          "title": "穿越三十年代：我靠拼夕夕活下去",
-          "change": "-1"
-        },
-        {
-          "title": "民国佳人",
-          "change": "-1"
-        }
-      ],
+      "top_fallers": [],
       "reads_growth": [
         {
           "title": "穿越1948：烽烟囤货人",
-          "growth": "+7000"
+          "growth": "+5000"
         },
         {
-          "title": "胎穿四六，我和我娘是老乡",
-          "growth": "+4000"
+          "title": "谍战：我在敌营撒霉运",
+          "growth": "+2000"
         },
         {
           "title": "穿越民国病美人，被九门团宠了",
-          "growth": "+3663"
+          "growth": "+2000"
         }
       ],
-      "summary": "《穿越民国病美人，被九门团宠了》排名上升+2位；《穿越1948：烽烟囤货人》阅读量+7000。"
+      "summary": "新增2本上榜；2本掉出（《今古传奇之转房，》、《穿越战火遇见你》）；《错宠，冷面少帅以身赎罪》排名上升+4位；《穿越1948：烽烟囤货人》阅读量+5000。"
     },
     "books": [
       {
-        "title": "今古传奇之转房，",
-        "author": "蝙蝠的眼睛",
-        "reads": "5.6万",
-        "intro": "转房，又名转房婚，丈夫死后，寡妇改嫁给亡夫家的男性亲属。 民国三十六年，三弟高云浩投身革命，不久便传来战死沙场的噩耗。 新婚不久的新娘李素云，贤惠能干，舍不得离开公婆，决意守寡一辈子。 高家父母不忍她年纪轻轻独守空房，更不愿她日后外嫁、家产外流，便做主将她转房给了大伯哥高云霆。 三个月里，李素云与高云霆相敬如宾，日子渐渐有了起色。 她以为，命运终于给了她一条安稳的出路。 可就在这时，已经阵亡的高云浩，竟突然活着回来了。 一纸旧俗，两桩婚事，三个被命运困住的人。 从此，老宅里的每一扇门、每一面墙、每一声沉默，都藏着一段禁忌而又尴尬的爱恨情仇。   简介",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o193336c3e6618c5ad9a045816705c53a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=3%2F7deTA8WMkbqi0rHZ3fMM%2B%2FQf8%3D",
-        "url": "https://fanqienovel.com/page/7647334016424627262"
+        "title": "谍战：我在敌营撒霉运",
+        "author": "黄石英",
+        "reads": "4.7万",
+        "intro": "【无CP谍战+卧底+系统+无痕阴人】 无CP！无CP！无CP！ 穿到民国，开局被追杀。 还成了扫把星本星？！强制她向散播霉运。 撒霉运嘛，撒给谁不是撒，对吧！( ᓀ◞ᓂ..) 听说了吗？ XX大佐突发心梗。 XX弹药库莫名走火连环爆炸。 XX军拉脱了！ 乔小牧捏紧手中丝线……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o143fc6038f580271bf3a5e06f4e0741e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=dL5YWzKXAaF%2B5yaOk%2FpZypzCO1g%3D",
+        "url": "https://fanqienovel.com/page/7695967809532070974"
       },
       {
         "title": "胎穿四六，我和我娘是老乡",
         "author": "周大小姐",
-        "reads": "4.7万",
+        "reads": "4.4万",
         "intro": "（刚开文，剧情是循序渐进的，不会一下子提进度，萌宝妈也算是女主，微群像。） （文中有不符合时代，描写不符合一切，都是我瞎编的，本故事纯属虚构，如有雷同，纯属巧合。） 安然噶了，陈安然又活了。 只是变成了一个小胎儿，然后是一个小婴儿，好消息还有一条狗命。 坏消息，狗屁空间系统金手指通通没有。 不过她能听见她娘说话，只要她娘和她在一起，她娘心里想什么，胚胎期的她都能知道。 娘好像有先知，在父母和生存环境的压力下，带着她和她爹跑到了四九城。 后来她娘成了一名服装厂的缝纫工，她爹成了国营饭店的厨子。 她娘和她爹天天跑出去捡漏，金砖银元老物件儿啥玩意儿都有。 搞的她都想问问她娘是不是老乡？ 可是，她不敢。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o207e283625311eac6b363633b94a2e2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=y5tqxKalCwg0Gbamff4ngOPQOyo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o207e283625311eac6b363633b94a2e2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=UORSDuAfa53Tf5wDDYjvwfqZddo%3D",
         "url": "https://fanqienovel.com/page/7707622998399798297"
-      },
-      {
-        "title": "谍战：我在敌营撒霉运",
-        "author": "黄石英",
-        "reads": "4.5万",
-        "intro": "【无CP谍战+卧底+系统+无痕阴人】 无CP！无CP！无CP！ 穿到民国，开局被追杀。 还成了扫把星本星？！强制她向散播霉运。 撒霉运嘛，撒给谁不是撒，对吧！( ᓀ◞ᓂ..) 听说了吗？ XX大佐突发心梗。 XX弹药库莫名走火连环爆炸。 XX军拉脱了！ 乔小牧捏紧手中丝线……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o143fc6038f580271bf3a5e06f4e0741e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=CHyTHpBLhpz0noWpkU1J%2B2S6qAw%3D",
-        "url": "https://fanqienovel.com/page/7695967809532070974"
       },
       {
         "title": "大小姐她啊重生先刨祖坟",
         "author": "猫胡子卷卷",
-        "reads": "3万",
+        "reads": "3.1万",
         "intro": "贺蕴珍有四个哥哥， 大哥登报和家里脱离关系去闹革命一走十几年，最后被枪毙了。 二哥跟着爹做生意整天嘴里念着的都是钱，不明白的死了。 三哥去当了汉奸谁见了都要骂几句，爹连门都不让他进，被锄奸队打死了。 四哥是个纨绔子弟，整天花天酒地风花雪月，为了救她死了。 前世家里祖坟被鬼子刨了，不知道他们在找什么，从那后她家破人亡，爷爷父母兄弟接连去世。 重生后贺蕴珍想找出家破人亡的真相，她第一件事就是自己先把祖坟刨了，然后接着就是清理门户，但后来才发现，这个家里的每一个人都和她记忆里的不一样……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o614a6c387f5c2514c7be89e803105b83~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=ppiRgLe36D3QYbvd4JYvU3p3NgE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o614a6c387f5c2514c7be89e803105b83~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=SZZknbOQaMt4KBQiQ0zUuSn4kPY%3D",
         "url": "https://fanqienovel.com/page/7701646976831458329"
       },
       {
         "title": "穿越1948：烽烟囤货人",
         "author": "鱿鱼豆豆",
-        "reads": "2.4万",
+        "reads": "2.9万",
         "intro": "李秋涵，1993年生，家传太极八卦掌，父亲军人，母亲中医教授，从小习武学医。三十岁这年，她还在娱乐圈当她的“剧红人不红”二线女星，去旅游买了块玉佩，回国机场被人撞了一下，血滴上去——空间来了。 然后她被黑白无常拉错了魂。身体火化，回不去了。阎王赔偿后，把她往一九四八年一推—— 晋省农村，父母双亡，大哥李秋承刚打死地主儿子抢了金条，带着三个弟妹逃荒一个月刚到京城，原主发烧，她穿了过来。 十四岁的壳子，十七岁的大哥，十岁的弟弟，六岁的小妹。天崩开局。 还好，空间跟着来了，而且能进去了。 行吧。既然穿了，那就先干一票大的。 她推开任意门，输入“海市”，银行钱庄的金条银元美元英镑首饰古董，收。孔宋家四十多座大仓里的物资，全收。 大哥每天跟着三个拉板车拉板车，围城时期，在南锣鼓巷95号院买下东跨院，一家四口搬了进去。 大哥：妹，咱家钱是不是太多了？ 李秋涵：不多，也就上百吨黄金。 大哥：上百吨？ 李秋涵：你安心学开车，剩下的我来。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o63f58e456ffd47c4406b13f1fd9b5f9d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=KM85EPzwDyj7%2FxFPfVMlH49AqPg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o63f58e456ffd47c4406b13f1fd9b5f9d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=hZ5WYgaT4ufTYVN7N0UZREYko%2Fc%3D",
         "url": "https://fanqienovel.com/page/7702743480669310014"
       },
       {
         "title": "第七个新娘沈秀云",
         "author": "黄土地里的向日葵",
-        "reads": "1.5万",
+        "reads": "1.6万",
         "intro": "民国荒僻山沟，邵家接连丧了六房媳妇。 沈秀云身不由己嫁进来。 还没踏进邵家大门，就有人在院门外，给她量身做寿棺、裁寿衣。 人人都说她们命薄，只有沈秀云知道，这大院就是个吃人的牢笼。 怪事一桩接着一桩，慢慢蔓延整个村子。 那些早就入了土、立上牌位的人，竟有人好好地活在暗处。 无处可逃的乱世里，她假装顺从，暗中寻找证据。 要么是下一个后山无名尸；要么，掀翻这一整个吃人的局。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o88bbb0a1c00b8bb3598d0974d0ec6490~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=1A2nEuGlSNvcUnAtYl8sRX4re8M%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o88bbb0a1c00b8bb3598d0974d0ec6490~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=p25fqFVtpOzU8Dmc1Opea08x9fg%3D",
         "url": "https://fanqienovel.com/page/7709800093645278232"
-      },
-      {
-        "title": "绯烬",
-        "author": "许清端",
-        "reads": "1.3万",
-        "intro": "民国鼎新，王朝覆灭，常家失势，弃儒从商，六女皆为联姻棋子。 常依婉在家行五，既不如大姐是嫡长女，备受重视，又不如小妹母亲得势，备受宠爱。 一朝机缘，与军阀世家子弟沈砚衡有了婚约。 沈砚衡身在军阀权门，见惯利益交换，本以为这场婚事不过是寻常的政治博弈，可他看见这个被家族舍弃，温顺内里藏着清醒韧劲的女子，慢慢打破了他原本对婚姻的认知。两人相知相许，穿越烽火，携手并进，在时代的洪流中坚守信仰，最终白头偕老。 小剧场： 常依婉咬了一口他的下巴，以示不满。 “别闹，再闹，我来真的。”沈砚衡本就忍着，经不起撩拨。 常依婉委屈地抽噎了起来。 “我的祖宗，你又怎么了？” 常依婉一个转身，哭道：“男人都是这样，没指望，用得着你的时候就哄啊宠啊的，满足了就做甩手掌柜了，一点也不耐烦！” “我哪有？”沈砚衡凑过去抱她。 常依，拍开他的手，“你前后两副面孔！还不承认。” 沈砚衡笑，起身去捡地上的稠裤，“好好，我去洗。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe513fb661a4513b268a62c4568d4799a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=BawCIyXPLUgPRd2CVCLrvKi9ukc%3D",
-        "url": "https://fanqienovel.com/page/7687192164593306686"
       },
       {
         "title": "穿越民国病美人，被九门团宠了",
         "author": "小渝与彤",
-        "reads": "1.1万",
+        "reads": "1.3万",
         "intro": "民国二十二年，汉口江畔，风雪夜归人。 　　现代跆拳道冠军沈娇，一朝登山踩空，竟魂穿坠入《老九门》的世界，成了个记忆残缺、娇弱不堪的落魄千金。 　　开局身无分文，还撞上了刚屠完帮派、浑身是血的少年杀神——陈皮！ 　　乱世如炉，人命如草。为了活下去，她以一支金簪为饵，缠上了那个刚屠尽仇家、眼神如狼的少年陈皮。 　　起初，陈皮只当她是个随时可以丢弃的钱袋子； 　　后来，她成了他刀尖舔血的岁月里，唯一不敢触碰的软肋。 　　一叶扁舟逆流而上，从汉口到长沙，她以为自己只是乱世里的过客，却不知不觉卷入了九门的惊涛骇浪。 　　张启山的家国大义、二月红的梨园深情、张日山的步步守护、陈皮的偏执占有…… 　　沈娇看着眼前这群跺一跺脚就能让长沙城震三震的男人，默默握紧了拳头： 　　“别爱我，没结果，我只想搞钱回家啊！” 　　当时代的洪流席卷而来，究竟谁能留住这抹不属于这个时代的微光？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe914daf0539f57d0a2aa559805064393~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=5wZER5mSL7oLRQ2WrA4aa02Hbkk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe914daf0539f57d0a2aa559805064393~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=JqO4iA0YDKB9Yjqm8iDOHjeyPYg%3D",
         "url": "https://fanqienovel.com/page/7713963651798928446"
+      },
+      {
+        "title": "绯烬",
+        "author": "许清端",
+        "reads": "1.2万",
+        "intro": "民国鼎新，王朝覆灭，常家失势，弃儒从商，六女皆为联姻棋子。 常依婉在家行五，既不如大姐是嫡长女，备受重视，又不如小妹母亲得势，备受宠爱。 一朝机缘，与军阀世家子弟沈砚衡有了婚约。 沈砚衡身在军阀权门，见惯利益交换，本以为这场婚事不过是寻常的政治博弈，可他看见这个被家族舍弃，温顺内里藏着清醒韧劲的女子，慢慢打破了他原本对婚姻的认知。两人相知相许，穿越烽火，携手并进，在时代的洪流中坚守信仰，最终白头偕老。 小剧场： 常依婉咬了一口他的下巴，以示不满。 “别闹，再闹，我来真的。”沈砚衡本就忍着，经不起撩拨。 常依婉委屈地抽噎了起来。 “我的祖宗，你又怎么了？” 常依婉一个转身，哭道：“男人都是这样，没指望，用得着你的时候就哄啊宠啊的，满足了就做甩手掌柜了，一点也不耐烦！” “我哪有？”沈砚衡凑过去抱她。 常依，拍开他的手，“你前后两副面孔！还不承认。” 沈砚衡笑，起身去捡地上的稠裤，“好好，我去洗。”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe513fb661a4513b268a62c4568d4799a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=Ewz8ACMfSoB0mvupLH%2BdC%2BKViZQ%3D",
+        "url": "https://fanqienovel.com/page/7687192164593306686"
       },
       {
         "title": "抗战1938：社恐在民国开宝箱",
         "author": "菊花鱼",
         "reads": "1万",
         "intro": "【民国+谍战+爱国+宝箱+女主成长文+女主无CP+日常生活】 　　她，一名来自2026年社恐大二学生，十九岁，本来趁着暑假在家里面宅着打游戏，结果迷迷糊糊的睡着了，醒来的时候身上穿着像是民国时候的学生装扮，而且还躺在破庙里面。 　　她，张静，穿越了，穿越到了1938年，而且还是身穿。 　　她只是一个普通人，怎么在这1938年活下去，不过还好有金手指相助，她能看到地上的宝箱，打开宝箱之后可以获得宝箱里面的物品，但是宝箱并不知道会出现在哪儿，全凭借运气。 　　可是她没想到她这个小人物竟然在这个大时代搅动风云。 　　果党，小鬼子，红党，汉奸，武工队……，各方势力，识人不清会让人满盘皆输，看一个社恐如何在这民国活下去。 张静宝箱开的越来越多，物资越来越多，便将物资卖给老百姓，红党，果党，甚至用小鬼子的脑袋能给她换物资，一个社恐在民国掀起来风浪。 女主是慢慢成长的，日常向，女主的金手指不会透露出去",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oacbc02cd0b4f23d6be3aab63bbf88763~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=M5OZk7wMHHQmxmrzyRiT3ioavL0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oacbc02cd0b4f23d6be3aab63bbf88763~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=apFGkeOzqa2VlCTPACCAY62ApH8%3D",
         "url": "https://fanqienovel.com/page/7698206486685551641"
       },
       {
         "title": "穿越三十年代：我靠拼夕夕活下去",
         "author": "菊花鱼",
-        "reads": "8820",
+        "reads": "8657",
         "intro": "【胎穿+民国+谍战+拼夕夕+年代+无cp】 　　她叫夏月，今年十八岁，出生于1919年的六月份，她的母亲父亲嫌弃她是一个女娃。 　　上辈子，她出生于2000年，2015年考上高中，但是母亲和父亲以女孩子上什么高中为由，她并未踏进高中校园，而是进了工厂打工，但是钱也全落在妈妈手里面，后来终于在2018年的时候她成年了，她带着身份证离开家乡，再也没回去过，她进过厂，当过海底捞的服务员，干过月嫂，可是谁想到最后竟然在2025年的时候查出来胃癌晚期，晚期，没那么多钱，她选择了放弃治疗，后来在2026年的时候离世。 　　再次醒来，竟然回到了娘胎里面。 　　她来到民国，虽然是活在上海滩，可是上海滩的浮华和她没什么关系，毕竟她爹只是上海滩码头的一个卸货工人，她生母离世，后来父亲另娶她人，生下了一个弟弟，而且有继母还带过来一个妹妹。 　　1937年冬天小鬼子打进南京城，她趁机和所谓的爹还有继母分开，来到之前她在租界租下来的房子住下来，在租界女扮男装给饭店送送饭赚些辛苦钱。 　　可是没想到在1938年大年初一的时候，她竟然拥有了拼夕夕商城。 她没想当什么英豪，只想好好活着。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0e0a32cdf988f433d8e2c2080b97f14b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=NaTMllQTcAI2WYt4KqzLPz%2FIYyw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0e0a32cdf988f433d8e2c2080b97f14b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=Jbkyd%2FCp3IqAAM9yrL6XpjnMWnU%3D",
         "url": "https://fanqienovel.com/page/7645533458453761086"
       },
       {
         "title": "柏林之外",
         "author": "99个钟头",
-        "reads": "7128",
+        "reads": "7029",
         "intro": "【架空ww2＋中德恋＋求生＋世界和平】 排雷：非穿越，女主只是个普通留德女孩，无上帝视角，会胆小会冲动，有点虐。 留德女学生×国防军军官（男1）×党卫队军官（男2） 柏林的狂热，波兰的鲜血，巴黎的夜色，北非的陨落，东线的沉寂，毁掉的家庭…战争留下的是无声的泪水。 我的爱人，我们从不曾遗忘彼此，你何时能够回到我的身边？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2390990323440f55c5faa1fd995a7d43~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=4SodvtpEBw9X9CDG4r8D6rabqLM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2390990323440f55c5faa1fd995a7d43~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=VtOTIH2az6lRD5Vb3NDxb82WBas%3D",
         "url": "https://fanqienovel.com/page/7665685123857140760"
       },
       {
         "title": "睁眼死后第七年，误惹军阀小叔叔",
         "author": "程璟知",
-        "reads": "6634",
+        "reads": "6447",
         "intro": "|现代言情|强取豪夺|极致占有欲|体型差|双C 暴徒军阀大佬✖️老实人落魄千金 民国九年，十八岁的温灿灿溺水而亡，再睁眼竟来到七年后。 开局沦为被拐少女，将被卖去风月堂子。 为自救，她主动向人牙子提出，问家里要万块大洋做赎金换自己清白离开。 打电话给家里，被骂：“冒充死人，不怕半夜鬼敲门啊？” 绝境之下，温灿灿打给了那个刀尖上舔血杀人不眨眼的战九骁。 她哭着说：“小叔叔，你可能不记得我了，但我真的遇到麻烦了。 我需要一万块大洋才能活命，你可以借给我吗？” 电话那头一片死寂。 听筒隔了许久，一道熟悉又陌生的危险嗓音，低冷传来：“温灿灿。” - 人人皆知江北暴徒军阀战九骁最恨富商温家。 七年前温父暗算谋害战家，若非温家随后遭遇爆炸覆灭，他定然让温家全家生不如死。 而死而复生的温灿灿，却主动送到他面前… - 后来，温灿灿逃去国外。 巴黎街头，男人偏执步步紧逼。 温灿灿声音颤抖：“我知道我阿爸对不起你，你恨我。 你给我个痛快，杀了我吧！” 男人眼底猩红：“所以你觉得你肚子里那个小东西，是因为我恨你才有的？ 没良心的小东西，白疼你了！” - 「全世界的通天神，感情里的下等人」",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o487f5885ae09120ce1b5a6e13e379abf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=HbcHx3ImR73tK3q0AB7aJ0TZhc0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o487f5885ae09120ce1b5a6e13e379abf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=cttfYm6Qv2f8E6NUpYA%2F0lQtKuE%3D",
         "url": "https://fanqienovel.com/page/7693474840447028248"
       },
       {
         "title": "换嫁后，狼性少帅夜夜来敲门！",
         "author": "云兮希",
-        "reads": "6140",
+        "reads": "5893",
         "intro": "一睁眼，沈允禾穿成了书中和自己同名同姓的笨蛋美人，被丈夫谢景尧一碗保胎药打掉孩子的现场。 书里，原身又美又笨，和大帅府的二少爷有婚约；原身的嫡姐沈佩瑶和大帅府长子谢景尧有婚约。 沈佩瑶留洋归来的接风宴上，沈允禾和谢景尧同时被下药，被谢沈两家捉奸在床，人证物证都指向原身，是她自导自演给自己和谢景尧下的药。 沈佩瑶在捉奸现场提出解除婚约。 谢大帅提出：换娶换嫁，谢景尧娶沈允禾，二少娶沈佩瑶。 沈家两个女儿同一天嫁进了大帅府，轰动全城。 婚后，原身发现自己怀孕了。怀孕三个多月时，被谢景尧送的一碗保胎药打掉了肚子里的孩子。 原身流产，谢景尧去了前线，活不见人死不见尸。原身，被嫡姐打包卖给敌军头目做军妓，拔枪自尽。 这也太惨了吧！ 沈允禾现在的处境是刚刚流产大出血。 她要想改变剧情，为了离婚保命，沈允禾反套路操作。 可是这男人根本不听话。 沈允禾打他白月光，他递刀。 沈允禾挑拨他们兄弟关系，他点头。 沈允禾一狠心给谢景尧下药，找男人抓把柄，结果怎么把自己给坑进去了？ 沈允禾扶着腰，气急败坏，“谢景尧，你到底什么时候离婚？我不玩了。” 谢景尧轻笑，“不玩怎么生娃？继续。” “……” 沈允禾算是看明白了，这疯批就是一头狼子野心的狼狗。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd26b52546948adff44384bb7382d3af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=5kZN47QiJESe%2FZqT6wsA8DtHY4M%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd26b52546948adff44384bb7382d3af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=dSVbP%2BqIrMJcTDdsz54zjRv6gQA%3D",
         "url": "https://fanqienovel.com/page/7693474361092607038"
       },
       {
         "title": "民国佳人",
         "author": "今天断更",
-        "reads": "5745",
+        "reads": "5473",
         "intro": "【双洁・强娶豪夺・先婚后爱・民国乱世・家国大义】 留洋千金 🆚 军阀少将 温知妤是温家四姨太的女儿，在美国求学，日子清净。 直到父亲一封假信，将她骗回故土，拿她做筹码，去换温家在上海的泼天富贵。 她早看透了父亲和大太太的嘴脸，索性将计就计，准备带着亲娘远走高飞。 却不料，一场酒会，她被军阀少将陆时衍盯上了。 他缠着她，追着她，非她不娶。 当山河破碎，日寇入侵，国家飘摇，陆家满门忠烈。 她从没想过，自己会和他同生共死，一起抗日，共赴这乱世烽火……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o004c13a8a593e70244ed6a001088d165~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=IhQI3KtQzAhmibHa8%2BKONG%2BV%2B3A%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o004c13a8a593e70244ed6a001088d165~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=jRv7G70n6gG3qycf7bFA%2BCHzzwY%3D",
         "url": "https://fanqienovel.com/page/7661079024998812697"
       },
       {
         "title": "女帅的忠犬，欲又野",
         "author": "水芸豆",
-        "reads": "5517",
+        "reads": "4832",
         "intro": "【民国言情＋军阀＋年下＋双强＋HE＋双洁】 女主：狠厉孤傲＋军阀少帅大小姐（秦时月） 男主：年下忠犬＋青帮不受宠少爷（萧青野） 【简介】 蓉城易主，军阀秦家强势入城。 青帮为求巴结，将不受宠的女儿萧青岚打包送进秦府做小。 为护孪生妹妹，萧青野收敛锋芒，成了秦家大小姐秦时月的司机保镖。 初见，秦时月冷眼睥睨，将他当个随时可弃的玩意儿。 “想留在秦家，就收起你的爪子，乖乖给我当条狗。” 直到一次次的纠缠沦陷，野犬发了疯。 他，既要为母报仇，覆灭萧家，掌控青帮。 也要，手摘玄月，与她纠缠沉沦。 是她的放纵，还是他的救赎？ 乱世烽火....... 最终月亮落于荒原之上。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7487511516c734b412adca760050791b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=ySp%2Bit5c6S97EjxDt1wivRlP738%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7487511516c734b412adca760050791b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=f3vCKEUsaAT0RKPlnrT4eyU9qyk%3D",
         "url": "https://fanqienovel.com/page/7701974769964436542"
       },
       {
         "title": "盗笔：大力出奇迹强制爱理想型",
         "author": "要长高呀",
-        "reads": "3778",
+        "reads": "3649",
         "intro": "「粘人乐观爱演作精入室抢劫的女主+生理性喜欢+CP张起灵」 沈知宜死了又活了。 以为是自己死后的臆想，地府给的福利，愣是没想到自己能活，遇上了个哪哪都看顺眼的男人！！ 在她的臆想幻境之中她就是老大，她做主，人生不过须臾，食色性也，人之本色。 遇上了，他就跑不了了。 一句，“美人，你跑不掉了。” 就此中药的张起灵与刚恢复健康想要就要得到的沈知宜命运交织在一起了。 起初的张起灵被小祖宗给缠上。 恨透了那些给他下药的人，这是他的报应。 结婚有什么好处至今没感觉到！！ 变成了小祖宗很爱粘人，特别喜欢把他的身体当滑梯…… 还喜欢亲他，经常糊他一脸口水。 虽然娇气爱作但……有点可爱。 害怕的有很多还爱带他去体验各种新奇的体验。 包括但不限于爱演戏他出门直接上演负心汉抛弃妻子的情节，他有点接不住。 “我怀孕了！！” 张起灵：那个是胃。 山上采蘑菇，虽然吃到了毒蘑菇，但是没关系缓缓还能活…… 沈知宜想体验密室逃脱，张起灵表示小case，随便找个墓就可以体验，结果全程她闭着眼八爪鱼般抱着他，但这样不就没有体验？他不太明白，但他会执行 ooc！！突发奇想的灵感，当清冷孤独小哥遇上入室抢劫般黏人精女主。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o846d5e88d18bc1d8ba50ea7492dd5fdc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=zTCT8mPb2J4FCl%2F5BXp46QGG0Go%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o846d5e88d18bc1d8ba50ea7492dd5fdc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=E96Y7NUx9%2BnFMDKjr8npAoqlGLo%3D",
         "url": "https://fanqienovel.com/page/7674592207512275993"
-      },
-      {
-        "title": "穿越战火遇见你",
-        "author": "许埃",
-        "reads": "3573",
-        "intro": "一觉醒来，林溪发现自己坐过了站。 手机没有信号，车厢里的乘客消失得无影无踪，窗外的世界更是陌生得可怕。直到一群持枪士兵闯进列车，她才意识到，自己来到的根本不是熟悉的年代。 战争正在逼近，身份无法查证，连她口中的故乡都不存在。走投无路之下，她只能抓住那个将她从雪地里带回来的男人——北方诸共和国将军阿列克谢。 林溪最初只想借他的庇护活下去。 可她不知道，从他允许她叫出“阿列克谢”这个名字开始，有些东西就已经慢慢失控。 一个来自和平年代，一个属于战争。 而他们之间，隔着的也从来不只是一百年的时间。 新人来也，因为找不到同题材的小说，所以自腿割肉。题材是架空的，但是你们懂得只是换了个皮，这样比较无风险一点！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2108c5769b379039ccd1d8c0b4b09fae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=CFZBcbdEz3vQ0IvJFJVW18QJkTg%3D",
-        "url": "https://fanqienovel.com/page/7676097177139022910"
-      },
-      {
-        "title": "夺妻入怀，囚之有道",
-        "author": "棉花绯绯",
-        "reads": "3283",
-        "intro": "【强取豪夺+先婚后爱+先甜后虐】 双标多疑疏冷少帅&娇软传统世家小姐 陈怨，因为出生母亲就去世了，被父亲视为眼中钉，取名单字一个“怨”。 她循规蹈矩，乖乖地努力做一个乖女儿，想要努力讨取一丝关爱。 她没想到一次意外，竟然让自己的人生脱离预设。 ———————— 尚缙，年轻有为，才二十五岁就成了司令官，是晋城中的土皇帝。 拥有一个拼好家，努力学着当个好丈夫好父亲。 妻子是强取豪夺来的，就连第一个孩子孩子都不是亲生的。 坏事做多了……居然把他那个胆子小的妻子吓跑了， 抓回来。 把她关在花园洋房里，还在里面铺满地毯。既然一纸婚书都拴不住她，那就生孩子！ 女人一旦有了孩子，就只能认命了。 他很爱他的妻子，但又不懂爱。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa71005bd04d059773e4a8e7bbea7a55~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=2eqGI4tv49yv0tLYp%2BV4P3rj5I0%3D",
-        "url": "https://fanqienovel.com/page/7655210851942534206"
-      },
-      {
-        "title": "阴湿夫君每天装瞎要贴贴",
-        "author": "小豆干宝宝",
-        "reads": "3270",
-        "intro": "先婚后爱 + 装瞎病娇大佬 × 财迷护短天师女主+架空民国奇门 所有人都说容家三少爷瞎了十年、阴沉怪僻，嫁进去就是守活寡。 温书意不在乎，只要容家的账本归她管，守寡就守寡。 新婚夜她刚掀开他蒙眼的黑绸，男人就红着眼眶攥紧她的手腕：“夫人身上好暖，别丢下我……” 她信了，天天哄着，抱着喂药，吹风。直到百乐门露台那一晚——黑绸滑落半寸，她清楚看见那双毫无盲态的眼睛正死死盯着她的唇。 男人索性不装了，扣住她后颈抵上石柱，低头蹭过她耳畔： “夫人，这出瞎子戏我演累了，换你来哄我好不好？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa5b5723e5203f18a4aa13d59722848ea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=nIUqP54RfJWuHcR9BWQIPxhttA0%3D",
-        "url": "https://fanqienovel.com/page/7714702926421167128"
       },
       {
         "title": "错宠，冷面少帅以身赎罪",
         "author": "砚底藏春",
-        "reads": "3244",
+        "reads": "3267",
         "intro": "年上，引导型恋人，年龄差九岁，双洁 少帅，不要！ 求你，不要！” “对不起……” “我会对你负责的。” 沈聿廷浑身燥热灼骨，濒临失控的紧要关头，他残存最后一丝理智猛地回笼。 ...... 他是克己复礼的少帅... 她是怯懦卑微的孤女... 一夜荒唐，尊卑殊途。 他清冷寡淡，克制疏离； 她卑微谨慎，不敢痴心。 可漫漫朝夕，乱世情深。 素来不近人情的少帅，步步沦陷、温柔沉沦。 ...... “阿阮，你是不是嫌我年纪大了。” “沈聿廷，我不要了，我好累啊。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od25a9c12389f4bf249f2f957b4ebf05b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=QIMHtYcoDLGrTl94rSx8H9nZG%2BY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od25a9c12389f4bf249f2f957b4ebf05b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=7zKFty2TGDArjgOZp6%2BNtn8%2FVZo%3D",
         "url": "https://fanqienovel.com/page/7696128612377840665"
+      },
+      {
+        "title": "阴湿夫君每天装瞎要贴贴",
+        "author": "小豆干宝宝",
+        "reads": "3149",
+        "intro": "先婚后爱 + 装瞎病娇大佬 × 财迷护短天师女主+架空民国奇门 所有人都说容家三少爷瞎了十年、阴沉怪僻，嫁进去就是守活寡。 温书意不在乎，只要容家的账本归她管，守寡就守寡。 新婚夜她刚掀开他蒙眼的黑绸，男人就红着眼眶攥紧她的手腕：“夫人身上好暖，别丢下我……” 她信了，天天哄着，抱着喂药，吹风。直到百乐门露台那一晚——黑绸滑落半寸，她清楚看见那双毫无盲态的眼睛正死死盯着她的唇。 男人索性不装了，扣住她后颈抵上石柱，低头蹭过她耳畔： “夫人，这出瞎子戏我演累了，换你来哄我好不好？”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa5b5723e5203f18a4aa13d59722848ea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=vTVcGHHQ5F2wKsofrkfFHGSjaWU%3D",
+        "url": "https://fanqienovel.com/page/7714702926421167128"
+      },
+      {
+        "title": "夺妻入怀，囚之有道",
+        "author": "棉花绯绯",
+        "reads": "3067",
+        "intro": "【强取豪夺+先婚后爱+先甜后虐】 双标多疑疏冷少帅&娇软传统世家小姐 陈怨，因为出生母亲就去世了，被父亲视为眼中钉，取名单字一个“怨”。 她循规蹈矩，乖乖地努力做一个乖女儿，想要努力讨取一丝关爱。 她没想到一次意外，竟然让自己的人生脱离预设。 ———————— 尚缙，年轻有为，才二十五岁就成了司令官，是晋城中的土皇帝。 拥有一个拼好家，努力学着当个好丈夫好父亲。 妻子是强取豪夺来的，就连第一个孩子孩子都不是亲生的。 坏事做多了……居然把他那个胆子小的妻子吓跑了， 抓回来。 把她关在花园洋房里，还在里面铺满地毯。既然一纸婚书都拴不住她，那就生孩子！ 女人一旦有了孩子，就只能认命了。 他很爱他的妻子，但又不懂爱。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa71005bd04d059773e4a8e7bbea7a55~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=NXS4EowuPDw%2BVk8EnaWbjlGEfpo%3D",
+        "url": "https://fanqienovel.com/page/7655210851942534206"
+      },
+      {
+        "title": "谍影，1940",
+        "author": "御剑伊人",
+        "reads": "2932",
+        "intro": "【民国谍战】+【双强拉扯】+【生死搭档】+【对抗路情侣】+【年上】+【反常规套路】+【反派夫妇】+【双向救赎】 超雄情报处长vs交际花情报专家 她是他最危险的同僚，却是他唯一敢托付后背的人。 1937年，淞沪沦陷后的申城已成孤岛。 所有人都说情报处的沈处长和陪都派来的林小姐是申城站最默契的搭档。可只有他们自己知道，默契无间的配合之下，他们都在伺机要了对方的命。 他们的合作，是刀尖上的双人舞，每一步都踩着彼此的命门上。 直到她真的把子弹打进他胸口的那一刻，他只是笑着说了句“林芷音，你他妈才是疯子”。她才知道自己这次彻底栽了..... — “等战争胜利，我娶你” “别等胜利了，现在吧” 从敌后到前线，从申城到浙西，十里洋场最冷血无情的疯狗一次又一次把自己的例外给了最风情万种的赌徒。 杜鹃计划启动，他将叛徒的帽子扣在自己头上，换她的全身而退。 “我沈秋剑会被钉在耻辱柱上，但林芷音可以活在光里了。” 孤岛时期最壮烈的谍恋传奇，十里洋场永不解密的血色档案。 TIPS： 1.双强对抗路，事业型搭档 2.开篇即重逢，冷面学长和他死活想不起来的明艳学妹 3.超雄夫妻无误会，纯目的性攻击",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2occ6c4331cb09a69646f8da64868bdbd4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=gkguh6LdXpMJg9LoDflSCwwPF%2Fo%3D",
+        "url": "https://fanqienovel.com/page/7606160283559529496"
+      },
+      {
+        "title": "盗墓之黄泉的角色扮演",
+        "author": "艾谜娜",
+        "reads": "2800",
+        "intro": "【无CP➕微瓶邪黑花➕原著线➕崩铁世界观入侵➕入侵本土化】 （大改完毕） 濒死的林雨曦被系统转生到盗墓世界，系统给的金手指是角色扮演 但，完美扮演角色后，那个人还会是自己吗？ 黄泉不知道，她忘了很多事情，只记得那把伞很好看，她会一直带着 走出风雪，她又在这个世界中遇到了许多人 繁忙的旅程中她也需要一处休憩的地方 解府，吴山居，喜来眠、黑瞎子的小院子、大金牙的小房子、胡巴一和胖子租的小院、雪莉杨的大洋房他们永远为她敞开 而她也会陪着他们直到生命的尽头 ps：作者重生了，不想让第一本书成为遗憾，改了很多，希望不要出现周树人鲁迅梗 对崩铁体系不理解的，可以理解为十几个古神在搞事情，全部本土化，既然乱成一锅粥就喝了吧 也不知道大家喜欢不喜欢纯故事的同人，我写文比较正经，烂梗啥的不会出现，迪化也没有，感情戏比较淡或者说隐晦，没谈过，请谅解 主角团会不会走上命途我也不确定，但肯定会有奇物出现的（纯自创），也是本土化 均衡大手发力哈，战力会有调整，要按原本战力，那地球和太阳星系，银河系还能存在吗？不过你们放心，泉的战力绝对是本文战力天花板",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o80baf4c4ee777ce9a90437a43f86d7bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=cCcQt%2FOWMZiBS%2F2XNhAWUK07edk%3D",
+        "url": "https://fanqienovel.com/page/7545747049849834520"
       }
     ]
   },
@@ -220,214 +219,213 @@
     {
       "name": "民国言情",
       "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
+        "new_count": 2,
+        "dropped_count": 2,
+        "new_books": [
+          "谍影，1940",
+          "盗墓之黄泉的角色扮演"
+        ],
+        "dropped_books": [
+          {
+            "title": "今古传奇之转房，",
+            "intro": "转房，又名转房婚，丈夫死后，寡妇改嫁给亡夫家的男性亲属。 民国三十六年，三弟高云浩投身革命，不久便传来战死沙场的噩耗。 新婚不久的新娘李素云，贤惠能干，舍不得离开公婆，决意守寡一辈子。 高家父母不忍她"
+          },
+          {
+            "title": "穿越战火遇见你",
+            "intro": "一觉醒来，林溪发现自己坐过了站。 手机没有信号，车厢里的乘客消失得无影无踪，窗外的世界更是陌生得可怕。直到一群持枪士兵闯进列车，她才意识到，自己来到的根本不是熟悉的年代。 战争正在逼近，身份无法查证，"
+          }
+        ],
         "top_risers": [
           {
-            "title": "穿越民国病美人，被九门团宠了",
+            "title": "错宠，冷面少帅以身赎罪",
+            "change": "+4"
+          },
+          {
+            "title": "谍战：我在敌营撒霉运",
             "change": "+2"
           },
           {
-            "title": "换嫁后，狼性少帅夜夜来敲门！",
-            "change": "+1"
-          },
-          {
-            "title": "盗笔：大力出奇迹强制爱理想型",
-            "change": "+1"
+            "title": "穿越民国病美人，被九门团宠了",
+            "change": "+2"
           }
         ],
-        "top_fallers": [
-          {
-            "title": "抗战1938：社恐在民国开宝箱",
-            "change": "-1"
-          },
-          {
-            "title": "穿越三十年代：我靠拼夕夕活下去",
-            "change": "-1"
-          },
-          {
-            "title": "民国佳人",
-            "change": "-1"
-          }
-        ],
+        "top_fallers": [],
         "reads_growth": [
           {
             "title": "穿越1948：烽烟囤货人",
-            "growth": "+7000"
+            "growth": "+5000"
           },
           {
-            "title": "胎穿四六，我和我娘是老乡",
-            "growth": "+4000"
+            "title": "谍战：我在敌营撒霉运",
+            "growth": "+2000"
           },
           {
             "title": "穿越民国病美人，被九门团宠了",
-            "growth": "+3663"
+            "growth": "+2000"
           }
         ],
-        "summary": "《穿越民国病美人，被九门团宠了》排名上升+2位；《穿越1948：烽烟囤货人》阅读量+7000。"
+        "summary": "新增2本上榜；2本掉出（《今古传奇之转房，》、《穿越战火遇见你》）；《错宠，冷面少帅以身赎罪》排名上升+4位；《穿越1948：烽烟囤货人》阅读量+5000。"
       },
       "books": [
         {
-          "title": "今古传奇之转房，",
-          "author": "蝙蝠的眼睛",
-          "reads": "5.6万",
-          "intro": "转房，又名转房婚，丈夫死后，寡妇改嫁给亡夫家的男性亲属。 民国三十六年，三弟高云浩投身革命，不久便传来战死沙场的噩耗。 新婚不久的新娘李素云，贤惠能干，舍不得离开公婆，决意守寡一辈子。 高家父母不忍她年纪轻轻独守空房，更不愿她日后外嫁、家产外流，便做主将她转房给了大伯哥高云霆。 三个月里，李素云与高云霆相敬如宾，日子渐渐有了起色。 她以为，命运终于给了她一条安稳的出路。 可就在这时，已经阵亡的高云浩，竟突然活着回来了。 一纸旧俗，两桩婚事，三个被命运困住的人。 从此，老宅里的每一扇门、每一面墙、每一声沉默，都藏着一段禁忌而又尴尬的爱恨情仇。   简介",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o193336c3e6618c5ad9a045816705c53a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=3%2F7deTA8WMkbqi0rHZ3fMM%2B%2FQf8%3D",
-          "url": "https://fanqienovel.com/page/7647334016424627262"
+          "title": "谍战：我在敌营撒霉运",
+          "author": "黄石英",
+          "reads": "4.7万",
+          "intro": "【无CP谍战+卧底+系统+无痕阴人】 无CP！无CP！无CP！ 穿到民国，开局被追杀。 还成了扫把星本星？！强制她向散播霉运。 撒霉运嘛，撒给谁不是撒，对吧！( ᓀ◞ᓂ..) 听说了吗？ XX大佐突发心梗。 XX弹药库莫名走火连环爆炸。 XX军拉脱了！ 乔小牧捏紧手中丝线……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o143fc6038f580271bf3a5e06f4e0741e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=dL5YWzKXAaF%2B5yaOk%2FpZypzCO1g%3D",
+          "url": "https://fanqienovel.com/page/7695967809532070974"
         },
         {
           "title": "胎穿四六，我和我娘是老乡",
           "author": "周大小姐",
-          "reads": "4.7万",
+          "reads": "4.4万",
           "intro": "（刚开文，剧情是循序渐进的，不会一下子提进度，萌宝妈也算是女主，微群像。） （文中有不符合时代，描写不符合一切，都是我瞎编的，本故事纯属虚构，如有雷同，纯属巧合。） 安然噶了，陈安然又活了。 只是变成了一个小胎儿，然后是一个小婴儿，好消息还有一条狗命。 坏消息，狗屁空间系统金手指通通没有。 不过她能听见她娘说话，只要她娘和她在一起，她娘心里想什么，胚胎期的她都能知道。 娘好像有先知，在父母和生存环境的压力下，带着她和她爹跑到了四九城。 后来她娘成了一名服装厂的缝纫工，她爹成了国营饭店的厨子。 她娘和她爹天天跑出去捡漏，金砖银元老物件儿啥玩意儿都有。 搞的她都想问问她娘是不是老乡？ 可是，她不敢。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o207e283625311eac6b363633b94a2e2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=y5tqxKalCwg0Gbamff4ngOPQOyo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o207e283625311eac6b363633b94a2e2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=UORSDuAfa53Tf5wDDYjvwfqZddo%3D",
           "url": "https://fanqienovel.com/page/7707622998399798297"
-        },
-        {
-          "title": "谍战：我在敌营撒霉运",
-          "author": "黄石英",
-          "reads": "4.5万",
-          "intro": "【无CP谍战+卧底+系统+无痕阴人】 无CP！无CP！无CP！ 穿到民国，开局被追杀。 还成了扫把星本星？！强制她向散播霉运。 撒霉运嘛，撒给谁不是撒，对吧！( ᓀ◞ᓂ..) 听说了吗？ XX大佐突发心梗。 XX弹药库莫名走火连环爆炸。 XX军拉脱了！ 乔小牧捏紧手中丝线……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o143fc6038f580271bf3a5e06f4e0741e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=CHyTHpBLhpz0noWpkU1J%2B2S6qAw%3D",
-          "url": "https://fanqienovel.com/page/7695967809532070974"
         },
         {
           "title": "大小姐她啊重生先刨祖坟",
           "author": "猫胡子卷卷",
-          "reads": "3万",
+          "reads": "3.1万",
           "intro": "贺蕴珍有四个哥哥， 大哥登报和家里脱离关系去闹革命一走十几年，最后被枪毙了。 二哥跟着爹做生意整天嘴里念着的都是钱，不明白的死了。 三哥去当了汉奸谁见了都要骂几句，爹连门都不让他进，被锄奸队打死了。 四哥是个纨绔子弟，整天花天酒地风花雪月，为了救她死了。 前世家里祖坟被鬼子刨了，不知道他们在找什么，从那后她家破人亡，爷爷父母兄弟接连去世。 重生后贺蕴珍想找出家破人亡的真相，她第一件事就是自己先把祖坟刨了，然后接着就是清理门户，但后来才发现，这个家里的每一个人都和她记忆里的不一样……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o614a6c387f5c2514c7be89e803105b83~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=ppiRgLe36D3QYbvd4JYvU3p3NgE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o614a6c387f5c2514c7be89e803105b83~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=SZZknbOQaMt4KBQiQ0zUuSn4kPY%3D",
           "url": "https://fanqienovel.com/page/7701646976831458329"
         },
         {
           "title": "穿越1948：烽烟囤货人",
           "author": "鱿鱼豆豆",
-          "reads": "2.4万",
+          "reads": "2.9万",
           "intro": "李秋涵，1993年生，家传太极八卦掌，父亲军人，母亲中医教授，从小习武学医。三十岁这年，她还在娱乐圈当她的“剧红人不红”二线女星，去旅游买了块玉佩，回国机场被人撞了一下，血滴上去——空间来了。 然后她被黑白无常拉错了魂。身体火化，回不去了。阎王赔偿后，把她往一九四八年一推—— 晋省农村，父母双亡，大哥李秋承刚打死地主儿子抢了金条，带着三个弟妹逃荒一个月刚到京城，原主发烧，她穿了过来。 十四岁的壳子，十七岁的大哥，十岁的弟弟，六岁的小妹。天崩开局。 还好，空间跟着来了，而且能进去了。 行吧。既然穿了，那就先干一票大的。 她推开任意门，输入“海市”，银行钱庄的金条银元美元英镑首饰古董，收。孔宋家四十多座大仓里的物资，全收。 大哥每天跟着三个拉板车拉板车，围城时期，在南锣鼓巷95号院买下东跨院，一家四口搬了进去。 大哥：妹，咱家钱是不是太多了？ 李秋涵：不多，也就上百吨黄金。 大哥：上百吨？ 李秋涵：你安心学开车，剩下的我来。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o63f58e456ffd47c4406b13f1fd9b5f9d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=KM85EPzwDyj7%2FxFPfVMlH49AqPg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o63f58e456ffd47c4406b13f1fd9b5f9d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=hZ5WYgaT4ufTYVN7N0UZREYko%2Fc%3D",
           "url": "https://fanqienovel.com/page/7702743480669310014"
         },
         {
           "title": "第七个新娘沈秀云",
           "author": "黄土地里的向日葵",
-          "reads": "1.5万",
+          "reads": "1.6万",
           "intro": "民国荒僻山沟，邵家接连丧了六房媳妇。 沈秀云身不由己嫁进来。 还没踏进邵家大门，就有人在院门外，给她量身做寿棺、裁寿衣。 人人都说她们命薄，只有沈秀云知道，这大院就是个吃人的牢笼。 怪事一桩接着一桩，慢慢蔓延整个村子。 那些早就入了土、立上牌位的人，竟有人好好地活在暗处。 无处可逃的乱世里，她假装顺从，暗中寻找证据。 要么是下一个后山无名尸；要么，掀翻这一整个吃人的局。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o88bbb0a1c00b8bb3598d0974d0ec6490~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=1A2nEuGlSNvcUnAtYl8sRX4re8M%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o88bbb0a1c00b8bb3598d0974d0ec6490~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=p25fqFVtpOzU8Dmc1Opea08x9fg%3D",
           "url": "https://fanqienovel.com/page/7709800093645278232"
-        },
-        {
-          "title": "绯烬",
-          "author": "许清端",
-          "reads": "1.3万",
-          "intro": "民国鼎新，王朝覆灭，常家失势，弃儒从商，六女皆为联姻棋子。 常依婉在家行五，既不如大姐是嫡长女，备受重视，又不如小妹母亲得势，备受宠爱。 一朝机缘，与军阀世家子弟沈砚衡有了婚约。 沈砚衡身在军阀权门，见惯利益交换，本以为这场婚事不过是寻常的政治博弈，可他看见这个被家族舍弃，温顺内里藏着清醒韧劲的女子，慢慢打破了他原本对婚姻的认知。两人相知相许，穿越烽火，携手并进，在时代的洪流中坚守信仰，最终白头偕老。 小剧场： 常依婉咬了一口他的下巴，以示不满。 “别闹，再闹，我来真的。”沈砚衡本就忍着，经不起撩拨。 常依婉委屈地抽噎了起来。 “我的祖宗，你又怎么了？” 常依婉一个转身，哭道：“男人都是这样，没指望，用得着你的时候就哄啊宠啊的，满足了就做甩手掌柜了，一点也不耐烦！” “我哪有？”沈砚衡凑过去抱她。 常依，拍开他的手，“你前后两副面孔！还不承认。” 沈砚衡笑，起身去捡地上的稠裤，“好好，我去洗。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe513fb661a4513b268a62c4568d4799a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=BawCIyXPLUgPRd2CVCLrvKi9ukc%3D",
-          "url": "https://fanqienovel.com/page/7687192164593306686"
         },
         {
           "title": "穿越民国病美人，被九门团宠了",
           "author": "小渝与彤",
-          "reads": "1.1万",
+          "reads": "1.3万",
           "intro": "民国二十二年，汉口江畔，风雪夜归人。 　　现代跆拳道冠军沈娇，一朝登山踩空，竟魂穿坠入《老九门》的世界，成了个记忆残缺、娇弱不堪的落魄千金。 　　开局身无分文，还撞上了刚屠完帮派、浑身是血的少年杀神——陈皮！ 　　乱世如炉，人命如草。为了活下去，她以一支金簪为饵，缠上了那个刚屠尽仇家、眼神如狼的少年陈皮。 　　起初，陈皮只当她是个随时可以丢弃的钱袋子； 　　后来，她成了他刀尖舔血的岁月里，唯一不敢触碰的软肋。 　　一叶扁舟逆流而上，从汉口到长沙，她以为自己只是乱世里的过客，却不知不觉卷入了九门的惊涛骇浪。 　　张启山的家国大义、二月红的梨园深情、张日山的步步守护、陈皮的偏执占有…… 　　沈娇看着眼前这群跺一跺脚就能让长沙城震三震的男人，默默握紧了拳头： 　　“别爱我，没结果，我只想搞钱回家啊！” 　　当时代的洪流席卷而来，究竟谁能留住这抹不属于这个时代的微光？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe914daf0539f57d0a2aa559805064393~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=5wZER5mSL7oLRQ2WrA4aa02Hbkk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe914daf0539f57d0a2aa559805064393~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=JqO4iA0YDKB9Yjqm8iDOHjeyPYg%3D",
           "url": "https://fanqienovel.com/page/7713963651798928446"
+        },
+        {
+          "title": "绯烬",
+          "author": "许清端",
+          "reads": "1.2万",
+          "intro": "民国鼎新，王朝覆灭，常家失势，弃儒从商，六女皆为联姻棋子。 常依婉在家行五，既不如大姐是嫡长女，备受重视，又不如小妹母亲得势，备受宠爱。 一朝机缘，与军阀世家子弟沈砚衡有了婚约。 沈砚衡身在军阀权门，见惯利益交换，本以为这场婚事不过是寻常的政治博弈，可他看见这个被家族舍弃，温顺内里藏着清醒韧劲的女子，慢慢打破了他原本对婚姻的认知。两人相知相许，穿越烽火，携手并进，在时代的洪流中坚守信仰，最终白头偕老。 小剧场： 常依婉咬了一口他的下巴，以示不满。 “别闹，再闹，我来真的。”沈砚衡本就忍着，经不起撩拨。 常依婉委屈地抽噎了起来。 “我的祖宗，你又怎么了？” 常依婉一个转身，哭道：“男人都是这样，没指望，用得着你的时候就哄啊宠啊的，满足了就做甩手掌柜了，一点也不耐烦！” “我哪有？”沈砚衡凑过去抱她。 常依，拍开他的手，“你前后两副面孔！还不承认。” 沈砚衡笑，起身去捡地上的稠裤，“好好，我去洗。”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe513fb661a4513b268a62c4568d4799a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=Ewz8ACMfSoB0mvupLH%2BdC%2BKViZQ%3D",
+          "url": "https://fanqienovel.com/page/7687192164593306686"
         },
         {
           "title": "抗战1938：社恐在民国开宝箱",
           "author": "菊花鱼",
           "reads": "1万",
           "intro": "【民国+谍战+爱国+宝箱+女主成长文+女主无CP+日常生活】 　　她，一名来自2026年社恐大二学生，十九岁，本来趁着暑假在家里面宅着打游戏，结果迷迷糊糊的睡着了，醒来的时候身上穿着像是民国时候的学生装扮，而且还躺在破庙里面。 　　她，张静，穿越了，穿越到了1938年，而且还是身穿。 　　她只是一个普通人，怎么在这1938年活下去，不过还好有金手指相助，她能看到地上的宝箱，打开宝箱之后可以获得宝箱里面的物品，但是宝箱并不知道会出现在哪儿，全凭借运气。 　　可是她没想到她这个小人物竟然在这个大时代搅动风云。 　　果党，小鬼子，红党，汉奸，武工队……，各方势力，识人不清会让人满盘皆输，看一个社恐如何在这民国活下去。 张静宝箱开的越来越多，物资越来越多，便将物资卖给老百姓，红党，果党，甚至用小鬼子的脑袋能给她换物资，一个社恐在民国掀起来风浪。 女主是慢慢成长的，日常向，女主的金手指不会透露出去",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oacbc02cd0b4f23d6be3aab63bbf88763~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=M5OZk7wMHHQmxmrzyRiT3ioavL0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oacbc02cd0b4f23d6be3aab63bbf88763~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=apFGkeOzqa2VlCTPACCAY62ApH8%3D",
           "url": "https://fanqienovel.com/page/7698206486685551641"
         },
         {
           "title": "穿越三十年代：我靠拼夕夕活下去",
           "author": "菊花鱼",
-          "reads": "8820",
+          "reads": "8657",
           "intro": "【胎穿+民国+谍战+拼夕夕+年代+无cp】 　　她叫夏月，今年十八岁，出生于1919年的六月份，她的母亲父亲嫌弃她是一个女娃。 　　上辈子，她出生于2000年，2015年考上高中，但是母亲和父亲以女孩子上什么高中为由，她并未踏进高中校园，而是进了工厂打工，但是钱也全落在妈妈手里面，后来终于在2018年的时候她成年了，她带着身份证离开家乡，再也没回去过，她进过厂，当过海底捞的服务员，干过月嫂，可是谁想到最后竟然在2025年的时候查出来胃癌晚期，晚期，没那么多钱，她选择了放弃治疗，后来在2026年的时候离世。 　　再次醒来，竟然回到了娘胎里面。 　　她来到民国，虽然是活在上海滩，可是上海滩的浮华和她没什么关系，毕竟她爹只是上海滩码头的一个卸货工人，她生母离世，后来父亲另娶她人，生下了一个弟弟，而且有继母还带过来一个妹妹。 　　1937年冬天小鬼子打进南京城，她趁机和所谓的爹还有继母分开，来到之前她在租界租下来的房子住下来，在租界女扮男装给饭店送送饭赚些辛苦钱。 　　可是没想到在1938年大年初一的时候，她竟然拥有了拼夕夕商城。 她没想当什么英豪，只想好好活着。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0e0a32cdf988f433d8e2c2080b97f14b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527177&x-signature=NaTMllQTcAI2WYt4KqzLPz%2FIYyw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0e0a32cdf988f433d8e2c2080b97f14b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=Jbkyd%2FCp3IqAAM9yrL6XpjnMWnU%3D",
           "url": "https://fanqienovel.com/page/7645533458453761086"
         },
         {
           "title": "柏林之外",
           "author": "99个钟头",
-          "reads": "7128",
+          "reads": "7029",
           "intro": "【架空ww2＋中德恋＋求生＋世界和平】 排雷：非穿越，女主只是个普通留德女孩，无上帝视角，会胆小会冲动，有点虐。 留德女学生×国防军军官（男1）×党卫队军官（男2） 柏林的狂热，波兰的鲜血，巴黎的夜色，北非的陨落，东线的沉寂，毁掉的家庭…战争留下的是无声的泪水。 我的爱人，我们从不曾遗忘彼此，你何时能够回到我的身边？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2390990323440f55c5faa1fd995a7d43~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=4SodvtpEBw9X9CDG4r8D6rabqLM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2390990323440f55c5faa1fd995a7d43~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611303&x-signature=VtOTIH2az6lRD5Vb3NDxb82WBas%3D",
           "url": "https://fanqienovel.com/page/7665685123857140760"
         },
         {
           "title": "睁眼死后第七年，误惹军阀小叔叔",
           "author": "程璟知",
-          "reads": "6634",
+          "reads": "6447",
           "intro": "|现代言情|强取豪夺|极致占有欲|体型差|双C 暴徒军阀大佬✖️老实人落魄千金 民国九年，十八岁的温灿灿溺水而亡，再睁眼竟来到七年后。 开局沦为被拐少女，将被卖去风月堂子。 为自救，她主动向人牙子提出，问家里要万块大洋做赎金换自己清白离开。 打电话给家里，被骂：“冒充死人，不怕半夜鬼敲门啊？” 绝境之下，温灿灿打给了那个刀尖上舔血杀人不眨眼的战九骁。 她哭着说：“小叔叔，你可能不记得我了，但我真的遇到麻烦了。 我需要一万块大洋才能活命，你可以借给我吗？” 电话那头一片死寂。 听筒隔了许久，一道熟悉又陌生的危险嗓音，低冷传来：“温灿灿。” - 人人皆知江北暴徒军阀战九骁最恨富商温家。 七年前温父暗算谋害战家，若非温家随后遭遇爆炸覆灭，他定然让温家全家生不如死。 而死而复生的温灿灿，却主动送到他面前… - 后来，温灿灿逃去国外。 巴黎街头，男人偏执步步紧逼。 温灿灿声音颤抖：“我知道我阿爸对不起你，你恨我。 你给我个痛快，杀了我吧！” 男人眼底猩红：“所以你觉得你肚子里那个小东西，是因为我恨你才有的？ 没良心的小东西，白疼你了！” - 「全世界的通天神，感情里的下等人」",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o487f5885ae09120ce1b5a6e13e379abf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=HbcHx3ImR73tK3q0AB7aJ0TZhc0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o487f5885ae09120ce1b5a6e13e379abf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=cttfYm6Qv2f8E6NUpYA%2F0lQtKuE%3D",
           "url": "https://fanqienovel.com/page/7693474840447028248"
         },
         {
           "title": "换嫁后，狼性少帅夜夜来敲门！",
           "author": "云兮希",
-          "reads": "6140",
+          "reads": "5893",
           "intro": "一睁眼，沈允禾穿成了书中和自己同名同姓的笨蛋美人，被丈夫谢景尧一碗保胎药打掉孩子的现场。 书里，原身又美又笨，和大帅府的二少爷有婚约；原身的嫡姐沈佩瑶和大帅府长子谢景尧有婚约。 沈佩瑶留洋归来的接风宴上，沈允禾和谢景尧同时被下药，被谢沈两家捉奸在床，人证物证都指向原身，是她自导自演给自己和谢景尧下的药。 沈佩瑶在捉奸现场提出解除婚约。 谢大帅提出：换娶换嫁，谢景尧娶沈允禾，二少娶沈佩瑶。 沈家两个女儿同一天嫁进了大帅府，轰动全城。 婚后，原身发现自己怀孕了。怀孕三个多月时，被谢景尧送的一碗保胎药打掉了肚子里的孩子。 原身流产，谢景尧去了前线，活不见人死不见尸。原身，被嫡姐打包卖给敌军头目做军妓，拔枪自尽。 这也太惨了吧！ 沈允禾现在的处境是刚刚流产大出血。 她要想改变剧情，为了离婚保命，沈允禾反套路操作。 可是这男人根本不听话。 沈允禾打他白月光，他递刀。 沈允禾挑拨他们兄弟关系，他点头。 沈允禾一狠心给谢景尧下药，找男人抓把柄，结果怎么把自己给坑进去了？ 沈允禾扶着腰，气急败坏，“谢景尧，你到底什么时候离婚？我不玩了。” 谢景尧轻笑，“不玩怎么生娃？继续。” “……” 沈允禾算是看明白了，这疯批就是一头狼子野心的狼狗。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd26b52546948adff44384bb7382d3af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=5kZN47QiJESe%2FZqT6wsA8DtHY4M%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd26b52546948adff44384bb7382d3af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=dSVbP%2BqIrMJcTDdsz54zjRv6gQA%3D",
           "url": "https://fanqienovel.com/page/7693474361092607038"
         },
         {
           "title": "民国佳人",
           "author": "今天断更",
-          "reads": "5745",
+          "reads": "5473",
           "intro": "【双洁・强娶豪夺・先婚后爱・民国乱世・家国大义】 留洋千金 🆚 军阀少将 温知妤是温家四姨太的女儿，在美国求学，日子清净。 直到父亲一封假信，将她骗回故土，拿她做筹码，去换温家在上海的泼天富贵。 她早看透了父亲和大太太的嘴脸，索性将计就计，准备带着亲娘远走高飞。 却不料，一场酒会，她被军阀少将陆时衍盯上了。 他缠着她，追着她，非她不娶。 当山河破碎，日寇入侵，国家飘摇，陆家满门忠烈。 她从没想过，自己会和他同生共死，一起抗日，共赴这乱世烽火……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o004c13a8a593e70244ed6a001088d165~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=IhQI3KtQzAhmibHa8%2BKONG%2BV%2B3A%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o004c13a8a593e70244ed6a001088d165~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=jRv7G70n6gG3qycf7bFA%2BCHzzwY%3D",
           "url": "https://fanqienovel.com/page/7661079024998812697"
         },
         {
           "title": "女帅的忠犬，欲又野",
           "author": "水芸豆",
-          "reads": "5517",
+          "reads": "4832",
           "intro": "【民国言情＋军阀＋年下＋双强＋HE＋双洁】 女主：狠厉孤傲＋军阀少帅大小姐（秦时月） 男主：年下忠犬＋青帮不受宠少爷（萧青野） 【简介】 蓉城易主，军阀秦家强势入城。 青帮为求巴结，将不受宠的女儿萧青岚打包送进秦府做小。 为护孪生妹妹，萧青野收敛锋芒，成了秦家大小姐秦时月的司机保镖。 初见，秦时月冷眼睥睨，将他当个随时可弃的玩意儿。 “想留在秦家，就收起你的爪子，乖乖给我当条狗。” 直到一次次的纠缠沦陷，野犬发了疯。 他，既要为母报仇，覆灭萧家，掌控青帮。 也要，手摘玄月，与她纠缠沉沦。 是她的放纵，还是他的救赎？ 乱世烽火....... 最终月亮落于荒原之上。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7487511516c734b412adca760050791b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=ySp%2Bit5c6S97EjxDt1wivRlP738%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7487511516c734b412adca760050791b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=f3vCKEUsaAT0RKPlnrT4eyU9qyk%3D",
           "url": "https://fanqienovel.com/page/7701974769964436542"
         },
         {
           "title": "盗笔：大力出奇迹强制爱理想型",
           "author": "要长高呀",
-          "reads": "3778",
+          "reads": "3649",
           "intro": "「粘人乐观爱演作精入室抢劫的女主+生理性喜欢+CP张起灵」 沈知宜死了又活了。 以为是自己死后的臆想，地府给的福利，愣是没想到自己能活，遇上了个哪哪都看顺眼的男人！！ 在她的臆想幻境之中她就是老大，她做主，人生不过须臾，食色性也，人之本色。 遇上了，他就跑不了了。 一句，“美人，你跑不掉了。” 就此中药的张起灵与刚恢复健康想要就要得到的沈知宜命运交织在一起了。 起初的张起灵被小祖宗给缠上。 恨透了那些给他下药的人，这是他的报应。 结婚有什么好处至今没感觉到！！ 变成了小祖宗很爱粘人，特别喜欢把他的身体当滑梯…… 还喜欢亲他，经常糊他一脸口水。 虽然娇气爱作但……有点可爱。 害怕的有很多还爱带他去体验各种新奇的体验。 包括但不限于爱演戏他出门直接上演负心汉抛弃妻子的情节，他有点接不住。 “我怀孕了！！” 张起灵：那个是胃。 山上采蘑菇，虽然吃到了毒蘑菇，但是没关系缓缓还能活…… 沈知宜想体验密室逃脱，张起灵表示小case，随便找个墓就可以体验，结果全程她闭着眼八爪鱼般抱着他，但这样不就没有体验？他不太明白，但他会执行 ooc！！突发奇想的灵感，当清冷孤独小哥遇上入室抢劫般黏人精女主。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o846d5e88d18bc1d8ba50ea7492dd5fdc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=zTCT8mPb2J4FCl%2F5BXp46QGG0Go%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o846d5e88d18bc1d8ba50ea7492dd5fdc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=E96Y7NUx9%2BnFMDKjr8npAoqlGLo%3D",
           "url": "https://fanqienovel.com/page/7674592207512275993"
-        },
-        {
-          "title": "穿越战火遇见你",
-          "author": "许埃",
-          "reads": "3573",
-          "intro": "一觉醒来，林溪发现自己坐过了站。 手机没有信号，车厢里的乘客消失得无影无踪，窗外的世界更是陌生得可怕。直到一群持枪士兵闯进列车，她才意识到，自己来到的根本不是熟悉的年代。 战争正在逼近，身份无法查证，连她口中的故乡都不存在。走投无路之下，她只能抓住那个将她从雪地里带回来的男人——北方诸共和国将军阿列克谢。 林溪最初只想借他的庇护活下去。 可她不知道，从他允许她叫出“阿列克谢”这个名字开始，有些东西就已经慢慢失控。 一个来自和平年代，一个属于战争。 而他们之间，隔着的也从来不只是一百年的时间。 新人来也，因为找不到同题材的小说，所以自腿割肉。题材是架空的，但是你们懂得只是换了个皮，这样比较无风险一点！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2108c5769b379039ccd1d8c0b4b09fae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=CFZBcbdEz3vQ0IvJFJVW18QJkTg%3D",
-          "url": "https://fanqienovel.com/page/7676097177139022910"
-        },
-        {
-          "title": "夺妻入怀，囚之有道",
-          "author": "棉花绯绯",
-          "reads": "3283",
-          "intro": "【强取豪夺+先婚后爱+先甜后虐】 双标多疑疏冷少帅&娇软传统世家小姐 陈怨，因为出生母亲就去世了，被父亲视为眼中钉，取名单字一个“怨”。 她循规蹈矩，乖乖地努力做一个乖女儿，想要努力讨取一丝关爱。 她没想到一次意外，竟然让自己的人生脱离预设。 ———————— 尚缙，年轻有为，才二十五岁就成了司令官，是晋城中的土皇帝。 拥有一个拼好家，努力学着当个好丈夫好父亲。 妻子是强取豪夺来的，就连第一个孩子孩子都不是亲生的。 坏事做多了……居然把他那个胆子小的妻子吓跑了， 抓回来。 把她关在花园洋房里，还在里面铺满地毯。既然一纸婚书都拴不住她，那就生孩子！ 女人一旦有了孩子，就只能认命了。 他很爱他的妻子，但又不懂爱。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa71005bd04d059773e4a8e7bbea7a55~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=2eqGI4tv49yv0tLYp%2BV4P3rj5I0%3D",
-          "url": "https://fanqienovel.com/page/7655210851942534206"
-        },
-        {
-          "title": "阴湿夫君每天装瞎要贴贴",
-          "author": "小豆干宝宝",
-          "reads": "3270",
-          "intro": "先婚后爱 + 装瞎病娇大佬 × 财迷护短天师女主+架空民国奇门 所有人都说容家三少爷瞎了十年、阴沉怪僻，嫁进去就是守活寡。 温书意不在乎，只要容家的账本归她管，守寡就守寡。 新婚夜她刚掀开他蒙眼的黑绸，男人就红着眼眶攥紧她的手腕：“夫人身上好暖，别丢下我……” 她信了，天天哄着，抱着喂药，吹风。直到百乐门露台那一晚——黑绸滑落半寸，她清楚看见那双毫无盲态的眼睛正死死盯着她的唇。 男人索性不装了，扣住她后颈抵上石柱，低头蹭过她耳畔： “夫人，这出瞎子戏我演累了，换你来哄我好不好？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa5b5723e5203f18a4aa13d59722848ea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=nIUqP54RfJWuHcR9BWQIPxhttA0%3D",
-          "url": "https://fanqienovel.com/page/7714702926421167128"
         },
         {
           "title": "错宠，冷面少帅以身赎罪",
           "author": "砚底藏春",
-          "reads": "3244",
+          "reads": "3267",
           "intro": "年上，引导型恋人，年龄差九岁，双洁 少帅，不要！ 求你，不要！” “对不起……” “我会对你负责的。” 沈聿廷浑身燥热灼骨，濒临失控的紧要关头，他残存最后一丝理智猛地回笼。 ...... 他是克己复礼的少帅... 她是怯懦卑微的孤女... 一夜荒唐，尊卑殊途。 他清冷寡淡，克制疏离； 她卑微谨慎，不敢痴心。 可漫漫朝夕，乱世情深。 素来不近人情的少帅，步步沦陷、温柔沉沦。 ...... “阿阮，你是不是嫌我年纪大了。” “沈聿廷，我不要了，我好累啊。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od25a9c12389f4bf249f2f957b4ebf05b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798527181&x-signature=QIMHtYcoDLGrTl94rSx8H9nZG%2BY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od25a9c12389f4bf249f2f957b4ebf05b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=7zKFty2TGDArjgOZp6%2BNtn8%2FVZo%3D",
           "url": "https://fanqienovel.com/page/7696128612377840665"
+        },
+        {
+          "title": "阴湿夫君每天装瞎要贴贴",
+          "author": "小豆干宝宝",
+          "reads": "3149",
+          "intro": "先婚后爱 + 装瞎病娇大佬 × 财迷护短天师女主+架空民国奇门 所有人都说容家三少爷瞎了十年、阴沉怪僻，嫁进去就是守活寡。 温书意不在乎，只要容家的账本归她管，守寡就守寡。 新婚夜她刚掀开他蒙眼的黑绸，男人就红着眼眶攥紧她的手腕：“夫人身上好暖，别丢下我……” 她信了，天天哄着，抱着喂药，吹风。直到百乐门露台那一晚——黑绸滑落半寸，她清楚看见那双毫无盲态的眼睛正死死盯着她的唇。 男人索性不装了，扣住她后颈抵上石柱，低头蹭过她耳畔： “夫人，这出瞎子戏我演累了，换你来哄我好不好？”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa5b5723e5203f18a4aa13d59722848ea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=vTVcGHHQ5F2wKsofrkfFHGSjaWU%3D",
+          "url": "https://fanqienovel.com/page/7714702926421167128"
+        },
+        {
+          "title": "夺妻入怀，囚之有道",
+          "author": "棉花绯绯",
+          "reads": "3067",
+          "intro": "【强取豪夺+先婚后爱+先甜后虐】 双标多疑疏冷少帅&娇软传统世家小姐 陈怨，因为出生母亲就去世了，被父亲视为眼中钉，取名单字一个“怨”。 她循规蹈矩，乖乖地努力做一个乖女儿，想要努力讨取一丝关爱。 她没想到一次意外，竟然让自己的人生脱离预设。 ———————— 尚缙，年轻有为，才二十五岁就成了司令官，是晋城中的土皇帝。 拥有一个拼好家，努力学着当个好丈夫好父亲。 妻子是强取豪夺来的，就连第一个孩子孩子都不是亲生的。 坏事做多了……居然把他那个胆子小的妻子吓跑了， 抓回来。 把她关在花园洋房里，还在里面铺满地毯。既然一纸婚书都拴不住她，那就生孩子！ 女人一旦有了孩子，就只能认命了。 他很爱他的妻子，但又不懂爱。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaa71005bd04d059773e4a8e7bbea7a55~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=NXS4EowuPDw%2BVk8EnaWbjlGEfpo%3D",
+          "url": "https://fanqienovel.com/page/7655210851942534206"
+        },
+        {
+          "title": "谍影，1940",
+          "author": "御剑伊人",
+          "reads": "2932",
+          "intro": "【民国谍战】+【双强拉扯】+【生死搭档】+【对抗路情侣】+【年上】+【反常规套路】+【反派夫妇】+【双向救赎】 超雄情报处长vs交际花情报专家 她是他最危险的同僚，却是他唯一敢托付后背的人。 1937年，淞沪沦陷后的申城已成孤岛。 所有人都说情报处的沈处长和陪都派来的林小姐是申城站最默契的搭档。可只有他们自己知道，默契无间的配合之下，他们都在伺机要了对方的命。 他们的合作，是刀尖上的双人舞，每一步都踩着彼此的命门上。 直到她真的把子弹打进他胸口的那一刻，他只是笑着说了句“林芷音，你他妈才是疯子”。她才知道自己这次彻底栽了..... — “等战争胜利，我娶你” “别等胜利了，现在吧” 从敌后到前线，从申城到浙西，十里洋场最冷血无情的疯狗一次又一次把自己的例外给了最风情万种的赌徒。 杜鹃计划启动，他将叛徒的帽子扣在自己头上，换她的全身而退。 “我沈秋剑会被钉在耻辱柱上，但林芷音可以活在光里了。” 孤岛时期最壮烈的谍恋传奇，十里洋场永不解密的血色档案。 TIPS： 1.双强对抗路，事业型搭档 2.开篇即重逢，冷面学长和他死活想不起来的明艳学妹 3.超雄夫妻无误会，纯目的性攻击",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2occ6c4331cb09a69646f8da64868bdbd4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=gkguh6LdXpMJg9LoDflSCwwPF%2Fo%3D",
+          "url": "https://fanqienovel.com/page/7606160283559529496"
+        },
+        {
+          "title": "盗墓之黄泉的角色扮演",
+          "author": "艾谜娜",
+          "reads": "2800",
+          "intro": "【无CP➕微瓶邪黑花➕原著线➕崩铁世界观入侵➕入侵本土化】 （大改完毕） 濒死的林雨曦被系统转生到盗墓世界，系统给的金手指是角色扮演 但，完美扮演角色后，那个人还会是自己吗？ 黄泉不知道，她忘了很多事情，只记得那把伞很好看，她会一直带着 走出风雪，她又在这个世界中遇到了许多人 繁忙的旅程中她也需要一处休憩的地方 解府，吴山居，喜来眠、黑瞎子的小院子、大金牙的小房子、胡巴一和胖子租的小院、雪莉杨的大洋房他们永远为她敞开 而她也会陪着他们直到生命的尽头 ps：作者重生了，不想让第一本书成为遗憾，改了很多，希望不要出现周树人鲁迅梗 对崩铁体系不理解的，可以理解为十几个古神在搞事情，全部本土化，既然乱成一锅粥就喝了吧 也不知道大家喜欢不喜欢纯故事的同人，我写文比较正经，烂梗啥的不会出现，迪化也没有，感情戏比较淡或者说隐晦，没谈过，请谅解 主角团会不会走上命途我也不确定，但肯定会有奇物出现的（纯自创），也是本土化 均衡大手发力哈，战力会有调整，要按原本战力，那地球和太阳星系，银河系还能存在吗？不过你们放心，泉的战力绝对是本文战力天花板",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o80baf4c4ee777ce9a90437a43f86d7bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798611306&x-signature=cCcQt%2FOWMZiBS%2F2XNhAWUK07edk%3D",
+          "url": "https://fanqienovel.com/page/7545747049849834520"
         }
       ]
     }

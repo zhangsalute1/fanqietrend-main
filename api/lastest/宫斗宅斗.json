@@ -1,92 +1,101 @@
 {
   "type": "宫斗宅斗",
-  "date": "2026-12-25",
-  "prev_date": "2026-12-24",
+  "date": "2026-12-26",
+  "prev_date": "2026-12-25",
   "category": {
     "name": "宫斗宅斗",
     "trend": {
-      "new_count": 1,
-      "dropped_count": 1,
+      "new_count": 2,
+      "dropped_count": 2,
       "new_books": [
-        "清穿：清冷四爷夜夜娇哄"
+        "太傅他悔不当初",
+        "皇后和她的忠犬九千岁"
       ],
       "dropped_books": [
         {
-          "title": "重生！战神的糟糠前妻一胎四宝了",
-          "intro": "苏玖月重生了，意外解锁灵泉空间！ 手里攥着和离圣旨，她狠狠敲了皇家一笔补偿，果断离开战神万沧澜，成了京城人人耻笑的战神糟糠前妻。 两年后，天下大旱，北境狼烟四起。已经夺嫡成功、登顶太子的战神万沧澜领兵"
+          "title": "咸鱼贵妃她把后宫卷成了喜剧",
+          "intro": "轻松搞笑+反套路+降维打击+甜宠 武将世家出身的武星星，进宫选秀那天只想做个混吃等死的咸鱼，结果殿前打了个饱嗝，竟被失眠暴躁的皇上错指为贵妃。入宫后，面对满宫精通琴棋书画、绿茶白莲花属性拉满的妃嫔们，"
+        },
+        {
+          "title": "重生之庶女谋士",
+          "intro": "沈玉钗是宁王侧妃，替宁王献计夺权，机关算尽，最后换来的是宁王妃的一杯鸩酒，和死前的一句嘲弄： 　　“你身后空无一人，我身后有父兄，有手握实权的亲族。” 　　重生十五岁，她回到沈家进京前夕。 　　嫡姐的"
         }
       ],
       "top_risers": [
+        {
+          "title": "裴贵妃",
+          "change": "+3"
+        },
         {
           "title": "穿越千年，只为与君识",
           "change": "+3"
         },
         {
-          "title": "再折金钗",
-          "change": "+2"
-        },
-        {
-          "title": "清穿：九爷，九福晋又又又有喜啦",
-          "change": "+2"
+          "title": "三夫临门：为她，个个红了眼",
+          "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "三夫临门：为她，个个红了眼",
-          "change": "-2"
+          "title": "再折金钗",
+          "change": "-3"
         },
         {
-          "title": "重生之庶女谋士",
+          "title": "丰腴通房又怀了，绝嗣世子哄娃中",
+          "change": "-3"
+        },
+        {
+          "title": "皇兄的金丝雀",
           "change": "-2"
         }
       ],
       "reads_growth": [
         {
-          "title": "坏了，穿成疯批权臣早夭的长子了",
-          "growth": "+1.0万"
-        },
-        {
           "title": "裴贵妃",
-          "growth": "+7000"
+          "growth": "+6000"
         },
         {
           "title": "继妹算计我嫁妆，反手送她好姻缘",
-          "growth": "+3000"
+          "growth": "+2000"
+        },
+        {
+          "title": "穿越千年，只为与君识",
+          "growth": "+2000"
         }
       ],
-      "summary": "新增1本上榜；1本掉出（《重生！战神的糟糠前妻一胎四宝了》）；《穿越千年，只为与君识》排名上升+3位；《坏了，穿成疯批权臣早夭的长子了》阅读量+1.0万。"
+      "summary": "新增2本上榜；2本掉出（《咸鱼贵妃她把后宫卷成了喜剧》、《重生之庶女谋士》）；《裴贵妃》排名上升+3位；《裴贵妃》阅读量+6000。"
     },
     "books": [
       {
         "title": "坏了，穿成疯批权臣早夭的长子了",
         "author": "你的小阿茶",
-        "reads": "30.6万",
+        "reads": "30.4万",
         "intro": "前排预警：架空王朝，一锅乱炖，勿考据 养崽甜宠文 ———————— 杨谨，字慎诚。 康朝第一疯批权臣。 能把死皇帝从坟里刨出来踩的那种疯。 能毒杀幼帝、三年换五帝的那种权臣。 这种天选大Boss的设定，可以是任何人，但不能是我爹！！ …… 杨祐穿越了。 A省高考文科状元溺水猝死，咻一下，穿越到了康朝。 坏消息，睁开眼那个长得挺帅但对着他嘬嘬嘬的狗男人，就是威名赫赫的杨慎诚。 更坏的消息，他是头胎。 按照历史记载，他只能活到十岁。 chovy！ 这还穿越个什么劲？！ 于是杨祐摆了，主打一个干啥啥不行，学啥啥不会。 他坚信只要够傻就没人管得了他！ 直到有一天，他玩泥巴玩得好好的。 杨慎诚蹲在地上，语气冷漠：“行了，别装了。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2893f99b9ea6ddff7019e390c59853dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=08PR6Jd8ZkiNP6aXtlrgRHngkd0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2893f99b9ea6ddff7019e390c59853dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=aV9YlB5Kgrw4PKj4ACiZE9LZ9PM%3D",
         "url": "https://fanqienovel.com/page/7707464422612012056"
       },
       {
         "title": "一吻破戒，清贵名士步步沉沦",
         "author": "魏殊",
-        "reads": "23.3万",
+        "reads": "23.2万",
         "intro": "[爆汁甜+伪偷情+无极品+男主超级恋爱脑+双向奔赴+双洁] 一场车祸，魏安雪和表哥表嫂齐齐穿越。 一落地，她就和表哥躺在一张床上，双双中药，吓得他们赶紧各寻“解药”。 古寺花海，药性爆发时，她强推了梦游的清流名士颜矜，一吻乱了君心。 然而阴差阳错、乌龙叠加，颜矜彻底误会她是表哥的新婚妻子。 颜矜生来清贵，少年登科。世间荣华、声名皆于他唾手可得。唯独魏安雪，是他的求不得、舍不下。 明知该避嫌远之，他却贪恋成痴，为她破例，为她逾矩，为她抛弃礼教家规，甘愿做见不得人的外室。 甚至借着梦游发作，一次次寻到她身旁，引她怜惜，求她垂怜，只想让她把目光多分给他一点…… （误会是为了恋爱更刺激，无虐点不狗血，一切为了更甜蜜的“伪偷情”，不甜不刺激来打我哈哈。）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odf6b5a4ea355fce60c698f7ee08cc76c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=GrUGyKrGmUM0r66gHXbQjP8Lm2c%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odf6b5a4ea355fce60c698f7ee08cc76c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=YfOuY8IJ1r9kNKasgK%2BthpgEK6w%3D",
         "url": "https://fanqienovel.com/page/7686692686861978648"
       },
       {
         "title": "被退婚三年后，姜姑娘回京了",
         "author": "明月落枝",
-        "reads": "20.8万",
+        "reads": "19.9万",
         "intro": "【坚韧小白兔vs腹黑大将军+男二上位+全家追妻火葬场+破镜不重圆+宅斗爽文】 被太子退婚后的第三年，姜好从炼狱活着回到了皇城。 回城第一日，见到的却是亲手将她推进地狱的前未婚夫。 男人高高在上站在她面前，“姜好，你变了。” 她是变了，变得沉默寡言，心如死灰。 十四五岁的姜好，曾是东京城里人人羡慕的未来太子妃。 她骄纵任性，明媚张扬，除了太子，谁也瞧不上。 直到及笄宴上，她不小心杀了人，犯了错，被太子退婚。 也是那时，她才知道，原本要与她生生世世白头偕老的人其实另有所爱。 一夜之间，忽然什么都变了。 她不再风光无两，被剥去未来太子妃的头衔，一时卑微如尘。 太子嫌她心狠手辣，亲口下令，将她发配到西洲罪奴营。 三年后，她与他再次相见。 他有妻有子，人生圆满，还笑着施舍说，“姜好，孤为你赐婚，可好？” 好，怎么不好？ 姜好已不是当年的姜好。 她瘸了腿，毁了容，瘦得只剩一把骨头。 卑微跪下给前未婚夫行大礼，叩谢太子大恩。 …… 李乘霄总以为他对姜好仁至义尽，亲自为她赐婚。 直到她当真嫁了人，身怀六甲站在另一个男人身边，被养得花容月貌，娇憨可爱。 他恍惚间追悔莫及，恨不能直接将人抢回身边，“阿好，孤才是你最爱的人！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o92e22c3a008e19bfe628b11cd553bacf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=o3EanNPrxI5uhRpihYp3QlGK2gc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o92e22c3a008e19bfe628b11cd553bacf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=WfBGYFGEs8LxSSUpvXo8JoiH0z0%3D",
         "url": "https://fanqienovel.com/page/7698643651303312446"
       },
       {
         "title": "表妹入宫即宠妃，帝王哄她登凤位",
         "author": "兔子青菜",
-        "reads": "15万",
+        "reads": "14.7万",
         "intro": "【极限拉扯+好孕多子➕开篇独宠+攻心训狗+走肾走心】 【乖媚娇纵表妹贵妃 vs 腹黑白切黑帝王】 林昔，当朝第一跋扈贵妃。 爹是丞相，哥是将军，姑母是太后，入宫即宠妃，五年连生四子，满宫无人敢惹。 皇上表哥得哄着，皇后娘娘被踩着。 坊间都说陛下被贵妃蒙蔽双眼，迟早要成昏君。 只有林昔清楚，这份恩宠背后藏了多少算计。 但她毫不畏惧，反正她是表妹被宠着。 既然陛下喜欢演深情，那她何乐而不为？ 她只要堂堂天子，心甘情愿做她的狗。 —— 对于林昔这位娇纵手段浅薄表妹，周聿绕一开始只想利用，不投入任何真情。 他表面恩宠，实则时刻告诫自己只是做戏，嘴上哄着，心里防着。 但奈何表妹不仅勾人还好孕，一不留神孩子便生了四个。 再不留神，就是放在心尖上宠，怕她受委屈，怕她被欺负，怕她不再爱他。 —— 再后来，得知这位娇娇表妹心中另有他人，对他的爱不过也是装的。 帝王彻底破防，偏执红眼。 当初他嫌她胸无点墨，如今她多瞧旁人一眼，他便彻夜难眠。 龙袍铺地，俯首称臣，陛下他甘愿做狗，哄贵妃娘娘登凤位。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0490b7fdc4e42add62082fb87eb0c045~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=1JBGBVV2R3JQHJbton9bycwzDhw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0490b7fdc4e42add62082fb87eb0c045~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=iWu8QzuRzq7VLmP9cItTKi5YEhA%3D",
         "url": "https://fanqienovel.com/page/7341026657215450136"
       },
       {
@@ -94,79 +103,79 @@
         "author": "咸鱼头子",
         "reads": "12.8万",
         "intro": "[娇纵直球妹宝vs冷戾实权帝王] [非双洁+真假千金+帝王宠妃+强取豪夺] 近日京城有两桩趣事：一是永昌侯府那位骄纵貌美的大小姐竟是个鸠占鹊巢的假千金！ 二便是重阳宴上，太子与卫家世子为一美人大打出手。 事后，两人被陛下训斥责罚。 至于那美人，则被召进了后宫。 好巧不巧，叶宝枝，就是那倒霉美人和假千金！ 她生得仙姿玉貌，花容月色，本该寻得如意郎君，荣华富贵一生，却在短短几日身份一落千丈，名声尽毁。 眼看就要被赶出京城，圣旨一下，她立马收拾包袱进宫去了！ - 起初，后妃们并不将她放在眼里。 只因其美则美矣，实在骄纵。 仗着美貌嚣张跋扈，任性妄为，一不顺心就闹、就告状，闹得后宫鸡犬不宁。 更何况还是个红颜祸水，惹得太子与卫世子相争。 如此祸害，迟早被陛下厌弃。 于是她们等啊等，等到叶宝枝步步高升，等到她宠冠六宫，最后等来了一纸诏书—— 叶宝枝被封为了皇后！ - 祁钧，大祁王朝手段狠厉、大权在握的帝王，女色于他而言可有可无。 对于太子为一女人险些昏了头之事，他不满，且不屑。 为断绝太子念想，他索性一纸诏书将人纳进了后宫。 起初只觉其过分美貌了些，后见其实在有趣，便不自觉偏宠了几分。 只是宠着宠着，不小心把人宠成了皇后。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa9a5013e1fc45f6c58e3b3f9129064d5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=krTFeEuaZniCGCCmqjExl6z4vvs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa9a5013e1fc45f6c58e3b3f9129064d5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=f%2BHCxRjfglgJcHwn7%2BdbphLVPTY%3D",
         "url": "https://fanqienovel.com/page/7702845618271571006"
       },
       {
         "title": "暴君夭折两年的崽崽回来了",
         "author": "身高三米八",
-        "reads": "10.8万",
+        "reads": "10.1万",
         "intro": "崽崽团宠，皇帝的养崽日常 谢宁叙身为一代帝王，亲自生的崽两年前夭折了，他从此染上头痛的毛病，性格变得愈发暴戾，动不动就杀人。大雍朝气数未尽，运不该绝，天道化身系统将他夭折两年的崽送回来了。起初谢宁叙以为是旁人寻来的替代品勃然大怒，直到崽在他面前心疾复发，谢宁叙才骤然色变，他撩起崽子的屁股发现胎记居然真的是自己的亲生崽。 于是谢宁叙从此开启护崽模式，神挡杀神，佛挡杀佛，谁说崽崽一句坏话就是动谢宁叙的逆鳞。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe91500763deee6c38e02dd3c7e995da4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=%2BaoIgLWVK7d%2BqBz7%2BccE3zEAygI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe91500763deee6c38e02dd3c7e995da4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=eKIE5QWwbeWs8woqobeXjh16G%2Bg%3D",
         "url": "https://fanqienovel.com/page/7707474091447421976"
       },
       {
         "title": "朕惯坏了贵妃，不能不管她",
         "author": "蹒跚行",
-        "reads": "8.6万",
+        "reads": "8.5万",
         "intro": "【天龙人少年帝王vs天龙人貌美娇纵宠妃】 宫斗|男非|开篇后独宠|非甜宠|微群像 萧琛放在心尖上的宠妃有些性情恶劣。 跋扈善妒就罢了，还目无尊卑，不把他当个皇帝看待。 萧琛看在两人的情分上，一次次忍耐纵容了。 却不想惯得她愈发猖狂，竟只因他在皇后处坐了坐，就指着他大骂：“你狼心狗肺，不得好死！” 萧琛难以忍受，一气之下把她打入了冷宫。 不过半年，他竟得知了宠妃在冷宫病重，想见他最后一面的消息。 毕竟恩爱一场，萧琛于心不忍，屈尊降贵亲自去了一趟冷宫。 宠妃并没有病重，只是故意诓骗他来，而后可怜兮兮地向他认错，显然是在冷宫受了苦，想重新回到他身边。 萧琛终究是心软了，下旨把人接出冷宫。 本以为从此后，宠妃会安分下来，和他好生度日，后来才知，这是他一生的业障…",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob88b1811a4820c098d183a064f9b458f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=I5B%2BY0fx0IXuJKz%2FlrdLn6T5AwI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob88b1811a4820c098d183a064f9b458f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=wBYTu78l6hhhbvA2tOXSx0rIngc%3D",
         "url": "https://fanqienovel.com/page/7701974943390518334"
-      },
-      {
-        "title": "再折金钗",
-        "author": "张大炮炮",
-        "reads": "6.9万",
-        "intro": "周芙在儿子的葬礼之上哭的晕倒过去，她这一生，前半生失去女儿魏娆，后半生失去儿子刘朔，苍天何其不公。 再一睁眼，她却回到了自己十八岁的时候……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o29896a4ddd0e4c6aee0ff047dc4fd139~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=rlrAJA259pnuwtDhh76Cra%2B9qgg%3D",
-        "url": "https://fanqienovel.com/page/7706733515269753880"
-      },
-      {
-        "title": "娘子冷骚稳，纨绔夫君日日沦陷",
-        "author": "易水岚",
-        "reads": "6.9万",
-        "intro": "【双洁1v1，年上姐姐，冷骚稳，纨绔年下，穿越带空间，先婚后爱】 年上姐姐的魅力和手段，年下弟弟如何抵抗得住。 30岁御姐女总裁秦诗圆一朝穿越，成了秦家养在乡下别庄的20岁大龄废小姐。 一纸婚书，她嫁给了19岁的将军府小公子，外人眼中的纨绔子弟。 …… 洞房夜，她掀掉盖头，眼前小夫君身材高大，容貌俊美，少年感还未褪去。 陈九酝愣在原地，不是说又土又丑！这娘子不仅貌美如花，神色间没有年轻女子的青涩，反而有种难以言喻的成熟韵味。 …… 在陈九酝眼中，秦诗圆就是他娶回家里摆着，给父母交代的工具。 可哪知，这娘子和想象中完全不同，面冷内骚沉稳淡定，面对一切问题，皆能轻松迎刃而解。 她明明在乡下养了八年，为何诗词歌赋，琴棋书画，烹饪从商，样样精通？ 纨绔的心，不知不觉中挂在了人家身上。 …… 在秦诗圆眼中，这个纨绔是自己在这个世界的立足之本，既重要，那便改造成自己喜欢的样子。 从纨绔公子，到沉稳夫君，再到温柔人夫。 秦诗圆的夫君养成游戏正式开始……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o305f27cae10ab87604a4bf76d24d7889~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=mBPx91vB8repzJ7hVdEug83OdQE%3D",
-        "url": "https://fanqienovel.com/page/7678923851647962136"
-      },
-      {
-        "title": "三夫临门：为她，个个红了眼",
-        "author": "若于",
-        "reads": "6.8万",
-        "intro": "【1v3+修罗场+极限端水+男人们全疯了】 苏家的女儿们都有个怪病。 但凡新婚过后，每半月必须同男人圆房一次，否则性命不保。 苏软玉命苦。 刚成亲三个月，丈夫就死了。 为了保命，苏家将她送去江南，对外谎称养病。 说是养病,其实也不假。 就是这病症，实在是难以启齿。 ———— 苏软玉到了江南。 隐姓埋名，先哄了个玉面书生。 书生容貌俊秀，温存体贴，一颗心全扑在苏软玉身上。可他偏有执念，非要挣出个功名，来日风风光光迎娶她。 后来书生进京赶考。苏软玉将人送走，眼看半月之期将到，正发愁，一个满身是血、身材极品的野男人深夜撞开了她的门。 男人嘴上说不要，身体却很诚实。 ———— 三年一晃到头，苏软玉卷铺盖溜回京城，准备挑个好人二嫁。 却不料死去的丈夫却离奇复活，接她回府。 苏软玉哭笑不得，随同夫君赴宴。 抬眼一看新科状元。哎，眼熟！ 状元身侧的五皇子，哟，也好眼熟！ 三个男人将她团团围住，个个气红了眼。 书生咬牙：“苏软！你为何不等我！” 五皇子沉声：“苏玉！你为何不告而别！” 死鬼夫君暴跳如雷：“苏—软—玉！” 苏软玉：救大命，今晚又该毒发了，到底让谁进房？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5be1803481a522b4b19be3b1832278af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=sGfhUL62iFmbz3RJfnYDnm4d5kM%3D",
-        "url": "https://fanqienovel.com/page/7704241421070371902"
       },
       {
         "title": "裴贵妃",
         "author": "放牛的小妞",
-        "reads": "6.1万",
+        "reads": "6.7万",
         "intro": "《强取豪夺》《强制爱》 成婚两年之后，她终于看清了他的真面目：虚伪、薄情、寡义、刻毒。 可是，她却没有后悔药可吃了。 那年，父亲归降秦国，先帝惜才，笑说要给她一门好姻缘，问她看上了哪个？她指着人群中最好看的那个，说：就他了。 后来，她只恨不得时光能倒流。 若是能重回那日，她便是把手指折断，也不会选他。 男主不洁，请谨慎阅读。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oec51913a31411e2b94096ea9d1b45f99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=U3pfIke4qLHGTrDBbhwAbmjiRAw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oec51913a31411e2b94096ea9d1b45f99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=uKtAScuCnmh4hl%2BGNT7HC2diWXM%3D",
         "url": "https://fanqienovel.com/page/7699091949080284222"
+      },
+      {
+        "title": "三夫临门：为她，个个红了眼",
+        "author": "若于",
+        "reads": "6.6万",
+        "intro": "【1v3+修罗场+极限端水+男人们全疯了】 苏家的女儿们都有个怪病。 但凡新婚过后，每半月必须同男人圆房一次，否则性命不保。 苏软玉命苦。 刚成亲三个月，丈夫就死了。 为了保命，苏家将她送去江南，对外谎称养病。 说是养病,其实也不假。 就是这病症，实在是难以启齿。 ———— 苏软玉到了江南。 隐姓埋名，先哄了个玉面书生。 书生容貌俊秀，温存体贴，一颗心全扑在苏软玉身上。可他偏有执念，非要挣出个功名，来日风风光光迎娶她。 后来书生进京赶考。苏软玉将人送走，眼看半月之期将到，正发愁，一个满身是血、身材极品的野男人深夜撞开了她的门。 男人嘴上说不要，身体却很诚实。 ———— 三年一晃到头，苏软玉卷铺盖溜回京城，准备挑个好人二嫁。 却不料死去的丈夫却离奇复活，接她回府。 苏软玉哭笑不得，随同夫君赴宴。 抬眼一看新科状元。哎，眼熟！ 状元身侧的五皇子，哟，也好眼熟！ 三个男人将她团团围住，个个气红了眼。 书生咬牙：“苏软！你为何不等我！” 五皇子沉声：“苏玉！你为何不告而别！” 死鬼夫君暴跳如雷：“苏—软—玉！” 苏软玉：救大命，今晚又该毒发了，到底让谁进房？",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5be1803481a522b4b19be3b1832278af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=cdZfcJTwv9eROyyITE5p%2BDVOhNI%3D",
+        "url": "https://fanqienovel.com/page/7704241421070371902"
+      },
+      {
+        "title": "娘子冷骚稳，纨绔夫君日日沦陷",
+        "author": "易水岚",
+        "reads": "6.5万",
+        "intro": "【双洁1v1，年上姐姐，冷骚稳，纨绔年下，穿越带空间，先婚后爱】 年上姐姐的魅力和手段，年下弟弟如何抵抗得住。 30岁御姐女总裁秦诗圆一朝穿越，成了秦家养在乡下别庄的20岁大龄废小姐。 一纸婚书，她嫁给了19岁的将军府小公子，外人眼中的纨绔子弟。 …… 洞房夜，她掀掉盖头，眼前小夫君身材高大，容貌俊美，少年感还未褪去。 陈九酝愣在原地，不是说又土又丑！这娘子不仅貌美如花，神色间没有年轻女子的青涩，反而有种难以言喻的成熟韵味。 …… 在陈九酝眼中，秦诗圆就是他娶回家里摆着，给父母交代的工具。 可哪知，这娘子和想象中完全不同，面冷内骚沉稳淡定，面对一切问题，皆能轻松迎刃而解。 她明明在乡下养了八年，为何诗词歌赋，琴棋书画，烹饪从商，样样精通？ 纨绔的心，不知不觉中挂在了人家身上。 …… 在秦诗圆眼中，这个纨绔是自己在这个世界的立足之本，既重要，那便改造成自己喜欢的样子。 从纨绔公子，到沉稳夫君，再到温柔人夫。 秦诗圆的夫君养成游戏正式开始……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o305f27cae10ab87604a4bf76d24d7889~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=PmvOV2Vg6KIZKFvKm0IkPYlztbU%3D",
+        "url": "https://fanqienovel.com/page/7678923851647962136"
+      },
+      {
+        "title": "再折金钗",
+        "author": "张大炮炮",
+        "reads": "6.5万",
+        "intro": "周芙在儿子的葬礼之上哭的晕倒过去，她这一生，前半生失去女儿魏娆，后半生失去儿子刘朔，苍天何其不公。 再一睁眼，她却回到了自己十八岁的时候……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o29896a4ddd0e4c6aee0ff047dc4fd139~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=kdQHBZUdVqPkgM2ENdb%2FfRqrrqE%3D",
+        "url": "https://fanqienovel.com/page/7706733515269753880"
       },
       {
         "title": "继妹算计我嫁妆，反手送她好姻缘",
         "author": "洛花无尘",
-        "reads": "5.5万",
+        "reads": "5.7万",
         "intro": "容沁瑶做了一个预知梦。 梦里面继母继妹联合自己的夫君夫顾知远将她害得痴傻。 只为了谋夺她的天价嫁妆。 继妹更是先一步生下顾知远的孩子。 为了让那孩子名正言顺记到自己名下，继续骗取外公与舅舅的钱财。 继妹将怀孕即将生产的她推下悬崖。 更是得意洋洋地告诉了她一个惊天阴谋。 容沁瑶醒来后，决定成全继妹与未婚夫顾知远。 让他们夫妻长长久久，一辈子不离不弃。 谁叫她如此善良呢？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o896f18e3d25d6f33d3515a6472cea06c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=gzKP2bA0iGTznb4c30%2F8Qy%2FVQ9w%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o896f18e3d25d6f33d3515a6472cea06c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=E%2FlhpzXjgDLBnpMLz%2FqvTDq0tck%3D",
         "url": "https://fanqienovel.com/page/7698575644803746841"
       },
       {
-        "title": "丰腴通房又怀了，绝嗣世子哄娃中",
-        "author": "兰台朱鸟",
+        "title": "穿越千年，只为与君识",
+        "author": "溪云十九妹",
         "reads": "4.5万",
-        "intro": "【生子系统+养娃日常+宅斗打脸+甜宠】 　　安王府要绝嗣了！ 　　世子澹台砚后院妻妾无一所出，连皇上和丽妃都下了最后通牒：两个月内再无子嗣，直接过继庶子承袭王爵！ 　　为了延续香火，安王妃悬下天价重赏：生子立为世孙，生女直接请封县主。 　　满院姬妾杀红了眼，连配驴药、配猪药都往世子汤里倒，把堂堂世子爷吓得连夜翻墙躲进苏笙笙的汀兰水榭蹭饭。 　　苏笙笙穿成被卖入王府的丰腴小通房，开局就被迫侍寝，还被世子妃按头灌下一碗虎狼红花汤。 　　人人都当她断了生育根基，是个只能等死的废棋，妾室主母争斗都懒得往她院里多看一眼。 　　苏笙笙乐得清闲，靠着一手绝佳厨艺，把冷清的汀兰水榭过成了美食天堂，带着两个姐妹关起门来炸臭豆腐、煮麻辣烫、摊烤冷面，日子过得赛神仙！顺便将世子私下塞来的地契银票数到手软。 　　直到怀胎近三月，太医一把脉，全府彻底炸锅！ 　　不是说喝了红花汤终身绝育吗？ 　　这肚子里一男一女的龙凤金孙是哪儿冒出来的？！ 苏笙笙一个接一个的生。 通房，侍妾，贵妾，侧妃，平妻，世子妃。 澹台砚：“我要让你当王妃，当太子妃，当皇后。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o82bdd72f522845c5740f3996e7806d9a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=Ei7T%2B4RLcSn5DjyltoZrpwxIxjY%3D",
-        "url": "https://fanqienovel.com/page/7707768865500990488"
+        "intro": "医学博士苏云晚因为母亲留下的一块玉佩穿越到古代架空大雍国镇国侯府世子夫人苏云晚的身上。 一穿越便遭刚从边关回来的世子带回来路不明女子要立平妻之事，大雍素来无平妻先例，苏云晚要和离却遭候府反对。 候府老夫人更是翻脸，侯府只有休妻，而无和离之说。 苏云晚带着父亲留下的御赐金牌进宫面圣，靠医术救下突发急病的太后，得到御赐和离书。 当她再次靠医术救下战神王爷萧慕庭时，却不知道，他还有另外一个更神秘的身世，而那块带她穿越的玉佩也与萧慕庭有着不同寻常的关系……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obdc53c8a1835c098da2edceb5d033941~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=8ybudOCslZl6X6B9AuxYb5C9YsY%3D",
+        "url": "https://fanqienovel.com/page/7677783191763045401"
       },
       {
         "title": "清穿：九爷，九福晋又又又有喜啦",
         "author": "厉小幺",
-        "reads": "4.3万",
+        "reads": "4.4万",
         "intro": "【清穿➕签到系统➕好孕生子➕宫斗宅斗➕独宠➕搞钱躺平】 青棠一觉醒来发现自己穿越了，成为了臭名昭著的九阿哥胤禟的嫡福晋董鄂青棠。 糟糕，小命不保！ 九阿哥可是出名的八爷党，九龙夺嫡，九阿哥最终落得一个凄惨幽禁而死的结局。 明白自己的处境后，青棠一拍大腿，痛定思痛决定：败家！ 九阿哥作为八爷党的财神爷，经济支柱，没钱，这柱子不就塌了吗？ 没有钱的九阿哥，才是好阿哥，才是好爷们，才能调教成好老公！ 青棠拉着九阿哥，一路花钱一路爽，夫妻俩远离朝堂，吃瓜看戏，种地养娃，经营好自己的一亩三分地。 败家路上，青棠觉醒签到系统，各种好东西更是送不停！ 一个不小心，多子多福，这日子居然越来越红火啦！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o388d5a063c3e8ca836d72b257ab10a70~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=JGEhY9iPP7ARFJa8EYDWD2t2DWo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o388d5a063c3e8ca836d72b257ab10a70~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=IDQCC9NVOytq45XvSgl%2BSKBTXKk%3D",
         "url": "https://fanqienovel.com/page/7706780499653430297"
       },
       {
@@ -174,48 +183,48 @@
         "author": "愠禾",
         "reads": "4.3万",
         "intro": "【1v1＋上位者低头+拉扯＋追妻】 【前期端方君子，后期阴暗疯批】 【女主想要，女主得到】 一朝惊变，父母亡故，江玉琼只好北上投奔姑母 后来机缘巧合，她看上了姑母的继子，也就是国公府的世子时垣虔 家世、相貌，才能，无一不佳 她自幼生得漂亮，习惯了别人对她献殷勤的 江玉琼坚信 只要她肯出手，就没有她拿不下的人 结果让江玉琼恨得牙痒痒，时垣虔居然没有看上她 贱男人！ 他怎么敢的！ *** 时垣虔对江玉琼的第一个印象就是——漂亮 仗着一张漂亮的脸蛋肆意妄为，理所当然地认为谁都要拜倒在她的石榴裙下 愚笨，虚荣 可爱，娇气 以至于后来，时垣虔不想只当一个哥哥 他们是兄妹，理应是这世上最亲密无间的关系，不是么。 【排雷：不是善男信女，女鹅是自信爆棚又阴暗系的，配得感特别高】 【具体排雷在第一章】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oed60cecf2c2c490dee9dca3f0bf53b0f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=WHJA%2Fr5RH496oKExWcyGQerbYVQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oed60cecf2c2c490dee9dca3f0bf53b0f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=TK0HnhldU6qxrOonpkVeumYOSfk%3D",
         "url": "https://fanqienovel.com/page/7701278018685127705"
       },
       {
-        "title": "穿越千年，只为与君识",
-        "author": "溪云十九妹",
-        "reads": "4.3万",
-        "intro": "医学博士苏云晚因为母亲留下的一块玉佩穿越到古代架空大雍国镇国侯府世子夫人苏云晚的身上。 一穿越便遭刚从边关回来的世子带回来路不明女子要立平妻之事，大雍素来无平妻先例，苏云晚要和离却遭候府反对。 候府老夫人更是翻脸，侯府只有休妻，而无和离之说。 苏云晚带着父亲留下的御赐金牌进宫面圣，靠医术救下突发急病的太后，得到御赐和离书。 当她再次靠医术救下战神王爷萧慕庭时，却不知道，他还有另外一个更神秘的身世，而那块带她穿越的玉佩也与萧慕庭有着不同寻常的关系……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obdc53c8a1835c098da2edceb5d033941~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=glRejWEH%2BRaKeYXzC0G5y5mYi9E%3D",
-        "url": "https://fanqienovel.com/page/7677783191763045401"
-      },
-      {
-        "title": "皇兄的金丝雀",
-        "author": "什洛娘",
-        "reads": "4.3万",
-        "intro": "【改编漫剧《掌上珠月》已上线红果，更多版本敬请期待】 【疯批太子X软萌公主】(无血缘关系) 疯狗文学 -- 全天下都知道太子殿下宠爱我。 只有我知道，那份“宠爱”有多不堪。 他管控我的一切，不许我跟男人说话，也不许我踏出宫闱一步，更会在深夜闯入我的寝殿，捏着我的脸颊，把我吻得七荤八素，喘不上气。 我畏惧他，更逃脱不了他的掌控。 唯一的念头，就是熬到适婚年龄，远嫁出宫，我就能彻底离开这头披着人皮的疯兽。 终于，皇恩浩荡，圣旨赐婚那日，我欢喜得浑身发抖。 可新婚夜，当盖头被掀开，我看见他穿着大红喜袍，眼神炙热地看着我时—— 我发现我的心跳得快疯了。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o130b4a3581cacc5b49d392ef2b4a7abf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=3YTl7n1Okpq5T31CuXEMQb22vdc%3D",
-        "url": "https://fanqienovel.com/page/7634476635164511257"
+        "title": "丰腴通房又怀了，绝嗣世子哄娃中",
+        "author": "兰台朱鸟",
+        "reads": "4.2万",
+        "intro": "【生子系统+养娃日常+宅斗打脸+甜宠】 　　安王府要绝嗣了！ 　　世子澹台砚后院妻妾无一所出，连皇上和丽妃都下了最后通牒：两个月内再无子嗣，直接过继庶子承袭王爵！ 　　为了延续香火，安王妃悬下天价重赏：生子立为世孙，生女直接请封县主。 　　满院姬妾杀红了眼，连配驴药、配猪药都往世子汤里倒，把堂堂世子爷吓得连夜翻墙躲进苏笙笙的汀兰水榭蹭饭。 　　苏笙笙穿成被卖入王府的丰腴小通房，开局就被迫侍寝，还被世子妃按头灌下一碗虎狼红花汤。 　　人人都当她断了生育根基，是个只能等死的废棋，妾室主母争斗都懒得往她院里多看一眼。 　　苏笙笙乐得清闲，靠着一手绝佳厨艺，把冷清的汀兰水榭过成了美食天堂，带着两个姐妹关起门来炸臭豆腐、煮麻辣烫、摊烤冷面，日子过得赛神仙！顺便将世子私下塞来的地契银票数到手软。 　　直到怀胎近三月，太医一把脉，全府彻底炸锅！ 　　不是说喝了红花汤终身绝育吗？ 　　这肚子里一男一女的龙凤金孙是哪儿冒出来的？！ 苏笙笙一个接一个的生。 通房，侍妾，贵妾，侧妃，平妻，世子妃。 澹台砚：“我要让你当王妃，当太子妃，当皇后。”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o82bdd72f522845c5740f3996e7806d9a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=J5I7Pv%2BCat0VKKtV98R%2BoDR0S20%3D",
+        "url": "https://fanqienovel.com/page/7707768865500990488"
       },
       {
         "title": "清穿：清冷四爷夜夜娇哄",
         "author": "墨小陌",
-        "reads": "4.1万",
+        "reads": "4.2万",
         "intro": "（清穿+灵泉+独宠+甜宠+白切黑女主+小娇包） 　　苏宁儿穿成四爷府的一枚不起眼的小格格，日子倒也过的开心。 　　随身携带灵泉，手里握着娘家给的花不完的银子， 　　躺平，摆烂，混富贵日子，也挺好。 　　岂料府中偶遇四爷，被四爷一眼看上了…… 　　从此，人前清冷薄情的四爷，人后把她宠成了心尖尖。 　　心尖尖喜欢看话本，买下京城所有的话本。 　　不够？命人连夜写。 　　心尖尖和后院女人打架，罚其他女人禁足，心尖尖抱在怀里，小声哄。 　　心尖尖喜欢闺女？ 　　生，必须生，生十个…… 　　（避雷：女主是小娇包，不是大女主，前期非双洁，后期独宠女主一人，架空历史）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od387040249eff7b99ef55d4ef8b1c123~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=QBDclNKwOM%2FWug%2FSRIJwDq%2FXYks%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od387040249eff7b99ef55d4ef8b1c123~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=nGKDhWhBKjhODsxSUVb21MtyMCA%3D",
         "url": "https://fanqienovel.com/page/7707207622683806744"
       },
       {
-        "title": "咸鱼贵妃她把后宫卷成了喜剧",
-        "author": "半安浮生",
-        "reads": "4万",
-        "intro": "轻松搞笑+反套路+降维打击+甜宠 武将世家出身的武星星，进宫选秀那天只想做个混吃等死的咸鱼，结果殿前打了个饱嗝，竟被失眠暴躁的皇上错指为贵妃。入宫后，面对满宫精通琴棋书画、绿茶白莲花属性拉满的妃嫔们，武星星没有金手指，全靠一张“鉴婊”毒嘴和堪比泥石流的清奇脑回路，硬生生把勾心斗角的宫斗剧变成了大型乡村爱情喜剧。别人下毒陷害，她反手把毒蘑菇炒成一盘菜送去御书房；别人争宠献舞，她给皇上表演胸口碎大石。她只想拿着皇宫的高级退休金安稳活到太后，却让腹黑阴郁的皇上潇楠彻底上了头，不仅失眠症治好了，还天天黏在她宫里蹭饭。这后宫的嫔妃都被气得要遁入空门了，皇上怎么还在给她剥瓜子？！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1ff3876e4b89db4fee8e6ddb60147822~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=HQu4hBDzaZ9U6tE1L5kC%2BqSunm0%3D",
-        "url": "https://fanqienovel.com/page/7688741039414201368"
+        "title": "太傅他悔不当初",
+        "author": "琰七垚",
+        "reads": "4.1万",
+        "intro": "五年前，祝禾光对谢微之一钟情，对他痴缠不已，甚至害得他的白月光另嫁他人。三年前，祝禾光将已是嫔妃的白月光推下台阶，致其小产，因谋害皇嗣之罪被废去公主之位，贬为庶民。三年后，再次见到祝禾光，谢微之却对她步步紧逼，强行将她困在身边。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1e9bf46e37bbbf45f708bb17e1bfb564~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=MhxDtrTNYIz3rFDl66hBbochQWQ%3D",
+        "url": "https://fanqienovel.com/page/7648243601415080985"
       },
       {
-        "title": "重生之庶女谋士",
-        "author": "霜妃",
+        "title": "皇兄的金丝雀",
+        "author": "什洛娘",
+        "reads": "4.1万",
+        "intro": "【改编漫剧《掌上珠月》已上线红果，更多版本敬请期待】 【疯批太子X软萌公主】(无血缘关系) 疯狗文学 -- 全天下都知道太子殿下宠爱我。 只有我知道，那份“宠爱”有多不堪。 他管控我的一切，不许我跟男人说话，也不许我踏出宫闱一步，更会在深夜闯入我的寝殿，捏着我的脸颊，把我吻得七荤八素，喘不上气。 我畏惧他，更逃脱不了他的掌控。 唯一的念头，就是熬到适婚年龄，远嫁出宫，我就能彻底离开这头披着人皮的疯兽。 终于，皇恩浩荡，圣旨赐婚那日，我欢喜得浑身发抖。 可新婚夜，当盖头被掀开，我看见他穿着大红喜袍，眼神炙热地看着我时—— 我发现我的心跳得快疯了。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o130b4a3581cacc5b49d392ef2b4a7abf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=ph98z40GQM%2FHxAx3vVu4zwMCad0%3D",
+        "url": "https://fanqienovel.com/page/7634476635164511257"
+      },
+      {
+        "title": "皇后和她的忠犬九千岁",
+        "author": "泉大",
         "reads": "4万",
-        "intro": "沈玉钗是宁王侧妃，替宁王献计夺权，机关算尽，最后换来的是宁王妃的一杯鸩酒，和死前的一句嘲弄： 　　“你身后空无一人，我身后有父兄，有手握实权的亲族。” 　　重生十五岁，她回到沈家进京前夕。 　　嫡姐的婚事成了难题，庶姐的心思无人知晓，兄长的前程一片灰暗。 　　而她，知道所有人的结局，这一次，她要三姐妹抱团，一荣俱荣。她要整个沈家，成为她的后盾。 　　她借一幅《乔木栖禽图》，把自己送到太子面前： 　　“乔木有枝，飞鸟择而栖焉。殿下，我想做您的谋士。” 阅读提示：女主心狠手辣，想做的事不择手段也要达成，道德感较低，不喜勿入",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5ff848c4943b32550232a67717801e46~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=PVBAtPxFc0NvqbUVHTlrt7pGXFo%3D",
-        "url": "https://fanqienovel.com/page/7698318534476041241"
+        "intro": "【1V1+养成系忠犬+假太监+重生+爽文】 王令仪是下嫁的皇后，最终落得一个满门抄斩，惨死冷宫的下场。死前抱着她痛苦白头的竟然是虞齐镇的走狗太监——维莠。 重生到大婚前一个月，她依旧决定进宫，但这一次，她要虞齐镇加倍品尝她所承受的痛苦，而那个为她白头的太监，先一步被她从泥里捡起来。 她挑起维莠的下巴，“虞齐镇养的是走狗，我养的是忠犬。” 维莠耳根通红，眼睛却像狼一样盯着她，“只忠于娘娘一人。”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7975a6a089366996ea46f281349240ba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=a4LeJb6xt5st2w2M1V8%2FhNvyN2A%3D",
+        "url": "https://fanqienovel.com/page/7712390110989257790"
       }
     ]
   },
@@ -223,88 +232,97 @@
     {
       "name": "宫斗宅斗",
       "trend": {
-        "new_count": 1,
-        "dropped_count": 1,
+        "new_count": 2,
+        "dropped_count": 2,
         "new_books": [
-          "清穿：清冷四爷夜夜娇哄"
+          "太傅他悔不当初",
+          "皇后和她的忠犬九千岁"
         ],
         "dropped_books": [
           {
-            "title": "重生！战神的糟糠前妻一胎四宝了",
-            "intro": "苏玖月重生了，意外解锁灵泉空间！ 手里攥着和离圣旨，她狠狠敲了皇家一笔补偿，果断离开战神万沧澜，成了京城人人耻笑的战神糟糠前妻。 两年后，天下大旱，北境狼烟四起。已经夺嫡成功、登顶太子的战神万沧澜领兵"
+            "title": "咸鱼贵妃她把后宫卷成了喜剧",
+            "intro": "轻松搞笑+反套路+降维打击+甜宠 武将世家出身的武星星，进宫选秀那天只想做个混吃等死的咸鱼，结果殿前打了个饱嗝，竟被失眠暴躁的皇上错指为贵妃。入宫后，面对满宫精通琴棋书画、绿茶白莲花属性拉满的妃嫔们，"
+          },
+          {
+            "title": "重生之庶女谋士",
+            "intro": "沈玉钗是宁王侧妃，替宁王献计夺权，机关算尽，最后换来的是宁王妃的一杯鸩酒，和死前的一句嘲弄： 　　“你身后空无一人，我身后有父兄，有手握实权的亲族。” 　　重生十五岁，她回到沈家进京前夕。 　　嫡姐的"
           }
         ],
         "top_risers": [
+          {
+            "title": "裴贵妃",
+            "change": "+3"
+          },
           {
             "title": "穿越千年，只为与君识",
             "change": "+3"
           },
           {
-            "title": "再折金钗",
-            "change": "+2"
-          },
-          {
-            "title": "清穿：九爷，九福晋又又又有喜啦",
-            "change": "+2"
+            "title": "三夫临门：为她，个个红了眼",
+            "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "三夫临门：为她，个个红了眼",
-            "change": "-2"
+            "title": "再折金钗",
+            "change": "-3"
           },
           {
-            "title": "重生之庶女谋士",
+            "title": "丰腴通房又怀了，绝嗣世子哄娃中",
+            "change": "-3"
+          },
+          {
+            "title": "皇兄的金丝雀",
             "change": "-2"
           }
         ],
         "reads_growth": [
           {
-            "title": "坏了，穿成疯批权臣早夭的长子了",
-            "growth": "+1.0万"
-          },
-          {
             "title": "裴贵妃",
-            "growth": "+7000"
+            "growth": "+6000"
           },
           {
             "title": "继妹算计我嫁妆，反手送她好姻缘",
-            "growth": "+3000"
+            "growth": "+2000"
+          },
+          {
+            "title": "穿越千年，只为与君识",
+            "growth": "+2000"
           }
         ],
-        "summary": "新增1本上榜；1本掉出（《重生！战神的糟糠前妻一胎四宝了》）；《穿越千年，只为与君识》排名上升+3位；《坏了，穿成疯批权臣早夭的长子了》阅读量+1.0万。"
+        "summary": "新增2本上榜；2本掉出（《咸鱼贵妃她把后宫卷成了喜剧》、《重生之庶女谋士》）；《裴贵妃》排名上升+3位；《裴贵妃》阅读量+6000。"
       },
       "books": [
         {
           "title": "坏了，穿成疯批权臣早夭的长子了",
           "author": "你的小阿茶",
-          "reads": "30.6万",
+          "reads": "30.4万",
           "intro": "前排预警：架空王朝，一锅乱炖，勿考据 养崽甜宠文 ———————— 杨谨，字慎诚。 康朝第一疯批权臣。 能把死皇帝从坟里刨出来踩的那种疯。 能毒杀幼帝、三年换五帝的那种权臣。 这种天选大Boss的设定，可以是任何人，但不能是我爹！！ …… 杨祐穿越了。 A省高考文科状元溺水猝死，咻一下，穿越到了康朝。 坏消息，睁开眼那个长得挺帅但对着他嘬嘬嘬的狗男人，就是威名赫赫的杨慎诚。 更坏的消息，他是头胎。 按照历史记载，他只能活到十岁。 chovy！ 这还穿越个什么劲？！ 于是杨祐摆了，主打一个干啥啥不行，学啥啥不会。 他坚信只要够傻就没人管得了他！ 直到有一天，他玩泥巴玩得好好的。 杨慎诚蹲在地上，语气冷漠：“行了，别装了。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2893f99b9ea6ddff7019e390c59853dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=08PR6Jd8ZkiNP6aXtlrgRHngkd0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2893f99b9ea6ddff7019e390c59853dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=aV9YlB5Kgrw4PKj4ACiZE9LZ9PM%3D",
           "url": "https://fanqienovel.com/page/7707464422612012056"
         },
         {
           "title": "一吻破戒，清贵名士步步沉沦",
           "author": "魏殊",
-          "reads": "23.3万",
+          "reads": "23.2万",
           "intro": "[爆汁甜+伪偷情+无极品+男主超级恋爱脑+双向奔赴+双洁] 一场车祸，魏安雪和表哥表嫂齐齐穿越。 一落地，她就和表哥躺在一张床上，双双中药，吓得他们赶紧各寻“解药”。 古寺花海，药性爆发时，她强推了梦游的清流名士颜矜，一吻乱了君心。 然而阴差阳错、乌龙叠加，颜矜彻底误会她是表哥的新婚妻子。 颜矜生来清贵，少年登科。世间荣华、声名皆于他唾手可得。唯独魏安雪，是他的求不得、舍不下。 明知该避嫌远之，他却贪恋成痴，为她破例，为她逾矩，为她抛弃礼教家规，甘愿做见不得人的外室。 甚至借着梦游发作，一次次寻到她身旁，引她怜惜，求她垂怜，只想让她把目光多分给他一点…… （误会是为了恋爱更刺激，无虐点不狗血，一切为了更甜蜜的“伪偷情”，不甜不刺激来打我哈哈。）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odf6b5a4ea355fce60c698f7ee08cc76c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=GrUGyKrGmUM0r66gHXbQjP8Lm2c%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odf6b5a4ea355fce60c698f7ee08cc76c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=YfOuY8IJ1r9kNKasgK%2BthpgEK6w%3D",
           "url": "https://fanqienovel.com/page/7686692686861978648"
         },
         {
           "title": "被退婚三年后，姜姑娘回京了",
           "author": "明月落枝",
-          "reads": "20.8万",
+          "reads": "19.9万",
           "intro": "【坚韧小白兔vs腹黑大将军+男二上位+全家追妻火葬场+破镜不重圆+宅斗爽文】 被太子退婚后的第三年，姜好从炼狱活着回到了皇城。 回城第一日，见到的却是亲手将她推进地狱的前未婚夫。 男人高高在上站在她面前，“姜好，你变了。” 她是变了，变得沉默寡言，心如死灰。 十四五岁的姜好，曾是东京城里人人羡慕的未来太子妃。 她骄纵任性，明媚张扬，除了太子，谁也瞧不上。 直到及笄宴上，她不小心杀了人，犯了错，被太子退婚。 也是那时，她才知道，原本要与她生生世世白头偕老的人其实另有所爱。 一夜之间，忽然什么都变了。 她不再风光无两，被剥去未来太子妃的头衔，一时卑微如尘。 太子嫌她心狠手辣，亲口下令，将她发配到西洲罪奴营。 三年后，她与他再次相见。 他有妻有子，人生圆满，还笑着施舍说，“姜好，孤为你赐婚，可好？” 好，怎么不好？ 姜好已不是当年的姜好。 她瘸了腿，毁了容，瘦得只剩一把骨头。 卑微跪下给前未婚夫行大礼，叩谢太子大恩。 …… 李乘霄总以为他对姜好仁至义尽，亲自为她赐婚。 直到她当真嫁了人，身怀六甲站在另一个男人身边，被养得花容月貌，娇憨可爱。 他恍惚间追悔莫及，恨不能直接将人抢回身边，“阿好，孤才是你最爱的人！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o92e22c3a008e19bfe628b11cd553bacf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=o3EanNPrxI5uhRpihYp3QlGK2gc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o92e22c3a008e19bfe628b11cd553bacf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=WfBGYFGEs8LxSSUpvXo8JoiH0z0%3D",
           "url": "https://fanqienovel.com/page/7698643651303312446"
         },
         {
           "title": "表妹入宫即宠妃，帝王哄她登凤位",
           "author": "兔子青菜",
-          "reads": "15万",
+          "reads": "14.7万",
           "intro": "【极限拉扯+好孕多子➕开篇独宠+攻心训狗+走肾走心】 【乖媚娇纵表妹贵妃 vs 腹黑白切黑帝王】 林昔，当朝第一跋扈贵妃。 爹是丞相，哥是将军，姑母是太后，入宫即宠妃，五年连生四子，满宫无人敢惹。 皇上表哥得哄着，皇后娘娘被踩着。 坊间都说陛下被贵妃蒙蔽双眼，迟早要成昏君。 只有林昔清楚，这份恩宠背后藏了多少算计。 但她毫不畏惧，反正她是表妹被宠着。 既然陛下喜欢演深情，那她何乐而不为？ 她只要堂堂天子，心甘情愿做她的狗。 —— 对于林昔这位娇纵手段浅薄表妹，周聿绕一开始只想利用，不投入任何真情。 他表面恩宠，实则时刻告诫自己只是做戏，嘴上哄着，心里防着。 但奈何表妹不仅勾人还好孕，一不留神孩子便生了四个。 再不留神，就是放在心尖上宠，怕她受委屈，怕她被欺负，怕她不再爱他。 —— 再后来，得知这位娇娇表妹心中另有他人，对他的爱不过也是装的。 帝王彻底破防，偏执红眼。 当初他嫌她胸无点墨，如今她多瞧旁人一眼，他便彻夜难眠。 龙袍铺地，俯首称臣，陛下他甘愿做狗，哄贵妃娘娘登凤位。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0490b7fdc4e42add62082fb87eb0c045~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=1JBGBVV2R3JQHJbton9bycwzDhw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0490b7fdc4e42add62082fb87eb0c045~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=iWu8QzuRzq7VLmP9cItTKi5YEhA%3D",
           "url": "https://fanqienovel.com/page/7341026657215450136"
         },
         {
@@ -312,79 +330,79 @@
           "author": "咸鱼头子",
           "reads": "12.8万",
           "intro": "[娇纵直球妹宝vs冷戾实权帝王] [非双洁+真假千金+帝王宠妃+强取豪夺] 近日京城有两桩趣事：一是永昌侯府那位骄纵貌美的大小姐竟是个鸠占鹊巢的假千金！ 二便是重阳宴上，太子与卫家世子为一美人大打出手。 事后，两人被陛下训斥责罚。 至于那美人，则被召进了后宫。 好巧不巧，叶宝枝，就是那倒霉美人和假千金！ 她生得仙姿玉貌，花容月色，本该寻得如意郎君，荣华富贵一生，却在短短几日身份一落千丈，名声尽毁。 眼看就要被赶出京城，圣旨一下，她立马收拾包袱进宫去了！ - 起初，后妃们并不将她放在眼里。 只因其美则美矣，实在骄纵。 仗着美貌嚣张跋扈，任性妄为，一不顺心就闹、就告状，闹得后宫鸡犬不宁。 更何况还是个红颜祸水，惹得太子与卫世子相争。 如此祸害，迟早被陛下厌弃。 于是她们等啊等，等到叶宝枝步步高升，等到她宠冠六宫，最后等来了一纸诏书—— 叶宝枝被封为了皇后！ - 祁钧，大祁王朝手段狠厉、大权在握的帝王，女色于他而言可有可无。 对于太子为一女人险些昏了头之事，他不满，且不屑。 为断绝太子念想，他索性一纸诏书将人纳进了后宫。 起初只觉其过分美貌了些，后见其实在有趣，便不自觉偏宠了几分。 只是宠着宠着，不小心把人宠成了皇后。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa9a5013e1fc45f6c58e3b3f9129064d5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=krTFeEuaZniCGCCmqjExl6z4vvs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa9a5013e1fc45f6c58e3b3f9129064d5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=f%2BHCxRjfglgJcHwn7%2BdbphLVPTY%3D",
           "url": "https://fanqienovel.com/page/7702845618271571006"
         },
         {
           "title": "暴君夭折两年的崽崽回来了",
           "author": "身高三米八",
-          "reads": "10.8万",
+          "reads": "10.1万",
           "intro": "崽崽团宠，皇帝的养崽日常 谢宁叙身为一代帝王，亲自生的崽两年前夭折了，他从此染上头痛的毛病，性格变得愈发暴戾，动不动就杀人。大雍朝气数未尽，运不该绝，天道化身系统将他夭折两年的崽送回来了。起初谢宁叙以为是旁人寻来的替代品勃然大怒，直到崽在他面前心疾复发，谢宁叙才骤然色变，他撩起崽子的屁股发现胎记居然真的是自己的亲生崽。 于是谢宁叙从此开启护崽模式，神挡杀神，佛挡杀佛，谁说崽崽一句坏话就是动谢宁叙的逆鳞。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe91500763deee6c38e02dd3c7e995da4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=%2BaoIgLWVK7d%2BqBz7%2BccE3zEAygI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe91500763deee6c38e02dd3c7e995da4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=eKIE5QWwbeWs8woqobeXjh16G%2Bg%3D",
           "url": "https://fanqienovel.com/page/7707474091447421976"
         },
         {
           "title": "朕惯坏了贵妃，不能不管她",
           "author": "蹒跚行",
-          "reads": "8.6万",
+          "reads": "8.5万",
           "intro": "【天龙人少年帝王vs天龙人貌美娇纵宠妃】 宫斗|男非|开篇后独宠|非甜宠|微群像 萧琛放在心尖上的宠妃有些性情恶劣。 跋扈善妒就罢了，还目无尊卑，不把他当个皇帝看待。 萧琛看在两人的情分上，一次次忍耐纵容了。 却不想惯得她愈发猖狂，竟只因他在皇后处坐了坐，就指着他大骂：“你狼心狗肺，不得好死！” 萧琛难以忍受，一气之下把她打入了冷宫。 不过半年，他竟得知了宠妃在冷宫病重，想见他最后一面的消息。 毕竟恩爱一场，萧琛于心不忍，屈尊降贵亲自去了一趟冷宫。 宠妃并没有病重，只是故意诓骗他来，而后可怜兮兮地向他认错，显然是在冷宫受了苦，想重新回到他身边。 萧琛终究是心软了，下旨把人接出冷宫。 本以为从此后，宠妃会安分下来，和他好生度日，后来才知，这是他一生的业障…",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob88b1811a4820c098d183a064f9b458f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=I5B%2BY0fx0IXuJKz%2FlrdLn6T5AwI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob88b1811a4820c098d183a064f9b458f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=wBYTu78l6hhhbvA2tOXSx0rIngc%3D",
           "url": "https://fanqienovel.com/page/7701974943390518334"
-        },
-        {
-          "title": "再折金钗",
-          "author": "张大炮炮",
-          "reads": "6.9万",
-          "intro": "周芙在儿子的葬礼之上哭的晕倒过去，她这一生，前半生失去女儿魏娆，后半生失去儿子刘朔，苍天何其不公。 再一睁眼，她却回到了自己十八岁的时候……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o29896a4ddd0e4c6aee0ff047dc4fd139~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=rlrAJA259pnuwtDhh76Cra%2B9qgg%3D",
-          "url": "https://fanqienovel.com/page/7706733515269753880"
-        },
-        {
-          "title": "娘子冷骚稳，纨绔夫君日日沦陷",
-          "author": "易水岚",
-          "reads": "6.9万",
-          "intro": "【双洁1v1，年上姐姐，冷骚稳，纨绔年下，穿越带空间，先婚后爱】 年上姐姐的魅力和手段，年下弟弟如何抵抗得住。 30岁御姐女总裁秦诗圆一朝穿越，成了秦家养在乡下别庄的20岁大龄废小姐。 一纸婚书，她嫁给了19岁的将军府小公子，外人眼中的纨绔子弟。 …… 洞房夜，她掀掉盖头，眼前小夫君身材高大，容貌俊美，少年感还未褪去。 陈九酝愣在原地，不是说又土又丑！这娘子不仅貌美如花，神色间没有年轻女子的青涩，反而有种难以言喻的成熟韵味。 …… 在陈九酝眼中，秦诗圆就是他娶回家里摆着，给父母交代的工具。 可哪知，这娘子和想象中完全不同，面冷内骚沉稳淡定，面对一切问题，皆能轻松迎刃而解。 她明明在乡下养了八年，为何诗词歌赋，琴棋书画，烹饪从商，样样精通？ 纨绔的心，不知不觉中挂在了人家身上。 …… 在秦诗圆眼中，这个纨绔是自己在这个世界的立足之本，既重要，那便改造成自己喜欢的样子。 从纨绔公子，到沉稳夫君，再到温柔人夫。 秦诗圆的夫君养成游戏正式开始……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o305f27cae10ab87604a4bf76d24d7889~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=mBPx91vB8repzJ7hVdEug83OdQE%3D",
-          "url": "https://fanqienovel.com/page/7678923851647962136"
-        },
-        {
-          "title": "三夫临门：为她，个个红了眼",
-          "author": "若于",
-          "reads": "6.8万",
-          "intro": "【1v3+修罗场+极限端水+男人们全疯了】 苏家的女儿们都有个怪病。 但凡新婚过后，每半月必须同男人圆房一次，否则性命不保。 苏软玉命苦。 刚成亲三个月，丈夫就死了。 为了保命，苏家将她送去江南，对外谎称养病。 说是养病,其实也不假。 就是这病症，实在是难以启齿。 ———— 苏软玉到了江南。 隐姓埋名，先哄了个玉面书生。 书生容貌俊秀，温存体贴，一颗心全扑在苏软玉身上。可他偏有执念，非要挣出个功名，来日风风光光迎娶她。 后来书生进京赶考。苏软玉将人送走，眼看半月之期将到，正发愁，一个满身是血、身材极品的野男人深夜撞开了她的门。 男人嘴上说不要，身体却很诚实。 ———— 三年一晃到头，苏软玉卷铺盖溜回京城，准备挑个好人二嫁。 却不料死去的丈夫却离奇复活，接她回府。 苏软玉哭笑不得，随同夫君赴宴。 抬眼一看新科状元。哎，眼熟！ 状元身侧的五皇子，哟，也好眼熟！ 三个男人将她团团围住，个个气红了眼。 书生咬牙：“苏软！你为何不等我！” 五皇子沉声：“苏玉！你为何不告而别！” 死鬼夫君暴跳如雷：“苏—软—玉！” 苏软玉：救大命，今晚又该毒发了，到底让谁进房？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5be1803481a522b4b19be3b1832278af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784522&x-signature=sGfhUL62iFmbz3RJfnYDnm4d5kM%3D",
-          "url": "https://fanqienovel.com/page/7704241421070371902"
         },
         {
           "title": "裴贵妃",
           "author": "放牛的小妞",
-          "reads": "6.1万",
+          "reads": "6.7万",
           "intro": "《强取豪夺》《强制爱》 成婚两年之后，她终于看清了他的真面目：虚伪、薄情、寡义、刻毒。 可是，她却没有后悔药可吃了。 那年，父亲归降秦国，先帝惜才，笑说要给她一门好姻缘，问她看上了哪个？她指着人群中最好看的那个，说：就他了。 后来，她只恨不得时光能倒流。 若是能重回那日，她便是把手指折断，也不会选他。 男主不洁，请谨慎阅读。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oec51913a31411e2b94096ea9d1b45f99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=U3pfIke4qLHGTrDBbhwAbmjiRAw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oec51913a31411e2b94096ea9d1b45f99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=uKtAScuCnmh4hl%2BGNT7HC2diWXM%3D",
           "url": "https://fanqienovel.com/page/7699091949080284222"
+        },
+        {
+          "title": "三夫临门：为她，个个红了眼",
+          "author": "若于",
+          "reads": "6.6万",
+          "intro": "【1v3+修罗场+极限端水+男人们全疯了】 苏家的女儿们都有个怪病。 但凡新婚过后，每半月必须同男人圆房一次，否则性命不保。 苏软玉命苦。 刚成亲三个月，丈夫就死了。 为了保命，苏家将她送去江南，对外谎称养病。 说是养病,其实也不假。 就是这病症，实在是难以启齿。 ———— 苏软玉到了江南。 隐姓埋名，先哄了个玉面书生。 书生容貌俊秀，温存体贴，一颗心全扑在苏软玉身上。可他偏有执念，非要挣出个功名，来日风风光光迎娶她。 后来书生进京赶考。苏软玉将人送走，眼看半月之期将到，正发愁，一个满身是血、身材极品的野男人深夜撞开了她的门。 男人嘴上说不要，身体却很诚实。 ———— 三年一晃到头，苏软玉卷铺盖溜回京城，准备挑个好人二嫁。 却不料死去的丈夫却离奇复活，接她回府。 苏软玉哭笑不得，随同夫君赴宴。 抬眼一看新科状元。哎，眼熟！ 状元身侧的五皇子，哟，也好眼熟！ 三个男人将她团团围住，个个气红了眼。 书生咬牙：“苏软！你为何不等我！” 五皇子沉声：“苏玉！你为何不告而别！” 死鬼夫君暴跳如雷：“苏—软—玉！” 苏软玉：救大命，今晚又该毒发了，到底让谁进房？",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5be1803481a522b4b19be3b1832278af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=cdZfcJTwv9eROyyITE5p%2BDVOhNI%3D",
+          "url": "https://fanqienovel.com/page/7704241421070371902"
+        },
+        {
+          "title": "娘子冷骚稳，纨绔夫君日日沦陷",
+          "author": "易水岚",
+          "reads": "6.5万",
+          "intro": "【双洁1v1，年上姐姐，冷骚稳，纨绔年下，穿越带空间，先婚后爱】 年上姐姐的魅力和手段，年下弟弟如何抵抗得住。 30岁御姐女总裁秦诗圆一朝穿越，成了秦家养在乡下别庄的20岁大龄废小姐。 一纸婚书，她嫁给了19岁的将军府小公子，外人眼中的纨绔子弟。 …… 洞房夜，她掀掉盖头，眼前小夫君身材高大，容貌俊美，少年感还未褪去。 陈九酝愣在原地，不是说又土又丑！这娘子不仅貌美如花，神色间没有年轻女子的青涩，反而有种难以言喻的成熟韵味。 …… 在陈九酝眼中，秦诗圆就是他娶回家里摆着，给父母交代的工具。 可哪知，这娘子和想象中完全不同，面冷内骚沉稳淡定，面对一切问题，皆能轻松迎刃而解。 她明明在乡下养了八年，为何诗词歌赋，琴棋书画，烹饪从商，样样精通？ 纨绔的心，不知不觉中挂在了人家身上。 …… 在秦诗圆眼中，这个纨绔是自己在这个世界的立足之本，既重要，那便改造成自己喜欢的样子。 从纨绔公子，到沉稳夫君，再到温柔人夫。 秦诗圆的夫君养成游戏正式开始……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o305f27cae10ab87604a4bf76d24d7889~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870142&x-signature=PmvOV2Vg6KIZKFvKm0IkPYlztbU%3D",
+          "url": "https://fanqienovel.com/page/7678923851647962136"
+        },
+        {
+          "title": "再折金钗",
+          "author": "张大炮炮",
+          "reads": "6.5万",
+          "intro": "周芙在儿子的葬礼之上哭的晕倒过去，她这一生，前半生失去女儿魏娆，后半生失去儿子刘朔，苍天何其不公。 再一睁眼，她却回到了自己十八岁的时候……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o29896a4ddd0e4c6aee0ff047dc4fd139~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=kdQHBZUdVqPkgM2ENdb%2FfRqrrqE%3D",
+          "url": "https://fanqienovel.com/page/7706733515269753880"
         },
         {
           "title": "继妹算计我嫁妆，反手送她好姻缘",
           "author": "洛花无尘",
-          "reads": "5.5万",
+          "reads": "5.7万",
           "intro": "容沁瑶做了一个预知梦。 梦里面继母继妹联合自己的夫君夫顾知远将她害得痴傻。 只为了谋夺她的天价嫁妆。 继妹更是先一步生下顾知远的孩子。 为了让那孩子名正言顺记到自己名下，继续骗取外公与舅舅的钱财。 继妹将怀孕即将生产的她推下悬崖。 更是得意洋洋地告诉了她一个惊天阴谋。 容沁瑶醒来后，决定成全继妹与未婚夫顾知远。 让他们夫妻长长久久，一辈子不离不弃。 谁叫她如此善良呢？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o896f18e3d25d6f33d3515a6472cea06c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=gzKP2bA0iGTznb4c30%2F8Qy%2FVQ9w%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o896f18e3d25d6f33d3515a6472cea06c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=E%2FlhpzXjgDLBnpMLz%2FqvTDq0tck%3D",
           "url": "https://fanqienovel.com/page/7698575644803746841"
         },
         {
-          "title": "丰腴通房又怀了，绝嗣世子哄娃中",
-          "author": "兰台朱鸟",
+          "title": "穿越千年，只为与君识",
+          "author": "溪云十九妹",
           "reads": "4.5万",
-          "intro": "【生子系统+养娃日常+宅斗打脸+甜宠】 　　安王府要绝嗣了！ 　　世子澹台砚后院妻妾无一所出，连皇上和丽妃都下了最后通牒：两个月内再无子嗣，直接过继庶子承袭王爵！ 　　为了延续香火，安王妃悬下天价重赏：生子立为世孙，生女直接请封县主。 　　满院姬妾杀红了眼，连配驴药、配猪药都往世子汤里倒，把堂堂世子爷吓得连夜翻墙躲进苏笙笙的汀兰水榭蹭饭。 　　苏笙笙穿成被卖入王府的丰腴小通房，开局就被迫侍寝，还被世子妃按头灌下一碗虎狼红花汤。 　　人人都当她断了生育根基，是个只能等死的废棋，妾室主母争斗都懒得往她院里多看一眼。 　　苏笙笙乐得清闲，靠着一手绝佳厨艺，把冷清的汀兰水榭过成了美食天堂，带着两个姐妹关起门来炸臭豆腐、煮麻辣烫、摊烤冷面，日子过得赛神仙！顺便将世子私下塞来的地契银票数到手软。 　　直到怀胎近三月，太医一把脉，全府彻底炸锅！ 　　不是说喝了红花汤终身绝育吗？ 　　这肚子里一男一女的龙凤金孙是哪儿冒出来的？！ 苏笙笙一个接一个的生。 通房，侍妾，贵妾，侧妃，平妻，世子妃。 澹台砚：“我要让你当王妃，当太子妃，当皇后。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o82bdd72f522845c5740f3996e7806d9a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=Ei7T%2B4RLcSn5DjyltoZrpwxIxjY%3D",
-          "url": "https://fanqienovel.com/page/7707768865500990488"
+          "intro": "医学博士苏云晚因为母亲留下的一块玉佩穿越到古代架空大雍国镇国侯府世子夫人苏云晚的身上。 一穿越便遭刚从边关回来的世子带回来路不明女子要立平妻之事，大雍素来无平妻先例，苏云晚要和离却遭候府反对。 候府老夫人更是翻脸，侯府只有休妻，而无和离之说。 苏云晚带着父亲留下的御赐金牌进宫面圣，靠医术救下突发急病的太后，得到御赐和离书。 当她再次靠医术救下战神王爷萧慕庭时，却不知道，他还有另外一个更神秘的身世，而那块带她穿越的玉佩也与萧慕庭有着不同寻常的关系……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obdc53c8a1835c098da2edceb5d033941~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=8ybudOCslZl6X6B9AuxYb5C9YsY%3D",
+          "url": "https://fanqienovel.com/page/7677783191763045401"
         },
         {
           "title": "清穿：九爷，九福晋又又又有喜啦",
           "author": "厉小幺",
-          "reads": "4.3万",
+          "reads": "4.4万",
           "intro": "【清穿➕签到系统➕好孕生子➕宫斗宅斗➕独宠➕搞钱躺平】 青棠一觉醒来发现自己穿越了，成为了臭名昭著的九阿哥胤禟的嫡福晋董鄂青棠。 糟糕，小命不保！ 九阿哥可是出名的八爷党，九龙夺嫡，九阿哥最终落得一个凄惨幽禁而死的结局。 明白自己的处境后，青棠一拍大腿，痛定思痛决定：败家！ 九阿哥作为八爷党的财神爷，经济支柱，没钱，这柱子不就塌了吗？ 没有钱的九阿哥，才是好阿哥，才是好爷们，才能调教成好老公！ 青棠拉着九阿哥，一路花钱一路爽，夫妻俩远离朝堂，吃瓜看戏，种地养娃，经营好自己的一亩三分地。 败家路上，青棠觉醒签到系统，各种好东西更是送不停！ 一个不小心，多子多福，这日子居然越来越红火啦！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o388d5a063c3e8ca836d72b257ab10a70~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=JGEhY9iPP7ARFJa8EYDWD2t2DWo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o388d5a063c3e8ca836d72b257ab10a70~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=IDQCC9NVOytq45XvSgl%2BSKBTXKk%3D",
           "url": "https://fanqienovel.com/page/7706780499653430297"
         },
         {
@@ -392,48 +410,48 @@
           "author": "愠禾",
           "reads": "4.3万",
           "intro": "【1v1＋上位者低头+拉扯＋追妻】 【前期端方君子，后期阴暗疯批】 【女主想要，女主得到】 一朝惊变，父母亡故，江玉琼只好北上投奔姑母 后来机缘巧合，她看上了姑母的继子，也就是国公府的世子时垣虔 家世、相貌，才能，无一不佳 她自幼生得漂亮，习惯了别人对她献殷勤的 江玉琼坚信 只要她肯出手，就没有她拿不下的人 结果让江玉琼恨得牙痒痒，时垣虔居然没有看上她 贱男人！ 他怎么敢的！ *** 时垣虔对江玉琼的第一个印象就是——漂亮 仗着一张漂亮的脸蛋肆意妄为，理所当然地认为谁都要拜倒在她的石榴裙下 愚笨，虚荣 可爱，娇气 以至于后来，时垣虔不想只当一个哥哥 他们是兄妹，理应是这世上最亲密无间的关系，不是么。 【排雷：不是善男信女，女鹅是自信爆棚又阴暗系的，配得感特别高】 【具体排雷在第一章】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oed60cecf2c2c490dee9dca3f0bf53b0f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=WHJA%2Fr5RH496oKExWcyGQerbYVQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oed60cecf2c2c490dee9dca3f0bf53b0f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=TK0HnhldU6qxrOonpkVeumYOSfk%3D",
           "url": "https://fanqienovel.com/page/7701278018685127705"
         },
         {
-          "title": "穿越千年，只为与君识",
-          "author": "溪云十九妹",
-          "reads": "4.3万",
-          "intro": "医学博士苏云晚因为母亲留下的一块玉佩穿越到古代架空大雍国镇国侯府世子夫人苏云晚的身上。 一穿越便遭刚从边关回来的世子带回来路不明女子要立平妻之事，大雍素来无平妻先例，苏云晚要和离却遭候府反对。 候府老夫人更是翻脸，侯府只有休妻，而无和离之说。 苏云晚带着父亲留下的御赐金牌进宫面圣，靠医术救下突发急病的太后，得到御赐和离书。 当她再次靠医术救下战神王爷萧慕庭时，却不知道，他还有另外一个更神秘的身世，而那块带她穿越的玉佩也与萧慕庭有着不同寻常的关系……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obdc53c8a1835c098da2edceb5d033941~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=glRejWEH%2BRaKeYXzC0G5y5mYi9E%3D",
-          "url": "https://fanqienovel.com/page/7677783191763045401"
-        },
-        {
-          "title": "皇兄的金丝雀",
-          "author": "什洛娘",
-          "reads": "4.3万",
-          "intro": "【改编漫剧《掌上珠月》已上线红果，更多版本敬请期待】 【疯批太子X软萌公主】(无血缘关系) 疯狗文学 -- 全天下都知道太子殿下宠爱我。 只有我知道，那份“宠爱”有多不堪。 他管控我的一切，不许我跟男人说话，也不许我踏出宫闱一步，更会在深夜闯入我的寝殿，捏着我的脸颊，把我吻得七荤八素，喘不上气。 我畏惧他，更逃脱不了他的掌控。 唯一的念头，就是熬到适婚年龄，远嫁出宫，我就能彻底离开这头披着人皮的疯兽。 终于，皇恩浩荡，圣旨赐婚那日，我欢喜得浑身发抖。 可新婚夜，当盖头被掀开，我看见他穿着大红喜袍，眼神炙热地看着我时—— 我发现我的心跳得快疯了。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o130b4a3581cacc5b49d392ef2b4a7abf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=3YTl7n1Okpq5T31CuXEMQb22vdc%3D",
-          "url": "https://fanqienovel.com/page/7634476635164511257"
+          "title": "丰腴通房又怀了，绝嗣世子哄娃中",
+          "author": "兰台朱鸟",
+          "reads": "4.2万",
+          "intro": "【生子系统+养娃日常+宅斗打脸+甜宠】 　　安王府要绝嗣了！ 　　世子澹台砚后院妻妾无一所出，连皇上和丽妃都下了最后通牒：两个月内再无子嗣，直接过继庶子承袭王爵！ 　　为了延续香火，安王妃悬下天价重赏：生子立为世孙，生女直接请封县主。 　　满院姬妾杀红了眼，连配驴药、配猪药都往世子汤里倒，把堂堂世子爷吓得连夜翻墙躲进苏笙笙的汀兰水榭蹭饭。 　　苏笙笙穿成被卖入王府的丰腴小通房，开局就被迫侍寝，还被世子妃按头灌下一碗虎狼红花汤。 　　人人都当她断了生育根基，是个只能等死的废棋，妾室主母争斗都懒得往她院里多看一眼。 　　苏笙笙乐得清闲，靠着一手绝佳厨艺，把冷清的汀兰水榭过成了美食天堂，带着两个姐妹关起门来炸臭豆腐、煮麻辣烫、摊烤冷面，日子过得赛神仙！顺便将世子私下塞来的地契银票数到手软。 　　直到怀胎近三月，太医一把脉，全府彻底炸锅！ 　　不是说喝了红花汤终身绝育吗？ 　　这肚子里一男一女的龙凤金孙是哪儿冒出来的？！ 苏笙笙一个接一个的生。 通房，侍妾，贵妾，侧妃，平妻，世子妃。 澹台砚：“我要让你当王妃，当太子妃，当皇后。”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o82bdd72f522845c5740f3996e7806d9a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=J5I7Pv%2BCat0VKKtV98R%2BoDR0S20%3D",
+          "url": "https://fanqienovel.com/page/7707768865500990488"
         },
         {
           "title": "清穿：清冷四爷夜夜娇哄",
           "author": "墨小陌",
-          "reads": "4.1万",
+          "reads": "4.2万",
           "intro": "（清穿+灵泉+独宠+甜宠+白切黑女主+小娇包） 　　苏宁儿穿成四爷府的一枚不起眼的小格格，日子倒也过的开心。 　　随身携带灵泉，手里握着娘家给的花不完的银子， 　　躺平，摆烂，混富贵日子，也挺好。 　　岂料府中偶遇四爷，被四爷一眼看上了…… 　　从此，人前清冷薄情的四爷，人后把她宠成了心尖尖。 　　心尖尖喜欢看话本，买下京城所有的话本。 　　不够？命人连夜写。 　　心尖尖和后院女人打架，罚其他女人禁足，心尖尖抱在怀里，小声哄。 　　心尖尖喜欢闺女？ 　　生，必须生，生十个…… 　　（避雷：女主是小娇包，不是大女主，前期非双洁，后期独宠女主一人，架空历史）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od387040249eff7b99ef55d4ef8b1c123~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=QBDclNKwOM%2FWug%2FSRIJwDq%2FXYks%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od387040249eff7b99ef55d4ef8b1c123~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=nGKDhWhBKjhODsxSUVb21MtyMCA%3D",
           "url": "https://fanqienovel.com/page/7707207622683806744"
         },
         {
-          "title": "咸鱼贵妃她把后宫卷成了喜剧",
-          "author": "半安浮生",
-          "reads": "4万",
-          "intro": "轻松搞笑+反套路+降维打击+甜宠 武将世家出身的武星星，进宫选秀那天只想做个混吃等死的咸鱼，结果殿前打了个饱嗝，竟被失眠暴躁的皇上错指为贵妃。入宫后，面对满宫精通琴棋书画、绿茶白莲花属性拉满的妃嫔们，武星星没有金手指，全靠一张“鉴婊”毒嘴和堪比泥石流的清奇脑回路，硬生生把勾心斗角的宫斗剧变成了大型乡村爱情喜剧。别人下毒陷害，她反手把毒蘑菇炒成一盘菜送去御书房；别人争宠献舞，她给皇上表演胸口碎大石。她只想拿着皇宫的高级退休金安稳活到太后，却让腹黑阴郁的皇上潇楠彻底上了头，不仅失眠症治好了，还天天黏在她宫里蹭饭。这后宫的嫔妃都被气得要遁入空门了，皇上怎么还在给她剥瓜子？！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1ff3876e4b89db4fee8e6ddb60147822~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=HQu4hBDzaZ9U6tE1L5kC%2BqSunm0%3D",
-          "url": "https://fanqienovel.com/page/7688741039414201368"
+          "title": "太傅他悔不当初",
+          "author": "琰七垚",
+          "reads": "4.1万",
+          "intro": "五年前，祝禾光对谢微之一钟情，对他痴缠不已，甚至害得他的白月光另嫁他人。三年前，祝禾光将已是嫔妃的白月光推下台阶，致其小产，因谋害皇嗣之罪被废去公主之位，贬为庶民。三年后，再次见到祝禾光，谢微之却对她步步紧逼，强行将她困在身边。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1e9bf46e37bbbf45f708bb17e1bfb564~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=MhxDtrTNYIz3rFDl66hBbochQWQ%3D",
+          "url": "https://fanqienovel.com/page/7648243601415080985"
         },
         {
-          "title": "重生之庶女谋士",
-          "author": "霜妃",
+          "title": "皇兄的金丝雀",
+          "author": "什洛娘",
+          "reads": "4.1万",
+          "intro": "【改编漫剧《掌上珠月》已上线红果，更多版本敬请期待】 【疯批太子X软萌公主】(无血缘关系) 疯狗文学 -- 全天下都知道太子殿下宠爱我。 只有我知道，那份“宠爱”有多不堪。 他管控我的一切，不许我跟男人说话，也不许我踏出宫闱一步，更会在深夜闯入我的寝殿，捏着我的脸颊，把我吻得七荤八素，喘不上气。 我畏惧他，更逃脱不了他的掌控。 唯一的念头，就是熬到适婚年龄，远嫁出宫，我就能彻底离开这头披着人皮的疯兽。 终于，皇恩浩荡，圣旨赐婚那日，我欢喜得浑身发抖。 可新婚夜，当盖头被掀开，我看见他穿着大红喜袍，眼神炙热地看着我时—— 我发现我的心跳得快疯了。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o130b4a3581cacc5b49d392ef2b4a7abf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=ph98z40GQM%2FHxAx3vVu4zwMCad0%3D",
+          "url": "https://fanqienovel.com/page/7634476635164511257"
+        },
+        {
+          "title": "皇后和她的忠犬九千岁",
+          "author": "泉大",
           "reads": "4万",
-          "intro": "沈玉钗是宁王侧妃，替宁王献计夺权，机关算尽，最后换来的是宁王妃的一杯鸩酒，和死前的一句嘲弄： 　　“你身后空无一人，我身后有父兄，有手握实权的亲族。” 　　重生十五岁，她回到沈家进京前夕。 　　嫡姐的婚事成了难题，庶姐的心思无人知晓，兄长的前程一片灰暗。 　　而她，知道所有人的结局，这一次，她要三姐妹抱团，一荣俱荣。她要整个沈家，成为她的后盾。 　　她借一幅《乔木栖禽图》，把自己送到太子面前： 　　“乔木有枝，飞鸟择而栖焉。殿下，我想做您的谋士。” 阅读提示：女主心狠手辣，想做的事不择手段也要达成，道德感较低，不喜勿入",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5ff848c4943b32550232a67717801e46~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798784526&x-signature=PVBAtPxFc0NvqbUVHTlrt7pGXFo%3D",
-          "url": "https://fanqienovel.com/page/7698318534476041241"
+          "intro": "【1V1+养成系忠犬+假太监+重生+爽文】 王令仪是下嫁的皇后，最终落得一个满门抄斩，惨死冷宫的下场。死前抱着她痛苦白头的竟然是虞齐镇的走狗太监——维莠。 重生到大婚前一个月，她依旧决定进宫，但这一次，她要虞齐镇加倍品尝她所承受的痛苦，而那个为她白头的太监，先一步被她从泥里捡起来。 她挑起维莠的下巴，“虞齐镇养的是走狗，我养的是忠犬。” 维莠耳根通红，眼睛却像狼一样盯着她，“只忠于娘娘一人。”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7975a6a089366996ea46f281349240ba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798870146&x-signature=a4LeJb6xt5st2w2M1V8%2FhNvyN2A%3D",
+          "url": "https://fanqienovel.com/page/7712390110989257790"
         }
       ]
     }

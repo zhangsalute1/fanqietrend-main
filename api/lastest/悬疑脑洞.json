@@ -1,136 +1,124 @@
 {
   "type": "悬疑脑洞",
-  "date": "2026-12-31",
-  "prev_date": "2026-12-30",
+  "date": "2027-01-01",
+  "prev_date": "2026-12-31",
   "category": {
     "name": "悬疑脑洞",
     "trend": {
       "new_count": 1,
       "dropped_count": 1,
       "new_books": [
-        "盗墓：我在盗墓世界收集库洛牌"
+        "盗墓：全员恶人，都觊觎我的妻子"
       ],
       "dropped_books": [
         {
-          "title": "诡异降临：她画得丑，但无敌",
-          "intro": "苏良穿成废材真千金。 诡异降临，别人觉醒吊炸天的异能，她觉醒出一支笔。 在众人的嘲笑声中，她画了把“真理”，一枪崩掉了S级诡异的脑袋！ 但，她的画技实在堪忧—— 画出的高级药剂，像歪脖酱油瓶； 画出的"
+          "title": "盗墓：我在盗墓世界收集库洛牌",
+          "intro": "沐羽好好的在家躺着睡觉，一睁眼家变了，还有一个黄色的玩偶让他收集库洛牌。 从此，道上人都知道，只要遇到无家小三爷和一个未成年的小孩——跑，立刻跑，拿出吃奶的劲儿跑。 （有私设，主角之前不知道库洛牌，没"
         }
       ],
       "top_risers": [
         {
-          "title": "诡异NPC：开局就当怪物妈",
-          "change": "+6"
-        },
-        {
-          "title": "星际最强恐怖副本设计师",
-          "change": "+2"
-        },
-        {
-          "title": "什么？相亲对象全是副本boss",
-          "change": "+2"
+          "title": "不是？恐怖游戏Boss也能网恋",
+          "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "穿进恐怖副本，但我是漂亮娇妻诶",
-          "change": "-2"
-        },
-        {
-          "title": "恐怖副本：反派亲妈她有无限诡币",
-          "change": "-2"
-        },
-        {
           "title": "我的病又犯了【无限】",
-          "change": "-2"
+          "change": "-1"
+        },
+        {
+          "title": "我在盗墓世界绑定了美食系统",
+          "change": "-1"
         }
       ],
       "reads_growth": [
-        {
-          "title": "诡异NPC：开局就当怪物妈",
-          "growth": "+1.5万"
-        },
         {
           "title": "当满级大佬闯入幸存游戏后",
           "growth": "+8000"
         },
         {
-          "title": "什么？相亲对象全是副本boss",
+          "title": "星际最强恐怖副本设计师",
           "growth": "+8000"
+        },
+        {
+          "title": "什么？相亲对象全是副本boss",
+          "growth": "+7000"
         }
       ],
-      "summary": "新增1本上榜；1本掉出（《诡异降临：她画得丑，但无敌》）；《诡异NPC：开局就当怪物妈》排名上升+6位；《诡异NPC：开局就当怪物妈》阅读量+1.5万。"
+      "summary": "新增1本上榜；1本掉出（《盗墓：我在盗墓世界收集库洛牌》）；《不是？恐怖游戏Boss也能网恋》排名上升+1位；《当满级大佬闯入幸存游戏后》阅读量+8000。"
     },
     "books": [
       {
         "title": "当满级大佬闯入幸存游戏后",
         "author": "岁拾伍",
-        "reads": "11.3万",
+        "reads": "12.1万",
         "intro": "【无限流+无CP+女频悬疑+智斗+游戏解密】 失忆的江离参与了一场诡异的幸存者游戏。 十二名玩家被困在别墅内，每三天进行一场游戏。 幸存者可以得到巨额的财富，而淘汰者则要面临死亡。 为了生存，江离只能被迫卷入纷争之中。 可渐渐地她发现，这场阴谋，好像远没有她想象中那么简单......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1aed1f0dbc5b8c48b08bdff4e7ac75f6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=W9h83W7hKW%2BeEaSIur9XLGyEVUQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1aed1f0dbc5b8c48b08bdff4e7ac75f6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=%2B2fv%2FdkUbjmd1txttOc%2FEXnx8bw%3D",
         "url": "https://fanqienovel.com/page/7664560252364278808"
       },
       {
         "title": "盗笔：我靠换装系统伪装张家祖宗",
         "author": "盐鱼律己",
-        "reads": "10.5万",
+        "reads": "10.2万",
         "intro": "(评分刚出，后面会涨～吧) 【祖宗+张家人+护犊子+换装+女主万人迷+all向无CP，张家全员单向暗恋】 因为左脚先下床，张念安穿越了。 穿越了到了盗笔宇宙中，成为原著中没有的一个角色，张家古楼守楼人。 并且她还觉醒了换装系统，只要维修破旧的张家古楼，便能获得积分，解锁各色带特效的绝美时装，完成终极奖励，可获得百亿现金返还原世界。 看着面前堪比废墟的古楼，以及孤单弱小的自己，张海念做出了个违背张家祖宗的决定。 她要出门找人修楼，祖坟都成废墟了，张家人还在外面荡悠，成何体统！ 于是，南部档案、九门、南疆等多地开始流传一道传说。 张家人，你们祖宗喊你们回去修祖坟！！！ …… 特效大就够了，至于实力，你先别管。 不过…这楼修着修着，怎么不对劲起来？你们那是什么表情？？ 南部张海侠:“自从被前辈救下开始，我的一切都是归属前辈，归属张家的。” 南部张海楼:“前辈让我往东我决不往西，只要前辈留下我。” 九门张小鱼:“跟随佛爷一直是我的夙愿，而跟随前辈是我的宿命。” 南疆张千军万马:“一支穿云箭，一眼误终生。 ” …… 张念安:“啊，我只是想快点修完楼，回去继承百亿奖励？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o283b530fb7aff5f53b7373bde9d1792d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=WAOZyMm7yf%2Bxxci7XmPo1%2FF8JDU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o283b530fb7aff5f53b7373bde9d1792d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=GtHGbV7RqUoN9VM3nSnbqxGkP7I%3D",
         "url": "https://fanqienovel.com/page/7695935168934054974"
       },
       {
         "title": "星际最强恐怖副本设计师",
         "author": "无限宇宙",
-        "reads": "7.3万",
+        "reads": "8.1万",
         "intro": "（刚开分，古法手搓副本，微恐，女主无CP） 乔澜死后穿到了星际时代，还必须参加恐怖游戏设计大赛。 她本来以为星际玩家肯定没玩过恐怖游戏，自己凭借上辈子蓝星令人眼花缭乱的恐怖惊悚文化就能实现轻松碾压。 可谁曾想，这个星际最热门的居然是惊悚恐怖游戏，经典场景学校医院山村，经典剧情直播冥婚笔仙居然全都被玩烂了？ 看着在星际时代遍地开花的蓝星中外传统恐怖元素，乔澜眉头一皱，觉得穿越者前辈也太不讲武德了，不过—— 这种高难度挑战她喜欢！ 星际玩家已经玩腻了各种恐怖游戏套路？那当她反手掏出地狱难度规则系无解厉鬼的时候，玩家还能从容通关吗？ 【吊诡别墅】 “不就是经典郊外鬼屋惊魂剧情吗？只要我们不落单不掉队，帮助受害者的鬼魂复仇……不对，什么叫厉鬼莫得感情只想杀人啊？！” 【无禁校园】 “经典校园副本！只要不作死不掉队紧紧抱团，过本易如反掌……为什么越抱团死得越快啊？！” …… 厉鬼是没有情感的，刀人是又快又阴的，即死规则是要自己找的。 星际玩家没想到恐怖游戏发展了这么多年，居然还能有新花样，痛并快乐着，将乔澜捧上了这个时代的恐怖游戏神座！ （无感情线，女角色含量高。）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46f2ab9229407f11a505057d8832392d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=L%2Fovtv1s3DECLqlXcqfDTyT9FfM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46f2ab9229407f11a505057d8832392d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=kRnMOSTCg%2BTQzYJg0xFQya2BMv0%3D",
         "url": "https://fanqienovel.com/page/7716411489598311486"
       },
       {
         "title": "什么诡异？那是我柔弱可欺的家人",
         "author": "枝南棠",
-        "reads": "6.8万",
+        "reads": "6.6万",
         "intro": "【评分刚出，后面会涨】 【无cp团宠】 闻予星被养兄一刀捅死，才知道自己是一本诡异团宠文里的炮灰。 是在女主走丢后，他们缓解思念的工具人。 最终在女主被找回后，在她真诚善良的衬托下惨死。 重生后，闻予星直接假死跑路。 本想回孤儿院“复读”几年，谁成想意外被一家人收养。 杀鱼赚钱的爸，家庭主妇的妈，自愿当“鸭”的大哥，生病治疗的二哥，社会黄毛的三哥，单纯善良的小弟。 是个朴实善良且贫穷坚强的一家。 直到再次进入诡异副本。 以为又要九死一生，就看见爱美的爸爸系着粉色碎花围裙手臂变成屠刀化身人类收割机，温婉的妈妈微笑间，手中的红线穿透人体，让玩家自相残杀。 闻予星：“……” 她肯定是没睡醒。 …… 自从发现大哥隐藏的“身份”，闻予星一直想让他远离做鸭，好好学习。 每天如履薄冰打探，生怕那些年纪大的男人欺负哄骗了他。 后来，发现他是玩家榜榜首。 “……” 她尴尬一笑：玩家好啊，玩家妙！ 可下一秒看见身为玩家的大哥亲手将其他玩家杀死，并夺走了他们的财富。 “！！！” 不对！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5b95828fd3c231652dc8ff05cf61f897~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=NbfvrTwWVYg3iZfh%2BHV1RzK9PqI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5b95828fd3c231652dc8ff05cf61f897~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=qk%2B84gREy4UCRU0NN2yYjXBfCKY%3D",
         "url": "https://fanqienovel.com/page/7682314120841923609"
       },
       {
         "title": "穿进恐怖副本，但我是漂亮娇妻诶",
         "author": "做饭鸭鸭",
-        "reads": "6.7万",
+        "reads": "6.4万",
         "intro": "（刚出分） 【无限流+甜宠+切片男主+娇妻人设+微惊悚】 奚雪棠是个小有人气的十八线小网红，但她走的是黑红路线。 因为她给自己立了娇妻人设，吃饭要用宝宝碗，打针要用宝宝针，遇见一点事情就眼泪汪汪的叫老公。 黑粉们都骂她是依靠男人生存的菟丝花，整天就在网上拍雷人小视频恶心人，不如趁早找个男人嫁了，不要在网上败坏风气了。 她不以为然，每天兢兢业业地维持自己的人设，没想到一朝翻车，她进入了恐怖副本，更倒霉的是她身上还绑定了一个娇妻系统，要是不扮演好娇妻的人设，她就要被娇妻系统用宝宝碗狠狠攮死。 【恐怖新婚】 [你结婚了，你很爱自己的丈夫，你的丈夫也很爱你，但是到了晚上，你英俊的丈夫会变得扭曲古怪，每次睁开眼都能看见丈夫直勾勾的眼神……终于有一天，丈夫问你愿不愿意为他去死？] 【守灵人】 [婆母说你克死了她的儿子，逼着你去守灵，并且以后还要为死去的丈夫守一辈子的寡，但你正是娇艳的年纪，总是会引来别有用心者的视线，窗户外总会有偷窥的眼睛，坟墓里也会发出细微的声响……]",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8d6800ddeee350cf494af0db4b338828~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=fknXzavVM2nawGry4Bg4b9EizvY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8d6800ddeee350cf494af0db4b338828~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=rt3HClZrn%2B5vRKT0QOEc98vLvUQ%3D",
         "url": "https://fanqienovel.com/page/7708091491180104766"
       },
       {
         "title": "盗笔：张家人去攻略，完了！",
         "author": "想要发财的富贵",
-        "reads": "5.4万",
+        "reads": "5.6万",
         "intro": "【评分刚出，无cp，主角为原创土著人物，非常规爽文，人物时间线有改动。】 洪武年间的张家族长意外与汪藏海结识，不幸被对方发现了张家的存在，从此开启了两个家族上百年的恩怨纠缠。 在那之后族内的卦师给出一句批语：【山海隔千年，戚戚不可见。】 一旦相见，意味着张家离灭族不远了。 可后面还有两句：【云归照故里，耿耿守长明】 于是张家族长做了一个决定，他暗自分出了一脉本家人，如果后世张家真的有灭族之灾，那么这一脉将是最后的火种。 但只有族长和麒麟女才知道他们在哪儿。 …… 而几百年后的另一个张家族地，临近退休的攻略系统【258】绑定了刚出生的张云时。 这孩子的血脉浓度让他备受长老的关注。 【258】濒临崩溃，绑定张家人就算了，怎么还是一个麒麟崽。 让一个从小在张家长大的张家人去做攻略任务，你疯了还是我疯了！ 反正【258】还没疯，他决定和张家人争夺养崽权。 三岁后，系统捂着脸想给过去的自己一巴掌，装什么不好，非得装山君，哪怕是天授也行啊！ 幼崽张云时戳了戳手心装死的蝴蝶：【蝴蝶妈妈，你怎么了】 系统没招了，只好玩谐音梗安慰自己：【你蝶来咯！】 七岁时，族地来了一个外人，她有好多儿子、女儿。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa15ec94a2b5edc72eb1decf57e38750b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=n%2FFvUPPgKFkl9sVYWLGQKhX5txY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa15ec94a2b5edc72eb1decf57e38750b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=EH%2F%2BYK9CKZm2utNkmsC4E2ah8cY%3D",
         "url": "https://fanqienovel.com/page/7703524774542052414"
       },
       {
         "title": "什么？相亲对象全是副本boss",
         "author": "应念昭昭",
-        "reads": "4.8万",
-        "intro": "评分刚出，会涨的【微微恐无限流＋甜宠＋男全洁＋副本boss+1VN】 时妤参加了一场高端相亲。 她的要求很简单：长得好看，脾气稳定，有钱，还愿意照顾她。 经过层层筛选，她从二十四位优质男嘉宾中选出八位，签下“七天情侣体验协议”。 可她不知道，所谓老钱世家公子、乐园老板、名校教授、集团总裁……全是恐怖副本里令人闻风丧胆的S级Boss！ 玩家在古宅里九死一生，时妤却裹着软被喝安神汤。 玩家被鬼怪追得满院逃命，时妤却摸着鬼怪脑袋夸它可爱。 而且每结束一段体验，她都会暂时忘记这七天的心动。 但八位Boss，谁也没有忘。 第57天，八段记忆同时归还。 时妤看着门外排成一排、等她选择的恐怖大佬，陷入沉思。 要不.....都留下？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o55d0ac5e8aef7fbcb9b923f82582776b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=ZSnTybsz7ZHOiw%2BhmcUSEZtVOXw%3D",
+        "reads": "5.5万",
+        "intro": "评分刚出，会涨的【微微恐无限流＋甜宠＋男全洁＋副本boss+1VN】 时妤参加了一场高端相亲。 她的要求很简单：长得好看，脾气稳定，有钱，还愿意照顾她。 经过层层筛选，她从二十四位优质男嘉宾中选出八位，签下“七天情侣体验协议”。 可她不知道，所谓老钱世家公子、乐园老板、名校教授、集团总裁……全是恐怖副本里令人闻风丧胆的S级Boss！ 玩家在古宅里九死一生，时妤却裹着软被喝安神汤。 玩家被鬼怪追得满院逃命，时妤却摸着鬼怪脑袋夸它可爱。 而且每结束一段体验，她都会暂时忘记这七天的心动。 但八位Boss，谁也没有忘。 第57天，八段记忆同时归还。 时妤看着门外排成一排、等她选择的恐怖大佬，陷入沉思。 要不.....都留下？ 第一章作者有话说，有避雷，谢谢",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o55d0ac5e8aef7fbcb9b923f82582776b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=y59pMtJLAZYlybbooGIkt7JVWAw%3D",
         "url": "https://fanqienovel.com/page/7718278572917394456"
       },
       {
         "title": "盗笔：穿成张起灵姑姑",
         "author": "雪糕99",
-        "reads": "4万",
+        "reads": "3.8万",
         "intro": "评分刚出，应该会涨 【无cp＋胎穿+系统+演技派+原著向】 胎穿躺平十二年，迟到系统终于上线，张拂淼才知道自己居然是穿书，还成了大热IP男配的姑姑？！ 系统一看见张拂淼大惊失色：【什么！你居然一点武功都没练！】 张拂淼回想起原著内容，心如死灰：“还有活下来的风险吗？” 时间线从张起灵出生的前三年开始 💥避雷： 主角一开始不知道自己是穿书，不知道原著内容，对于张家的长生也以为是这个世界都这样（毕竟是山沟沟隐居，民国联络困难）系统上线才知道一切 亲情，友情向，整体基调偏温馨搞笑 张家族人也不是全部沉默寡言，脸谱化的高冷，会有不同性格 主角是新一代领头者，张家五长老，张家弟子会崇拜追随她，张家长辈相信她，放权给她（注意：前期不是，要成长一下） ⚡️女主本人性格比较咸鱼，就想找个地方躺平养老，想看大展宏图带领张家辉煌的可以掉头了 ⚡️小哥会接任族长，泗州城这条线不会改 ⚡️会救人，是对小哥溺爱的长辈，爱屋及乌也看重小哥在意的人，受不了不要看 无cp是全文无cp，走的亲情友情线 私设如山，自隔腿肉，HE，介意误入",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oabd3642594ee86539ffcdea70bbd0e1e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=kZhTqmFQpxF7SNNKUBNCpbffyhc%3D",
+        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2oabd3642594ee86539ffcdea70bbd0e1e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=%2FsDk1fbST9LXe%2FuIBHFnemnAaw4%3D",
         "url": "https://fanqienovel.com/page/7682700085024525336"
       },
       {
         "title": "恐怖副本：反派亲妈她有无限诡币",
         "author": "木幺儿",
-        "reads": "4万",
+        "reads": "3.8万",
         "intro": "刚开分【诡异boss+女主骨感美人且有钱+养崽+无cp】 苏棠死后穿越诡异世界，花了三千年杀穿副本，奖励无限诡币。 钱多的没地方花，这才想起自己还有四个崽，兴高采烈的返回蓝星—— 好家伙！ 老大成了黑化反派，被人当血包，深藏白月光。 老二成了舔狗恋爱脑，是非不分，一心作恶，对抗女主。 老三老四两个龙凤胎，一个自闭症，一个精神小妹。 好嘛，四个崽四条线，全是反派炮灰命！ 没关系，她有钱！ 死亡电梯、国中高校、血月医院、深夜食堂... 她一路买买买！ —— 玩家们疯了：一个诡异，买这么多恐怖副本干什么？！ 苏棠：崽多，家产不够分，当妈的得一碗水端平。 现实世界慌了，恐怖副本接连降临。 官方组织上门：“苏女士，您管不管？” 海外组织来电：“苏女士，合作吗？” 顶级财阀跪求：“苏女士，求入股！” 苏棠大手一挥：“本人已死，有事找我儿子！” 众势力眼泪汪汪：“那…您还缺崽吗？会喊妈的那种！” 四个崽抱住苏棠：“妈妈，贴贴！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3dd7fd16ade86fd6caf094ba0ca61fe3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=UdMIgBL25Pbxl49pjSIVI9RDxEI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3dd7fd16ade86fd6caf094ba0ca61fe3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=4NJbfii%2FZgMnzOaQhOOulNl3KeM%3D",
         "url": "https://fanqienovel.com/page/7707218998554807320"
       },
       {
@@ -138,7 +126,7 @@
         "author": "梦在他方",
         "reads": "3.7万",
         "intro": "【实体出版中】[无CP+怪物幼崽+救赎治愈+微群像+团宠+万人迷魅魔型领袖] 连半雪失业后被拉进惊悚逃生游戏，一上来就要被喊妈妈的恶魔幼崽吃掉。 连半雪:“……”不慌，问题不大。 后来S级深渊副本开启，满级恐怖BOSS登场。 所有玩家被撵得抱头鼠窜，转头一看，杀伐果断嗜血暴戾的BOSS，居然缩在连半雪怀里，红着眼睛抱紧不放。 玩家：“？？？” 同样都是小垃圾，为什么BOSS对你不一样！ _ 一次意外，两次偶然。 当数不清的BOSS对连半雪表现出不一般，主动献上积分道具，俯首称臣。 无数玩家眼红得滴血：这个连半雪，她凭什么？ 只有BOSS们知道。 凭连半雪无论多少次都会将祂们从深渊中拉起来，挡在祂们身前，对毁灭的命运嗤笑说：“不。” _ 黑暗城堡的公爵遗孀，惊破众人眼球的潜力新人黑马，死亡大学的见习教师，声名鹊起的杀神“百刀斩”，无上神国的高塔圣女...... 不管是扮演鬼怪NPC，还是作为玩家通关副本，连半雪永远只是认真过日子，去做自己认为对的事。 她是鬼怪的救赎者，是玩家的希望灯塔，以凡人之躯掀翻神庭 鲜花载誉，荣光亘古，万众臣服。 世界为她加冕为王。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe33ba6e68ca817ba088437885506485e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=35A9HvCwvAVgYWuQWMgMV1impys%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe33ba6e68ca817ba088437885506485e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=mki6ABETAgtycfCCMJBoR5%2BheZg%3D",
         "url": "https://fanqienovel.com/page/7687219526882036760"
       },
       {
@@ -146,55 +134,55 @@
         "author": "青椒小鱼",
         "reads": "3.4万",
         "intro": "【女主+乐子人+心机多男主+魅魔+all+盲盒系统】 人生总是有起有落，比如说刘钰的人生。 先有个好消息，后面总会跟着坏消息，比如说…… 在现代被大运撞的时候，掉到了古代。 在古代被谋逆的时候，被系统带回了现代。 就是这个现代有点不一样！ 走哪都遇到盗墓贼！ 这不巧了吗？ 刚好她也不是什么有道德的人。 只要你许愿，沙海黑寡夫她都敢打！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od118bceaa861bc2f1092d9756af1130e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=N3Pa8eQI5SZS4DM%2Fj3CiGD5CJHE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od118bceaa861bc2f1092d9756af1130e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=xADq5Ttep664stA0Acj6fEnqmHE%3D",
         "url": "https://fanqienovel.com/page/7714315699459476542"
       },
       {
         "title": "盗墓：再相逢",
         "author": "爱吹牛的小蛤蟆",
-        "reads": "2.6万",
+        "reads": "2.7万",
         "intro": "注：多CP+多私设+万人迷+有副CP 洛卿6岁的时候穿越了，来到了一个陌生的世界，赖上了一个沉默寡言的哥哥，之后又遇到了一个吊儿郎当没个正形的哥哥，洛卿跟这两位一起生活了10年，这10年里，他们过得很开心，像家人一样，但是洛卿不属于这里，这具身体也只够洛卿活10年。 那一年，洛卿16岁，死在了张起灵的怀里，黑瞎子和张起灵将洛卿埋在了他们一起生活的地方。 洛卿死后再次睁开眼，回到了当初穿越前，自己还是6岁的时候，但现在的洛卿没有穿越之后的记忆，过上了普通人的生活，直到25岁再次迎来死亡，躺在病床上，洛卿才知道，疼爱自己的父母，瞒着她的一个大秘密。 张起灵和黑瞎子在洛卿死后的十几年后，见到了一个和洛卿长得一模一样的女孩。 …… 小剧场： 张起灵：“卿卿，别再抛下我了，别再抛下哥哥了。” 黑瞎子：“小阿满，别再消失了，我真的会疯的。” 吴二白：“卿卿，我知道你一直都还活着。” 吴邪：“我不要你做我的小姑姑，也不要你做我的婶婶，我要你做我的女朋友。” 吴三省：“我是该叫你姐姐呢，还是该叫你嫂子呢，还是该叫你侄媳妇呢？” 注意，本文有太多的私设了，为了让剧情更合理，所以时间线大家请勿考究。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o337a3861bd28dde2649e3773e782830a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=BmzQLoSUUzAJ7hf1mv8zh%2FhhGcg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o337a3861bd28dde2649e3773e782830a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=tEXYJFIOvwlqjLIC4RWAqObga3o%3D",
         "url": "https://fanqienovel.com/page/7710264505694948414"
       },
       {
         "title": "盗墓：说好高冷全员却以为我重伤",
         "author": "一觉不知梦",
-        "reads": "2.5万",
+        "reads": "2.6万",
         "intro": "【万人迷＋团宠＋all】林昭穿越了，绑定了个小黄鸡系统。 遇到危险，别人拿黑驴蹄子，他掏尖叫鸡，吴邪看呆了。 被瞎子强行搂脖子，小哥直接拔刀砍人：“别碰他！” 解雨臣更是砸钱如流水，天灯随便点。 林昭以为这是个无脑爽局，直到他发现小哥总想把他锁在身边，瞎子红着眼叫他“昭昭”…… 林昭麻木脸：“我就一打工人，你们别发疯。” 小哥死死抱住他：“你敢跑，我打断你的腿。” 系统瑟瑟发抖：【宿主，全员疯批，快跑！】 “不，他是我的。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8f5114165b6779321d055fda3e6fb6c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=ugpoXkUWxDN8yfbc%2Fjue0V%2Fimp8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a003db278f2f2369acd179e135e0d29~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=rykuI%2Fu5Wnh8phj7z%2BLv3t76%2BKw%3D",
         "url": "https://fanqienovel.com/page/7695817501677980696"
-      },
-      {
-        "title": "我的病又犯了【无限】",
-        "author": "一张兑奖券",
-        "reads": "2.4万",
-        "intro": "刚开分，字多了会涨 【无限流+女主迪化流+无CP+手搓原创副本】 如何做一个正常人，这是万里月的人生课题 14岁，她看见爸爸把脑袋放在餐桌上。 确诊双相。医生说会出现幻觉。 96个志愿退了95个，万里月终于考上了大学。 报道第一天，手环弹出一行字： 【欢迎来到好好吃零食便利店，请尽快下车，自愿参与请点击，确认\\取消】 被拉入副本的同学瑟瑟发抖:毫无准备啊，救大命！ 争做优秀大学生的万里月:哦，是社会实践课？努力拿满分！ 她平淡地看着周遭的一切异常，心里只有六个字：我的病又犯了。 直到手环跳出一行字 【SAN值：100（您非常健康）】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od925194d14fe5c7eddea1539004a1239~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=klFSuB5lHOal8v1QCET%2BHpG%2BqQ4%3D",
-        "url": "https://fanqienovel.com/page/7683971463988136984"
       },
       {
         "title": "不是？恐怖游戏Boss也能网恋",
         "author": "熙水迢迢",
         "reads": "2.3万",
         "intro": "【恐怖游戏无限流＋规则怪谈＋非人类男主＋双洁甜宠】 单纯不傻白甜妹宝x恋爱脑诡异阴湿boss男主 温玉溪从小患癌，二十岁这年，医生宣告她时日无多。 她没什么遗憾，唯一放心不下的，就是那个从未见过面的网恋男友。 男友说自己身体特殊，不能见人。 温玉溪深表理解，毕竟她也是个常年住院的病秧子。 直到临死前，她被拉进了一场恐怖生存游戏，这里的玩家都是带着强烈求生意志的将死之人，一旦在游戏里死亡，就会被彻底抹杀。 系统告诉她，只要攒够一个亿金币，就能带着健康的身体和一个亿现金重返现实。 温玉溪：不是，可是我不想活了呀，我到底是怎么进来的？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o155b9a8da1117357acbf35f967c80bb7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=AXn%2B5TViVW1ifeq2zyEp5IvMtIw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o155b9a8da1117357acbf35f967c80bb7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=I3oCtyaSKJjdKD0weW2RuCnTX2Q%3D",
         "url": "https://fanqienovel.com/page/7705333338881412158"
+      },
+      {
+        "title": "我的病又犯了【无限】",
+        "author": "一张兑奖券",
+        "reads": "2.3万",
+        "intro": "刚开分，字多了会涨 【无限流+女主迪化流+无CP+手搓原创副本】 如何做一个正常人，这是万里月的人生课题 14岁，她看见爸爸把脑袋放在餐桌上。 确诊双相。医生说会出现幻觉。 96个志愿退了95个，万里月终于考上了大学。 报道第一天，手环弹出一行字： 【欢迎来到好好吃零食便利店，请尽快下车，自愿参与请点击，确认\\取消】 被拉入副本的同学瑟瑟发抖:毫无准备啊，救大命！ 争做优秀大学生的万里月:哦，是社会实践课？努力拿满分！ 她平淡地看着周遭的一切异常，心里只有六个字：我的病又犯了。 直到手环跳出一行字 【SAN值：100（您非常健康）】",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od925194d14fe5c7eddea1539004a1239~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=Ou3pUL%2BYFQK0Qjndl%2B%2FUZVFXjcs%3D",
+        "url": "https://fanqienovel.com/page/7683971463988136984"
       },
       {
         "title": "【美恐】恐怖片反派都想独占我",
         "author": "印斯茅斯居民海鲜过敏",
-        "reads": "2.3万",
+        "reads": "2.2万",
         "intro": "【美恐｜人外｜万人迷｜团宠｜覆面系｜修罗场】新书刚开分。恐怖片爱好者为爱发电之作。 黎夏死而复生后，误入了恐怖电影交汇的世界。 这个世界的奇怪之处如下： 出门旅游，被重卡司机追杀，这段亡命追逐成了她的赛车启蒙课。 半夜睡被铃声吵醒，电话那头传来沙哑低笑：“你最喜欢哪部恐怖电影？我会让你亲身体验一遍。” 黎夏：“我喜欢……（此处罗列几十部恐怖电影）。”鬼面杀手：“…………” 沃伦夫妇坚信邪恶来自灵界，可以被信仰驱逐，直到黎夏从包里掏出…… 覆面杀手摘下面具，被她一把按回去。 “覆面系就要守覆德。” …… 恐怖BOSS而已，放马过来，她不害怕死亡。 后来才发现，在这个世界上最可怕的不是死亡。 注意：内含砍杀电影、恐怖喜剧、cult、驱魔类、鬼娃、温子仁系列……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6627620b84714ae2b3642b36cc2e0e7d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=%2FX%2FPEn7movSQO0g%2BmfntgxnduXU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6627620b84714ae2b3642b36cc2e0e7d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=EajbsT%2BRQLABE35ITFMqfQKe27U%3D",
         "url": "https://fanqienovel.com/page/7624388387109080088"
       },
       {
         "title": "盗笔：化形小猫超有钱",
         "author": "千里百丈",
-        "reads": "1.9万",
+        "reads": "2万",
         "intro": "（系统+团宠+成长+保证he） 建国后不许成精，所以都知道，那建国前的你总管不了吧。 小猫温稚就是这样的，原本他一只猫可以活很久，平常再去山下的寺庙抓只锦鲤，日子一点都不孤单。 但一个叫系统的东西到来，打破了平静的日子。 命运的天选之子啊，你决定好，开启未来的征途了吗？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1404629d85ed6a1f87c0dcb636f1e318~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=tqiIG3nHPJou0vGYPhAckkI00zA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1404629d85ed6a1f87c0dcb636f1e318~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=wxQ%2FefcqRJ6%2BqLhwSlUNKgxBrq4%3D",
         "url": "https://fanqienovel.com/page/7713589704381189182"
       },
       {
@@ -202,24 +190,24 @@
         "author": "泊梧桐",
         "reads": "1.7万",
         "intro": "【女强+无CP+清醒人设+不吃亏不吃苦+人生模拟系统】 苏见月刚穿越就绑定人生模拟系统，还以为要走上人生巅峰。 结果诡异入侵，人类天赋觉醒，普通人成了消耗品，能活下来的都是老银币！ 不慌，她先模拟人生探探路！再凭借模拟装预言家！ 她真正的觉醒天赋：神偷（概念版），偷神偷诡偷技能，全都拿来吧你！ 模拟中偷的，也能带走！ 无数诡神一觉醒来天塌了，我宝贝呢？我诡物呢？我的……命呢？ …… 团队作战，全员老银币！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o34db351622e2031df5bb6027b34bcc37~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=zN00h28KvZVKpDhhh3iR3VxtCFs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o34db351622e2031df5bb6027b34bcc37~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=pKJAob4eO35pwEn7Q%2B%2BwjITWbcU%3D",
         "url": "https://fanqienovel.com/page/7711297443895184408"
+      },
+      {
+        "title": "盗墓：全员恶人，都觊觎我的妻子",
+        "author": "笑生香",
+        "reads": "1.6万",
+        "intro": "（老九门+南部档案+雄竞＋修罗场＋万人迷+ALL男全洁） 　　仓觉觉醒了。 　　她身负阎王血统，即将被献祭。 　　系统告诉她，攻略目标人物，获得对应积分，不但可以活命，还可以走上人生巅峰。 　　仓觉恶毒地使用金手指，每晚随机挑选男主变成玩偶，轻拢慢捻抹复挑，攻身又攻心—— 　　别人的忠犬跪在她脚边。 　　逃婚的未婚夫也态度大变。 　　再后来，手握重权的张大佛爷，性子桀骜的陈皮阿四，俊美无双的二月红…… 　　* 　　呜呜呜，真的吃不下了。 　 　　【注意事项】 　　1.ooc预警，不完全遵循原著时间线 　　2.原创内容偏多。 　　3.非大女主文，只想谈恋爱，只想谈恋爱，只想谈恋爱，所以会拆官配。 　　4.各男主为了得到女主，会不择手段。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oecee4e21b1aef1e97a62d8544e1ce4f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=a7YcnRLpep%2B1VfidLBn8KqNdzB4%3D",
+        "url": "https://fanqienovel.com/page/7714221549720456216"
       },
       {
         "title": "我在盗墓世界绑定了美食系统",
         "author": "爱吃甜的小胖子",
         "reads": "1.5万",
         "intro": "苏粟加入倒斗队伍前。 众人背包标配：压缩饼干、黑驴蹄子、绳索、洛阳铲、各式武器，全副武装严阵以待。 苏粟加入队伍后。 众人背包统一升级：锅碗瓢盆加筷子，顺带揣好自己干饭的嘴。 苏粟：…… 不是说盗墓凶险，带点压缩饼干凑活就行？ 呉邪：谁说的？罚他三天不许吃苏师傅做的饭。 胖子望天吹口哨：不是我胖爷啊，别瞅我。 张启灵：……（默默吃鸡腿） 解雨臣：弯眼浅笑。 黑瞎子：啧，真香。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0ee660cd5cee5378cf06deac1cc994c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=HDwcZNn6rf7CI7zKoM3z9Ba8bQo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0ee660cd5cee5378cf06deac1cc994c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=9gNzRsbUOIysn3DfncjMLedDlQY%3D",
         "url": "https://fanqienovel.com/page/7688798952103087129"
-      },
-      {
-        "title": "盗墓：我在盗墓世界收集库洛牌",
-        "author": "百香果奶茶来一车",
-        "reads": "1.4万",
-        "intro": "沐羽好好的在家躺着睡觉，一睁眼家变了，还有一个黄色的玩偶让他收集库洛牌。 从此，道上人都知道，只要遇到无家小三爷和一个未成年的小孩——跑，立刻跑，拿出吃奶的劲儿跑。 （有私设，主角之前不知道库洛牌，没看过动漫。）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o12bfbe211d5e2131812024021e4a83be~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=lm12qOyw8lqRJ%2B6Joqy2OQF8E%2BE%3D",
-        "url": "https://fanqienovel.com/page/7241828076571593788"
       }
     ]
   },
@@ -230,129 +218,117 @@
         "new_count": 1,
         "dropped_count": 1,
         "new_books": [
-          "盗墓：我在盗墓世界收集库洛牌"
+          "盗墓：全员恶人，都觊觎我的妻子"
         ],
         "dropped_books": [
           {
-            "title": "诡异降临：她画得丑，但无敌",
-            "intro": "苏良穿成废材真千金。 诡异降临，别人觉醒吊炸天的异能，她觉醒出一支笔。 在众人的嘲笑声中，她画了把“真理”，一枪崩掉了S级诡异的脑袋！ 但，她的画技实在堪忧—— 画出的高级药剂，像歪脖酱油瓶； 画出的"
+            "title": "盗墓：我在盗墓世界收集库洛牌",
+            "intro": "沐羽好好的在家躺着睡觉，一睁眼家变了，还有一个黄色的玩偶让他收集库洛牌。 从此，道上人都知道，只要遇到无家小三爷和一个未成年的小孩——跑，立刻跑，拿出吃奶的劲儿跑。 （有私设，主角之前不知道库洛牌，没"
           }
         ],
         "top_risers": [
           {
-            "title": "诡异NPC：开局就当怪物妈",
-            "change": "+6"
-          },
-          {
-            "title": "星际最强恐怖副本设计师",
-            "change": "+2"
-          },
-          {
-            "title": "什么？相亲对象全是副本boss",
-            "change": "+2"
+            "title": "不是？恐怖游戏Boss也能网恋",
+            "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "穿进恐怖副本，但我是漂亮娇妻诶",
-            "change": "-2"
-          },
-          {
-            "title": "恐怖副本：反派亲妈她有无限诡币",
-            "change": "-2"
-          },
-          {
             "title": "我的病又犯了【无限】",
-            "change": "-2"
+            "change": "-1"
+          },
+          {
+            "title": "我在盗墓世界绑定了美食系统",
+            "change": "-1"
           }
         ],
         "reads_growth": [
-          {
-            "title": "诡异NPC：开局就当怪物妈",
-            "growth": "+1.5万"
-          },
           {
             "title": "当满级大佬闯入幸存游戏后",
             "growth": "+8000"
           },
           {
-            "title": "什么？相亲对象全是副本boss",
+            "title": "星际最强恐怖副本设计师",
             "growth": "+8000"
+          },
+          {
+            "title": "什么？相亲对象全是副本boss",
+            "growth": "+7000"
           }
         ],
-        "summary": "新增1本上榜；1本掉出（《诡异降临：她画得丑，但无敌》）；《诡异NPC：开局就当怪物妈》排名上升+6位；《诡异NPC：开局就当怪物妈》阅读量+1.5万。"
+        "summary": "新增1本上榜；1本掉出（《盗墓：我在盗墓世界收集库洛牌》）；《不是？恐怖游戏Boss也能网恋》排名上升+1位；《当满级大佬闯入幸存游戏后》阅读量+8000。"
       },
       "books": [
         {
           "title": "当满级大佬闯入幸存游戏后",
           "author": "岁拾伍",
-          "reads": "11.3万",
+          "reads": "12.1万",
           "intro": "【无限流+无CP+女频悬疑+智斗+游戏解密】 失忆的江离参与了一场诡异的幸存者游戏。 十二名玩家被困在别墅内，每三天进行一场游戏。 幸存者可以得到巨额的财富，而淘汰者则要面临死亡。 为了生存，江离只能被迫卷入纷争之中。 可渐渐地她发现，这场阴谋，好像远没有她想象中那么简单......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1aed1f0dbc5b8c48b08bdff4e7ac75f6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=W9h83W7hKW%2BeEaSIur9XLGyEVUQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1aed1f0dbc5b8c48b08bdff4e7ac75f6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=%2B2fv%2FdkUbjmd1txttOc%2FEXnx8bw%3D",
           "url": "https://fanqienovel.com/page/7664560252364278808"
         },
         {
           "title": "盗笔：我靠换装系统伪装张家祖宗",
           "author": "盐鱼律己",
-          "reads": "10.5万",
+          "reads": "10.2万",
           "intro": "(评分刚出，后面会涨～吧) 【祖宗+张家人+护犊子+换装+女主万人迷+all向无CP，张家全员单向暗恋】 因为左脚先下床，张念安穿越了。 穿越了到了盗笔宇宙中，成为原著中没有的一个角色，张家古楼守楼人。 并且她还觉醒了换装系统，只要维修破旧的张家古楼，便能获得积分，解锁各色带特效的绝美时装，完成终极奖励，可获得百亿现金返还原世界。 看着面前堪比废墟的古楼，以及孤单弱小的自己，张海念做出了个违背张家祖宗的决定。 她要出门找人修楼，祖坟都成废墟了，张家人还在外面荡悠，成何体统！ 于是，南部档案、九门、南疆等多地开始流传一道传说。 张家人，你们祖宗喊你们回去修祖坟！！！ …… 特效大就够了，至于实力，你先别管。 不过…这楼修着修着，怎么不对劲起来？你们那是什么表情？？ 南部张海侠:“自从被前辈救下开始，我的一切都是归属前辈，归属张家的。” 南部张海楼:“前辈让我往东我决不往西，只要前辈留下我。” 九门张小鱼:“跟随佛爷一直是我的夙愿，而跟随前辈是我的宿命。” 南疆张千军万马:“一支穿云箭，一眼误终生。 ” …… 张念安:“啊，我只是想快点修完楼，回去继承百亿奖励？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o283b530fb7aff5f53b7373bde9d1792d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=WAOZyMm7yf%2Bxxci7XmPo1%2FF8JDU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o283b530fb7aff5f53b7373bde9d1792d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=GtHGbV7RqUoN9VM3nSnbqxGkP7I%3D",
           "url": "https://fanqienovel.com/page/7695935168934054974"
         },
         {
           "title": "星际最强恐怖副本设计师",
           "author": "无限宇宙",
-          "reads": "7.3万",
+          "reads": "8.1万",
           "intro": "（刚开分，古法手搓副本，微恐，女主无CP） 乔澜死后穿到了星际时代，还必须参加恐怖游戏设计大赛。 她本来以为星际玩家肯定没玩过恐怖游戏，自己凭借上辈子蓝星令人眼花缭乱的恐怖惊悚文化就能实现轻松碾压。 可谁曾想，这个星际最热门的居然是惊悚恐怖游戏，经典场景学校医院山村，经典剧情直播冥婚笔仙居然全都被玩烂了？ 看着在星际时代遍地开花的蓝星中外传统恐怖元素，乔澜眉头一皱，觉得穿越者前辈也太不讲武德了，不过—— 这种高难度挑战她喜欢！ 星际玩家已经玩腻了各种恐怖游戏套路？那当她反手掏出地狱难度规则系无解厉鬼的时候，玩家还能从容通关吗？ 【吊诡别墅】 “不就是经典郊外鬼屋惊魂剧情吗？只要我们不落单不掉队，帮助受害者的鬼魂复仇……不对，什么叫厉鬼莫得感情只想杀人啊？！” 【无禁校园】 “经典校园副本！只要不作死不掉队紧紧抱团，过本易如反掌……为什么越抱团死得越快啊？！” …… 厉鬼是没有情感的，刀人是又快又阴的，即死规则是要自己找的。 星际玩家没想到恐怖游戏发展了这么多年，居然还能有新花样，痛并快乐着，将乔澜捧上了这个时代的恐怖游戏神座！ （无感情线，女角色含量高。）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46f2ab9229407f11a505057d8832392d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=L%2Fovtv1s3DECLqlXcqfDTyT9FfM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o46f2ab9229407f11a505057d8832392d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=kRnMOSTCg%2BTQzYJg0xFQya2BMv0%3D",
           "url": "https://fanqienovel.com/page/7716411489598311486"
         },
         {
           "title": "什么诡异？那是我柔弱可欺的家人",
           "author": "枝南棠",
-          "reads": "6.8万",
+          "reads": "6.6万",
           "intro": "【评分刚出，后面会涨】 【无cp团宠】 闻予星被养兄一刀捅死，才知道自己是一本诡异团宠文里的炮灰。 是在女主走丢后，他们缓解思念的工具人。 最终在女主被找回后，在她真诚善良的衬托下惨死。 重生后，闻予星直接假死跑路。 本想回孤儿院“复读”几年，谁成想意外被一家人收养。 杀鱼赚钱的爸，家庭主妇的妈，自愿当“鸭”的大哥，生病治疗的二哥，社会黄毛的三哥，单纯善良的小弟。 是个朴实善良且贫穷坚强的一家。 直到再次进入诡异副本。 以为又要九死一生，就看见爱美的爸爸系着粉色碎花围裙手臂变成屠刀化身人类收割机，温婉的妈妈微笑间，手中的红线穿透人体，让玩家自相残杀。 闻予星：“……” 她肯定是没睡醒。 …… 自从发现大哥隐藏的“身份”，闻予星一直想让他远离做鸭，好好学习。 每天如履薄冰打探，生怕那些年纪大的男人欺负哄骗了他。 后来，发现他是玩家榜榜首。 “……” 她尴尬一笑：玩家好啊，玩家妙！ 可下一秒看见身为玩家的大哥亲手将其他玩家杀死，并夺走了他们的财富。 “！！！” 不对！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5b95828fd3c231652dc8ff05cf61f897~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=NbfvrTwWVYg3iZfh%2BHV1RzK9PqI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5b95828fd3c231652dc8ff05cf61f897~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=qk%2B84gREy4UCRU0NN2yYjXBfCKY%3D",
           "url": "https://fanqienovel.com/page/7682314120841923609"
         },
         {
           "title": "穿进恐怖副本，但我是漂亮娇妻诶",
           "author": "做饭鸭鸭",
-          "reads": "6.7万",
+          "reads": "6.4万",
           "intro": "（刚出分） 【无限流+甜宠+切片男主+娇妻人设+微惊悚】 奚雪棠是个小有人气的十八线小网红，但她走的是黑红路线。 因为她给自己立了娇妻人设，吃饭要用宝宝碗，打针要用宝宝针，遇见一点事情就眼泪汪汪的叫老公。 黑粉们都骂她是依靠男人生存的菟丝花，整天就在网上拍雷人小视频恶心人，不如趁早找个男人嫁了，不要在网上败坏风气了。 她不以为然，每天兢兢业业地维持自己的人设，没想到一朝翻车，她进入了恐怖副本，更倒霉的是她身上还绑定了一个娇妻系统，要是不扮演好娇妻的人设，她就要被娇妻系统用宝宝碗狠狠攮死。 【恐怖新婚】 [你结婚了，你很爱自己的丈夫，你的丈夫也很爱你，但是到了晚上，你英俊的丈夫会变得扭曲古怪，每次睁开眼都能看见丈夫直勾勾的眼神……终于有一天，丈夫问你愿不愿意为他去死？] 【守灵人】 [婆母说你克死了她的儿子，逼着你去守灵，并且以后还要为死去的丈夫守一辈子的寡，但你正是娇艳的年纪，总是会引来别有用心者的视线，窗户外总会有偷窥的眼睛，坟墓里也会发出细微的声响……]",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8d6800ddeee350cf494af0db4b338828~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=fknXzavVM2nawGry4Bg4b9EizvY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8d6800ddeee350cf494af0db4b338828~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=rt3HClZrn%2B5vRKT0QOEc98vLvUQ%3D",
           "url": "https://fanqienovel.com/page/7708091491180104766"
         },
         {
           "title": "盗笔：张家人去攻略，完了！",
           "author": "想要发财的富贵",
-          "reads": "5.4万",
+          "reads": "5.6万",
           "intro": "【评分刚出，无cp，主角为原创土著人物，非常规爽文，人物时间线有改动。】 洪武年间的张家族长意外与汪藏海结识，不幸被对方发现了张家的存在，从此开启了两个家族上百年的恩怨纠缠。 在那之后族内的卦师给出一句批语：【山海隔千年，戚戚不可见。】 一旦相见，意味着张家离灭族不远了。 可后面还有两句：【云归照故里，耿耿守长明】 于是张家族长做了一个决定，他暗自分出了一脉本家人，如果后世张家真的有灭族之灾，那么这一脉将是最后的火种。 但只有族长和麒麟女才知道他们在哪儿。 …… 而几百年后的另一个张家族地，临近退休的攻略系统【258】绑定了刚出生的张云时。 这孩子的血脉浓度让他备受长老的关注。 【258】濒临崩溃，绑定张家人就算了，怎么还是一个麒麟崽。 让一个从小在张家长大的张家人去做攻略任务，你疯了还是我疯了！ 反正【258】还没疯，他决定和张家人争夺养崽权。 三岁后，系统捂着脸想给过去的自己一巴掌，装什么不好，非得装山君，哪怕是天授也行啊！ 幼崽张云时戳了戳手心装死的蝴蝶：【蝴蝶妈妈，你怎么了】 系统没招了，只好玩谐音梗安慰自己：【你蝶来咯！】 七岁时，族地来了一个外人，她有好多儿子、女儿。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa15ec94a2b5edc72eb1decf57e38750b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=n%2FFvUPPgKFkl9sVYWLGQKhX5txY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa15ec94a2b5edc72eb1decf57e38750b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=EH%2F%2BYK9CKZm2utNkmsC4E2ah8cY%3D",
           "url": "https://fanqienovel.com/page/7703524774542052414"
         },
         {
           "title": "什么？相亲对象全是副本boss",
           "author": "应念昭昭",
-          "reads": "4.8万",
-          "intro": "评分刚出，会涨的【微微恐无限流＋甜宠＋男全洁＋副本boss+1VN】 时妤参加了一场高端相亲。 她的要求很简单：长得好看，脾气稳定，有钱，还愿意照顾她。 经过层层筛选，她从二十四位优质男嘉宾中选出八位，签下“七天情侣体验协议”。 可她不知道，所谓老钱世家公子、乐园老板、名校教授、集团总裁……全是恐怖副本里令人闻风丧胆的S级Boss！ 玩家在古宅里九死一生，时妤却裹着软被喝安神汤。 玩家被鬼怪追得满院逃命，时妤却摸着鬼怪脑袋夸它可爱。 而且每结束一段体验，她都会暂时忘记这七天的心动。 但八位Boss，谁也没有忘。 第57天，八段记忆同时归还。 时妤看着门外排成一排、等她选择的恐怖大佬，陷入沉思。 要不.....都留下？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o55d0ac5e8aef7fbcb9b923f82582776b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=ZSnTybsz7ZHOiw%2BhmcUSEZtVOXw%3D",
+          "reads": "5.5万",
+          "intro": "评分刚出，会涨的【微微恐无限流＋甜宠＋男全洁＋副本boss+1VN】 时妤参加了一场高端相亲。 她的要求很简单：长得好看，脾气稳定，有钱，还愿意照顾她。 经过层层筛选，她从二十四位优质男嘉宾中选出八位，签下“七天情侣体验协议”。 可她不知道，所谓老钱世家公子、乐园老板、名校教授、集团总裁……全是恐怖副本里令人闻风丧胆的S级Boss！ 玩家在古宅里九死一生，时妤却裹着软被喝安神汤。 玩家被鬼怪追得满院逃命，时妤却摸着鬼怪脑袋夸它可爱。 而且每结束一段体验，她都会暂时忘记这七天的心动。 但八位Boss，谁也没有忘。 第57天，八段记忆同时归还。 时妤看着门外排成一排、等她选择的恐怖大佬，陷入沉思。 要不.....都留下？ 第一章作者有话说，有避雷，谢谢",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o55d0ac5e8aef7fbcb9b923f82582776b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=y59pMtJLAZYlybbooGIkt7JVWAw%3D",
           "url": "https://fanqienovel.com/page/7718278572917394456"
         },
         {
           "title": "盗笔：穿成张起灵姑姑",
           "author": "雪糕99",
-          "reads": "4万",
+          "reads": "3.8万",
           "intro": "评分刚出，应该会涨 【无cp＋胎穿+系统+演技派+原著向】 胎穿躺平十二年，迟到系统终于上线，张拂淼才知道自己居然是穿书，还成了大热IP男配的姑姑？！ 系统一看见张拂淼大惊失色：【什么！你居然一点武功都没练！】 张拂淼回想起原著内容，心如死灰：“还有活下来的风险吗？” 时间线从张起灵出生的前三年开始 💥避雷： 主角一开始不知道自己是穿书，不知道原著内容，对于张家的长生也以为是这个世界都这样（毕竟是山沟沟隐居，民国联络困难）系统上线才知道一切 亲情，友情向，整体基调偏温馨搞笑 张家族人也不是全部沉默寡言，脸谱化的高冷，会有不同性格 主角是新一代领头者，张家五长老，张家弟子会崇拜追随她，张家长辈相信她，放权给她（注意：前期不是，要成长一下） ⚡️女主本人性格比较咸鱼，就想找个地方躺平养老，想看大展宏图带领张家辉煌的可以掉头了 ⚡️小哥会接任族长，泗州城这条线不会改 ⚡️会救人，是对小哥溺爱的长辈，爱屋及乌也看重小哥在意的人，受不了不要看 无cp是全文无cp，走的亲情友情线 私设如山，自隔腿肉，HE，介意误入",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oabd3642594ee86539ffcdea70bbd0e1e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=kZhTqmFQpxF7SNNKUBNCpbffyhc%3D",
+          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2oabd3642594ee86539ffcdea70bbd0e1e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=%2FsDk1fbST9LXe%2FuIBHFnemnAaw4%3D",
           "url": "https://fanqienovel.com/page/7682700085024525336"
         },
         {
           "title": "恐怖副本：反派亲妈她有无限诡币",
           "author": "木幺儿",
-          "reads": "4万",
+          "reads": "3.8万",
           "intro": "刚开分【诡异boss+女主骨感美人且有钱+养崽+无cp】 苏棠死后穿越诡异世界，花了三千年杀穿副本，奖励无限诡币。 钱多的没地方花，这才想起自己还有四个崽，兴高采烈的返回蓝星—— 好家伙！ 老大成了黑化反派，被人当血包，深藏白月光。 老二成了舔狗恋爱脑，是非不分，一心作恶，对抗女主。 老三老四两个龙凤胎，一个自闭症，一个精神小妹。 好嘛，四个崽四条线，全是反派炮灰命！ 没关系，她有钱！ 死亡电梯、国中高校、血月医院、深夜食堂... 她一路买买买！ —— 玩家们疯了：一个诡异，买这么多恐怖副本干什么？！ 苏棠：崽多，家产不够分，当妈的得一碗水端平。 现实世界慌了，恐怖副本接连降临。 官方组织上门：“苏女士，您管不管？” 海外组织来电：“苏女士，合作吗？” 顶级财阀跪求：“苏女士，求入股！” 苏棠大手一挥：“本人已死，有事找我儿子！” 众势力眼泪汪汪：“那…您还缺崽吗？会喊妈的那种！” 四个崽抱住苏棠：“妈妈，贴贴！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3dd7fd16ade86fd6caf094ba0ca61fe3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=UdMIgBL25Pbxl49pjSIVI9RDxEI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3dd7fd16ade86fd6caf094ba0ca61fe3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=4NJbfii%2FZgMnzOaQhOOulNl3KeM%3D",
           "url": "https://fanqienovel.com/page/7707218998554807320"
         },
         {
@@ -360,7 +336,7 @@
           "author": "梦在他方",
           "reads": "3.7万",
           "intro": "【实体出版中】[无CP+怪物幼崽+救赎治愈+微群像+团宠+万人迷魅魔型领袖] 连半雪失业后被拉进惊悚逃生游戏，一上来就要被喊妈妈的恶魔幼崽吃掉。 连半雪:“……”不慌，问题不大。 后来S级深渊副本开启，满级恐怖BOSS登场。 所有玩家被撵得抱头鼠窜，转头一看，杀伐果断嗜血暴戾的BOSS，居然缩在连半雪怀里，红着眼睛抱紧不放。 玩家：“？？？” 同样都是小垃圾，为什么BOSS对你不一样！ _ 一次意外，两次偶然。 当数不清的BOSS对连半雪表现出不一般，主动献上积分道具，俯首称臣。 无数玩家眼红得滴血：这个连半雪，她凭什么？ 只有BOSS们知道。 凭连半雪无论多少次都会将祂们从深渊中拉起来，挡在祂们身前，对毁灭的命运嗤笑说：“不。” _ 黑暗城堡的公爵遗孀，惊破众人眼球的潜力新人黑马，死亡大学的见习教师，声名鹊起的杀神“百刀斩”，无上神国的高塔圣女...... 不管是扮演鬼怪NPC，还是作为玩家通关副本，连半雪永远只是认真过日子，去做自己认为对的事。 她是鬼怪的救赎者，是玩家的希望灯塔，以凡人之躯掀翻神庭 鲜花载誉，荣光亘古，万众臣服。 世界为她加冕为王。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe33ba6e68ca817ba088437885506485e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309460&x-signature=35A9HvCwvAVgYWuQWMgMV1impys%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe33ba6e68ca817ba088437885506485e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392221&x-signature=mki6ABETAgtycfCCMJBoR5%2BheZg%3D",
           "url": "https://fanqienovel.com/page/7687219526882036760"
         },
         {
@@ -368,55 +344,55 @@
           "author": "青椒小鱼",
           "reads": "3.4万",
           "intro": "【女主+乐子人+心机多男主+魅魔+all+盲盒系统】 人生总是有起有落，比如说刘钰的人生。 先有个好消息，后面总会跟着坏消息，比如说…… 在现代被大运撞的时候，掉到了古代。 在古代被谋逆的时候，被系统带回了现代。 就是这个现代有点不一样！ 走哪都遇到盗墓贼！ 这不巧了吗？ 刚好她也不是什么有道德的人。 只要你许愿，沙海黑寡夫她都敢打！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od118bceaa861bc2f1092d9756af1130e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=N3Pa8eQI5SZS4DM%2Fj3CiGD5CJHE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od118bceaa861bc2f1092d9756af1130e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=xADq5Ttep664stA0Acj6fEnqmHE%3D",
           "url": "https://fanqienovel.com/page/7714315699459476542"
         },
         {
           "title": "盗墓：再相逢",
           "author": "爱吹牛的小蛤蟆",
-          "reads": "2.6万",
+          "reads": "2.7万",
           "intro": "注：多CP+多私设+万人迷+有副CP 洛卿6岁的时候穿越了，来到了一个陌生的世界，赖上了一个沉默寡言的哥哥，之后又遇到了一个吊儿郎当没个正形的哥哥，洛卿跟这两位一起生活了10年，这10年里，他们过得很开心，像家人一样，但是洛卿不属于这里，这具身体也只够洛卿活10年。 那一年，洛卿16岁，死在了张起灵的怀里，黑瞎子和张起灵将洛卿埋在了他们一起生活的地方。 洛卿死后再次睁开眼，回到了当初穿越前，自己还是6岁的时候，但现在的洛卿没有穿越之后的记忆，过上了普通人的生活，直到25岁再次迎来死亡，躺在病床上，洛卿才知道，疼爱自己的父母，瞒着她的一个大秘密。 张起灵和黑瞎子在洛卿死后的十几年后，见到了一个和洛卿长得一模一样的女孩。 …… 小剧场： 张起灵：“卿卿，别再抛下我了，别再抛下哥哥了。” 黑瞎子：“小阿满，别再消失了，我真的会疯的。” 吴二白：“卿卿，我知道你一直都还活着。” 吴邪：“我不要你做我的小姑姑，也不要你做我的婶婶，我要你做我的女朋友。” 吴三省：“我是该叫你姐姐呢，还是该叫你嫂子呢，还是该叫你侄媳妇呢？” 注意，本文有太多的私设了，为了让剧情更合理，所以时间线大家请勿考究。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o337a3861bd28dde2649e3773e782830a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=BmzQLoSUUzAJ7hf1mv8zh%2FhhGcg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o337a3861bd28dde2649e3773e782830a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=tEXYJFIOvwlqjLIC4RWAqObga3o%3D",
           "url": "https://fanqienovel.com/page/7710264505694948414"
         },
         {
           "title": "盗墓：说好高冷全员却以为我重伤",
           "author": "一觉不知梦",
-          "reads": "2.5万",
+          "reads": "2.6万",
           "intro": "【万人迷＋团宠＋all】林昭穿越了，绑定了个小黄鸡系统。 遇到危险，别人拿黑驴蹄子，他掏尖叫鸡，吴邪看呆了。 被瞎子强行搂脖子，小哥直接拔刀砍人：“别碰他！” 解雨臣更是砸钱如流水，天灯随便点。 林昭以为这是个无脑爽局，直到他发现小哥总想把他锁在身边，瞎子红着眼叫他“昭昭”…… 林昭麻木脸：“我就一打工人，你们别发疯。” 小哥死死抱住他：“你敢跑，我打断你的腿。” 系统瑟瑟发抖：【宿主，全员疯批，快跑！】 “不，他是我的。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8f5114165b6779321d055fda3e6fb6c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=ugpoXkUWxDN8yfbc%2Fjue0V%2Fimp8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a003db278f2f2369acd179e135e0d29~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=rykuI%2Fu5Wnh8phj7z%2BLv3t76%2BKw%3D",
           "url": "https://fanqienovel.com/page/7695817501677980696"
-        },
-        {
-          "title": "我的病又犯了【无限】",
-          "author": "一张兑奖券",
-          "reads": "2.4万",
-          "intro": "刚开分，字多了会涨 【无限流+女主迪化流+无CP+手搓原创副本】 如何做一个正常人，这是万里月的人生课题 14岁，她看见爸爸把脑袋放在餐桌上。 确诊双相。医生说会出现幻觉。 96个志愿退了95个，万里月终于考上了大学。 报道第一天，手环弹出一行字： 【欢迎来到好好吃零食便利店，请尽快下车，自愿参与请点击，确认\\取消】 被拉入副本的同学瑟瑟发抖:毫无准备啊，救大命！ 争做优秀大学生的万里月:哦，是社会实践课？努力拿满分！ 她平淡地看着周遭的一切异常，心里只有六个字：我的病又犯了。 直到手环跳出一行字 【SAN值：100（您非常健康）】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od925194d14fe5c7eddea1539004a1239~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=klFSuB5lHOal8v1QCET%2BHpG%2BqQ4%3D",
-          "url": "https://fanqienovel.com/page/7683971463988136984"
         },
         {
           "title": "不是？恐怖游戏Boss也能网恋",
           "author": "熙水迢迢",
           "reads": "2.3万",
           "intro": "【恐怖游戏无限流＋规则怪谈＋非人类男主＋双洁甜宠】 单纯不傻白甜妹宝x恋爱脑诡异阴湿boss男主 温玉溪从小患癌，二十岁这年，医生宣告她时日无多。 她没什么遗憾，唯一放心不下的，就是那个从未见过面的网恋男友。 男友说自己身体特殊，不能见人。 温玉溪深表理解，毕竟她也是个常年住院的病秧子。 直到临死前，她被拉进了一场恐怖生存游戏，这里的玩家都是带着强烈求生意志的将死之人，一旦在游戏里死亡，就会被彻底抹杀。 系统告诉她，只要攒够一个亿金币，就能带着健康的身体和一个亿现金重返现实。 温玉溪：不是，可是我不想活了呀，我到底是怎么进来的？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o155b9a8da1117357acbf35f967c80bb7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=AXn%2B5TViVW1ifeq2zyEp5IvMtIw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o155b9a8da1117357acbf35f967c80bb7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=I3oCtyaSKJjdKD0weW2RuCnTX2Q%3D",
           "url": "https://fanqienovel.com/page/7705333338881412158"
+        },
+        {
+          "title": "我的病又犯了【无限】",
+          "author": "一张兑奖券",
+          "reads": "2.3万",
+          "intro": "刚开分，字多了会涨 【无限流+女主迪化流+无CP+手搓原创副本】 如何做一个正常人，这是万里月的人生课题 14岁，她看见爸爸把脑袋放在餐桌上。 确诊双相。医生说会出现幻觉。 96个志愿退了95个，万里月终于考上了大学。 报道第一天，手环弹出一行字： 【欢迎来到好好吃零食便利店，请尽快下车，自愿参与请点击，确认\\取消】 被拉入副本的同学瑟瑟发抖:毫无准备啊，救大命！ 争做优秀大学生的万里月:哦，是社会实践课？努力拿满分！ 她平淡地看着周遭的一切异常，心里只有六个字：我的病又犯了。 直到手环跳出一行字 【SAN值：100（您非常健康）】",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od925194d14fe5c7eddea1539004a1239~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=Ou3pUL%2BYFQK0Qjndl%2B%2FUZVFXjcs%3D",
+          "url": "https://fanqienovel.com/page/7683971463988136984"
         },
         {
           "title": "【美恐】恐怖片反派都想独占我",
           "author": "印斯茅斯居民海鲜过敏",
-          "reads": "2.3万",
+          "reads": "2.2万",
           "intro": "【美恐｜人外｜万人迷｜团宠｜覆面系｜修罗场】新书刚开分。恐怖片爱好者为爱发电之作。 黎夏死而复生后，误入了恐怖电影交汇的世界。 这个世界的奇怪之处如下： 出门旅游，被重卡司机追杀，这段亡命追逐成了她的赛车启蒙课。 半夜睡被铃声吵醒，电话那头传来沙哑低笑：“你最喜欢哪部恐怖电影？我会让你亲身体验一遍。” 黎夏：“我喜欢……（此处罗列几十部恐怖电影）。”鬼面杀手：“…………” 沃伦夫妇坚信邪恶来自灵界，可以被信仰驱逐，直到黎夏从包里掏出…… 覆面杀手摘下面具，被她一把按回去。 “覆面系就要守覆德。” …… 恐怖BOSS而已，放马过来，她不害怕死亡。 后来才发现，在这个世界上最可怕的不是死亡。 注意：内含砍杀电影、恐怖喜剧、cult、驱魔类、鬼娃、温子仁系列……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6627620b84714ae2b3642b36cc2e0e7d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=%2FX%2FPEn7movSQO0g%2BmfntgxnduXU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6627620b84714ae2b3642b36cc2e0e7d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=EajbsT%2BRQLABE35ITFMqfQKe27U%3D",
           "url": "https://fanqienovel.com/page/7624388387109080088"
         },
         {
           "title": "盗笔：化形小猫超有钱",
           "author": "千里百丈",
-          "reads": "1.9万",
+          "reads": "2万",
           "intro": "（系统+团宠+成长+保证he） 建国后不许成精，所以都知道，那建国前的你总管不了吧。 小猫温稚就是这样的，原本他一只猫可以活很久，平常再去山下的寺庙抓只锦鲤，日子一点都不孤单。 但一个叫系统的东西到来，打破了平静的日子。 命运的天选之子啊，你决定好，开启未来的征途了吗？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1404629d85ed6a1f87c0dcb636f1e318~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=tqiIG3nHPJou0vGYPhAckkI00zA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1404629d85ed6a1f87c0dcb636f1e318~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=wxQ%2FefcqRJ6%2BqLhwSlUNKgxBrq4%3D",
           "url": "https://fanqienovel.com/page/7713589704381189182"
         },
         {
@@ -424,24 +400,24 @@
           "author": "泊梧桐",
           "reads": "1.7万",
           "intro": "【女强+无CP+清醒人设+不吃亏不吃苦+人生模拟系统】 苏见月刚穿越就绑定人生模拟系统，还以为要走上人生巅峰。 结果诡异入侵，人类天赋觉醒，普通人成了消耗品，能活下来的都是老银币！ 不慌，她先模拟人生探探路！再凭借模拟装预言家！ 她真正的觉醒天赋：神偷（概念版），偷神偷诡偷技能，全都拿来吧你！ 模拟中偷的，也能带走！ 无数诡神一觉醒来天塌了，我宝贝呢？我诡物呢？我的……命呢？ …… 团队作战，全员老银币！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o34db351622e2031df5bb6027b34bcc37~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=zN00h28KvZVKpDhhh3iR3VxtCFs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o34db351622e2031df5bb6027b34bcc37~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=pKJAob4eO35pwEn7Q%2B%2BwjITWbcU%3D",
           "url": "https://fanqienovel.com/page/7711297443895184408"
+        },
+        {
+          "title": "盗墓：全员恶人，都觊觎我的妻子",
+          "author": "笑生香",
+          "reads": "1.6万",
+          "intro": "（老九门+南部档案+雄竞＋修罗场＋万人迷+ALL男全洁） 　　仓觉觉醒了。 　　她身负阎王血统，即将被献祭。 　　系统告诉她，攻略目标人物，获得对应积分，不但可以活命，还可以走上人生巅峰。 　　仓觉恶毒地使用金手指，每晚随机挑选男主变成玩偶，轻拢慢捻抹复挑，攻身又攻心—— 　　别人的忠犬跪在她脚边。 　　逃婚的未婚夫也态度大变。 　　再后来，手握重权的张大佛爷，性子桀骜的陈皮阿四，俊美无双的二月红…… 　　* 　　呜呜呜，真的吃不下了。 　 　　【注意事项】 　　1.ooc预警，不完全遵循原著时间线 　　2.原创内容偏多。 　　3.非大女主文，只想谈恋爱，只想谈恋爱，只想谈恋爱，所以会拆官配。 　　4.各男主为了得到女主，会不择手段。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oecee4e21b1aef1e97a62d8544e1ce4f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=a7YcnRLpep%2B1VfidLBn8KqNdzB4%3D",
+          "url": "https://fanqienovel.com/page/7714221549720456216"
         },
         {
           "title": "我在盗墓世界绑定了美食系统",
           "author": "爱吃甜的小胖子",
           "reads": "1.5万",
           "intro": "苏粟加入倒斗队伍前。 众人背包标配：压缩饼干、黑驴蹄子、绳索、洛阳铲、各式武器，全副武装严阵以待。 苏粟加入队伍后。 众人背包统一升级：锅碗瓢盆加筷子，顺带揣好自己干饭的嘴。 苏粟：…… 不是说盗墓凶险，带点压缩饼干凑活就行？ 呉邪：谁说的？罚他三天不许吃苏师傅做的饭。 胖子望天吹口哨：不是我胖爷啊，别瞅我。 张启灵：……（默默吃鸡腿） 解雨臣：弯眼浅笑。 黑瞎子：啧，真香。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0ee660cd5cee5378cf06deac1cc994c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=HDwcZNn6rf7CI7zKoM3z9Ba8bQo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0ee660cd5cee5378cf06deac1cc994c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392224&x-signature=9gNzRsbUOIysn3DfncjMLedDlQY%3D",
           "url": "https://fanqienovel.com/page/7688798952103087129"
-        },
-        {
-          "title": "盗墓：我在盗墓世界收集库洛牌",
-          "author": "百香果奶茶来一车",
-          "reads": "1.4万",
-          "intro": "沐羽好好的在家躺着睡觉，一睁眼家变了，还有一个黄色的玩偶让他收集库洛牌。 从此，道上人都知道，只要遇到无家小三爷和一个未成年的小孩——跑，立刻跑，拿出吃奶的劲儿跑。 （有私设，主角之前不知道库洛牌，没看过动漫。）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o12bfbe211d5e2131812024021e4a83be~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799309464&x-signature=lm12qOyw8lqRJ%2B6Joqy2OQF8E%2BE%3D",
-          "url": "https://fanqienovel.com/page/7241828076571593788"
         }
       ]
     }

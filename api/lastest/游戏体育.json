@@ -1,89 +1,113 @@
 {
   "type": "游戏体育",
-  "date": "2027-01-01",
-  "prev_date": "2026-12-31",
+  "date": "2027-01-02",
+  "prev_date": "2027-01-01",
   "category": {
     "name": "游戏体育",
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
+      "new_count": 2,
+      "dropped_count": 2,
+      "new_books": [
+        "海上求生：收废品也能成为榜一？",
+        "王者：网恋骗我八百，哭着还八千"
+      ],
+      "dropped_books": [
+        {
+          "title": "全民求生之榜一大佬是欧皇",
+          "intro": "末世来临，星际联盟发起星际人道主义救援，全民进入求生游戏。 当别人还在辛辛苦苦打捞宝箱时，姬云瑶已经有了机器人全自动打捞。 当别人还在忧虑吃什么时，姬云瑶看着用技能十倍暴击出的物资思考吃什么。 当众人"
+        },
+        {
+          "title": "无限求生：今日运势上上签",
+          "intro": "［无限流+无CP+成长型女主+金手指不大］ 云茧上一秒还坐在去面试的公交车上，下一秒就被传送到了荒郊野外。 脑子里的声音告诉她，蓝星现在已经被更高等的文明接管了。 她们这些原住民想要继续活下去并且获得"
+        }
+      ],
       "top_risers": [
         {
-          "title": "游戏入侵：开局拿下S级天赋",
+          "title": "电竞圈来了个妹妹野",
+          "change": "+2"
+        },
+        {
+          "title": "锦鲤鼠鼠我怎么变成了魔王护！",
           "change": "+1"
         }
       ],
       "top_fallers": [
         {
+          "title": "绑定魅力系统后，我成了游戏主播",
+          "change": "-1"
+        },
+        {
           "title": "游戏入侵：吃完云南菌子逛仙界",
+          "change": "-1"
+        },
+        {
+          "title": "游戏入侵：美食幻想乡",
           "change": "-1"
         }
       ],
       "reads_growth": [
         {
-          "title": "都说了不要拉欧皇进求生游戏啊！",
-          "growth": "+1000"
-        },
-        {
           "title": "游戏降临：我果然是天命之子",
           "growth": "+1000"
         },
         {
-          "title": "游戏入侵：开局一条鱼",
-          "growth": "+1000"
+          "title": "游戏入侵：开局拿下S级天赋",
+          "growth": "+127"
+        },
+        {
+          "title": "我不是串子吗？怎么打上职业了",
+          "growth": "+106"
         }
       ],
-      "summary": "《游戏入侵：开局拿下S级天赋》排名上升+1位；《都说了不要拉欧皇进求生游戏啊！》阅读量+1000。"
+      "summary": "新增2本上榜；2本掉出（《全民求生之榜一大佬是欧皇》、《无限求生：今日运势上上签》）；《电竞圈来了个妹妹野》排名上升+2位；《游戏降临：我果然是天命之子》阅读量+1000。"
     },
     "books": [
       {
         "title": "全息游戏当神偷，偷完他的偷你的",
         "author": "卫斯瑞",
-        "reads": "5.7万",
+        "reads": "5.6万",
         "intro": "《创世纪》开服。 时西摩拳擦掌，正准备进入游戏，大干一场。 刚进去，系统： 【恭喜玩家抽到概率0.00001％的隐藏职业。】 时西欣喜若狂。 她抽中了什么职业？ 难道她一下就拥有了牛逼哄哄的身份，拳打法师，脚踢战士，从此走上人生巅峰？ 系统： 【恭喜玩家成为一名伟大的——】 【小偷。】 时西：“？？？” 从此以后—— 其它玩家努力做任务赚金币，而时西狂偷NPC东西，一跃成为游戏里最有钱之人。 其它玩家努力刷教皇好感度，为了获得教皇的赏赐；而时西努力接近教皇，只为从他身上偷到教皇令，取而代之成为新的教皇。 神魔大战，厮杀惨烈。其他玩家为各自阵营而战，而时西浑水摸鱼，偷完天使族圣物，又去偷恶魔族至宝。双方好不容易打完，回头一看，争了半天的宝物全都不见了。 众人：“！！！” 发生了什么？！ 次日，系统通报全服： 【在玩家中有一个神偷，请大家把ta找出来吧！】 系统对时西： 【现在你已经同时得罪了正邪双方，你的阵营里只有你自己，务必不要被其他人发现身份哦～】 时西：我去，不早说：） ps：有男主，游戏名路西法",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1df2d07215c051aac31054bb07dc615~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=ifKbaJHY1GhjVYcr1uXYx5yED%2Bg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1df2d07215c051aac31054bb07dc615~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=kwPtY4XCNZE%2FCQDVq3pTj09TlK8%3D",
         "url": "https://fanqienovel.com/page/7649555417638390846"
       },
       {
         "title": "都说了不要拉欧皇进求生游戏啊！",
         "author": "再吃亿口叭",
-        "reads": "5.1万",
+        "reads": "5万",
         "intro": "【求生游戏+欧皇+无cp+直播+微群像+无脑爽+金手指大开】 鹿言聆在末世摸爬滚打十年，临死前穿越到了蓝星，本以为从此能过上不再为吃喝发愁的咸鱼生活。 谁橙想呢，蓝星也遭遇末世。 部分蓝星人被生存游戏绑定，其中就有鹿言聆，不仅要面对各种危机升级庇护所，还要开启直播供高等文明种族取乐。 鹿言聆：....别闹了，好日子还没过两年呢。 秉承着既来之则安之的想法，她开始努力升级庇护所。 * 进入生存游戏，蓝星玩家抱怨物资难找，箱子没有。 鹿言聆十步一箱子，食物道具图纸材料多到背包差点装不下。 她歪头：“欸，箱子也不难找啊？” * 生存游戏所有低等文明开启混战模式，所有玩家统一目标先杀排行榜第一。 鹿·排行第一·言聆（掏出各种道具）（丢道具）（丢道具）（丢道具）（丢道具）（无限循环） 其他低等文明玩家纷纷破防：不是，你到底有多少道具啊？？？ 鹿言聆眯眼笑：“你们猜。” * 高等文明种族观测者断言：蓝星，一个一级低等文明种族，绝对是生存游戏绑定的所有低等种族中，最先死的炮灰！ 后来—— 成功升为九级文明种族领头的鹿言聆笑眯眯掏出各种道具：“我听说你们对我很不满哦？” “...都说了不准拉欧皇进生存游戏啊！！！” ——听，是破防的声音。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5a13e21b221e1d3ab17ac3f901c15aea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=d8GfRiw5sNfrGmBbpacnKaFGqrs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5a13e21b221e1d3ab17ac3f901c15aea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=Oozh9drDI%2Bu2F%2Brxgd56LrQy2NM%3D",
         "url": "https://fanqienovel.com/page/7696800904850181182"
       },
       {
         "title": "游戏降临：我果然是天命之子",
         "author": "猫柚又",
-        "reads": "4.2万",
+        "reads": "4.3万",
         "intro": "【女强无CP+游戏入侵+架空世界观+多副本】 —— 谢铮在某天回到自己的房间时，发现有人闯入了她的房间。 在她拼尽全力反杀闯入者后，突然听到了一个系统提示音， 【你杀死了玩家0738。】 　　【你获得了对方的游戏内测资格。】 　　【玩家谢铮，欢迎您参与《神启》游戏的内测。】 这是什么？科幻片降临世界？ 刚进去谢铮就抽取到了SSS级天赋【命运轮转】。 天赋能力，让她可以学会所有亲眼看见的技能。 【偷师虽不道德，但实在是爽。 当你对一个目标使用技能的观测时间足够长时， 你将能够完全复制并永久得到对方的该技能。】 ...... 谢铮笑了。 她说什么来着？ 她！谢铮！果然是天命之子啊！ 就这样，谢铮靠着自己的偷师技能和高级天赋一路学习。 第一个副本靠着偷师BOSS技能大放异彩，装了个大的。 游戏论坛直接炸了，“这个‘天命之子’是谁？这么狂？” ...... 后来， 某个战场上和谢铮对打的受害者说道， “太狂了，好想揍她，但又怕打太久自己的招牌技能被她学走，转头就被她拿我的技能反揍我。” 已经偷师了无数技能的谢铮：嘿嘿",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6c353388767305aaa1891ac2f89247c5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=P5uop8bqyieYLLSbcG%2FiNe%2BjdMs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6c353388767305aaa1891ac2f89247c5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=sw%2B5lnSxPW09ilgS6vBwWIz38es%3D",
         "url": "https://fanqienovel.com/page/7706445933856181310"
-      },
-      {
-        "title": "绑定魅力系统后，我成了游戏主播",
-        "author": "孑崽每天都在犯困",
-        "reads": "3.6万",
-        "intro": "【王者】【直播】【变美】【校园】【打脸】 新书，评分刚开，持续增长中。 以王者荣耀为故事开展，直播为主线走向，女主是准大学生，会插入大学生活，有系统的「变美」和「琴」「棋」「书」「画」各种技能加持，成为A大完美女神，一众男生心中的白月光。 百段中路国服选手冉星洛一朝重生，回到了2018年王者荣耀巅峰赛刚刚上线的时候。 并且意外绑定了魅力系统，扬言要将自己打造成「完美人设」。 想要成为完美女神，冉星洛只能苦命直播赚取喜爱值，换取美貌、身材、以及琴棋书画各项技能精通。 前世因为经济原因没有上过大学的她，这一世重新步入校园生活，怎么感觉跟想象中的不太一样？ 校园歌手大赛、画展、王者荣耀校比赛、校运会、音乐节、王者荣耀市比赛…… 冉星洛越扒越有，马甲越扒越多。 对此，冉星洛只想表示：你们办比赛能不能不要这么勤！我赚喜爱值也是需要时间的啊喂！ ps：作者也是百段中路，游戏剧情可放心食用ovo 「苦命中单日常」战绩可查",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oca0e7d770779b2e2d2cbd4a84a188449~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=T0ojxQByVOEHYAlJISjG7ApjV1E%3D",
-        "url": "https://fanqienovel.com/page/7707639976082541630"
       },
       {
         "title": "锦鲤鼠鼠我怎么变成了魔王护！",
         "author": "任雪",
-        "reads": "3.5万",
+        "reads": "3.4万",
         "intro": "【虚拟游戏+开挂爽文+无 cp 多单箭头+女主欧皇加实力派+轻松搞笑】 闻笙是个有收集癖的囤囤鼠，好不容易将一款搜打撤游戏肝到仓库爆仓，不料一觉醒来，却来到了 2096 年。 星球环境崩坏，粮食几近绝产，天灾频发。 所有满十八岁的人类都要进入游戏世界生存，通过搜打撤获得物资，才能兑换现实生活所需。 闻笙：这不是我的主场吗？ 进入游戏后，她又意外发现，她竟然继承了旧号的五大部门等级！不仅如今，前世的超绝欧皇运也还在！ 别人死活摸不到的珍贵大红，她随手就翻了出来！ 在这个运气至上的游戏世界里，闻笙直接成为躺着也能吃撑的幸运儿，别人辛辛苦苦冒险赚来的物资，她只需要点上两名帅气能打的护航保镖，再进去猛猛摸金就得到了。 什么？你说保镖被打倒了怎么办？ 闻笙微微一笑：魔王护魔王护，护子没了，你猜谁才是那个魔王？ （非女强文！女主能打但懒，更喜欢当咸鱼老板摸红，挂很大运气超好，多男配暗恋但女主是个不解风情的木头，不喜勿入） （没玩过三角洲也不影响阅读，请放心食用） （剧情需要，部分数据和设定会有改动，私设较多）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o45a1c636dafe4a99beeaa700c426a3e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=U3p04tMQm7OjLHDk2t0T5jgwfRQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o45a1c636dafe4a99beeaa700c426a3e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=sbjk1ERwwUDZd%2FMj6GBnmcCBoHo%3D",
         "url": "https://fanqienovel.com/page/7703063584737070142"
+      },
+      {
+        "title": "绑定魅力系统后，我成了游戏主播",
+        "author": "孑崽每天都在犯困",
+        "reads": "3.3万",
+        "intro": "【王者】【直播】【变美】【校园】【打脸】 新书，评分刚开，持续增长中。 以王者荣耀为故事开展，直播为主线走向，女主是准大学生，会插入大学生活，有系统的「变美」和「琴」「棋」「书」「画」各种技能加持，成为A大完美女神，一众男生心中的白月光。 百段中路国服选手冉星洛一朝重生，回到了2018年王者荣耀巅峰赛刚刚上线的时候。 并且意外绑定了魅力系统，扬言要将自己打造成「完美人设」。 想要成为完美女神，冉星洛只能苦命直播赚取喜爱值，换取美貌、身材、以及琴棋书画各项技能精通。 前世因为经济原因没有上过大学的她，这一世重新步入校园生活，怎么感觉跟想象中的不太一样？ 校园歌手大赛、画展、王者荣耀校比赛、校运会、音乐节、王者荣耀市比赛…… 冉星洛越扒越有，马甲越扒越多。 对此，冉星洛只想表示：你们办比赛能不能不要这么勤！我赚喜爱值也是需要时间的啊喂！ ps：作者也是百段中路，游戏剧情可放心食用ovo 「苦命中单日常」战绩可查",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oca0e7d770779b2e2d2cbd4a84a188449~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=gqBmcyaKFV2In7my50khkf%2Beb2I%3D",
+        "url": "https://fanqienovel.com/page/7707639976082541630"
       },
       {
         "title": "游戏入侵：开局一条鱼",
         "author": "芒果耶耶冰",
         "reads": "3.1万",
         "intro": "【游戏入侵+异世界吃喝长大日常+灵气复苏+小鱼长成大鱼+前期游戏单机+后期无敌】 今妤病入膏肓，每日都被疼痛缠身。 在濒死之际，她进入了《神迹》全息游戏，成了一条小鱼。 在游戏她能吃能喝，今妤希望自己最后三个月能在游戏里面自由一些。 可谁知道游戏影响现实，她先是身体变好，之后发现蓝星居然开始灵气复苏，而玩家，是第一批先驱。 但这和今妤没有关系，她在玩家里面查无此人，在海里单机过自己的小日子。 直到两个世界合并，玩家带着蓝星的高层进入深海，虔诚在长成了大鱼的今妤面前奉上珍贵宝物，祈求她的庇护。 等会儿，他们喊她什么？ 神明？？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83728d68efc25d769a9641769d625bb2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=A38X%2BCbRCCGz8Ncz0b7rYxJ44pU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83728d68efc25d769a9641769d625bb2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=hs2iCpzQaMjuoChhNxhi9vA%2B1r8%3D",
         "url": "https://fanqienovel.com/page/7619321055240260633"
       },
       {
@@ -91,112 +115,112 @@
         "author": "梁豆豆桑",
         "reads": "1.1万",
         "intro": "【海岛求生】【游戏内测囤货】【基建种田】【经商探索】【钓鱼开箱】 重生回进入求生游戏前，赵惊霜做的第一件事就是参加这个游戏的内测，这一次，她也要做高贵内测玩家。 上一世赵惊霜被前未婚夫整死，直到死的那一刻，她才知道，自己竟然是个恶毒女配？ 恶毒女配就恶毒女配吧，恶毒女配把主角都流放到沙漠里很合理吧？ 恶毒女配是内测玩家，开局强一点也很合理吧？ 别的求生者刚进入求生世界，还没放置庇护所，赵惊霜已经实现资源自由。 一位自称恶毒女配的大佬，开服解锁首杀成就，她说杀的是前未婚夫。全服通报她解锁十连杀，她说族谱已献祭。众人都信她是恶毒女配，她又带领所有求生者从荒野纪元走向鼎盛繁荣的森林纪元，她是小说里的恶毒女配，却是求生世界的无冕之王。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0b7f44191694ee3f9cf76213e843e2a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=xh4t4bTIwa3OxotHNYEYPkhARPY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0b7f44191694ee3f9cf76213e843e2a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=kKQh6Hss1uYyfu82JURHcNwYGeg%3D",
         "url": "https://fanqienovel.com/page/7679949396586286142"
       },
       {
         "title": "游戏入侵：开局拿下S级天赋",
         "author": "欢都",
-        "reads": "9069",
+        "reads": "9196",
         "intro": "【穿书+女强+无CP+杀伐果断+苟道流】 妄汐穿进一本《游戏入侵：携手至山巅》小说里，成了给男女主砸钱砸命的冤种ATM。 妄汐：？？？ 舔狗剧本谁爱拿谁拿。 S级天赋，属性永久叠加无上限。 妄汐苍蝇搓手咧嘴笑：这个好。 系统警告：对男女主产生恶意会受伤。 妄汐灵机一动，(￣_,￣ )我有一个想法。 后来，蓝星服务器多了个超玩路人。 妄汐：别看我，我只是个路过的普通玩家。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od1f5cf48425d0590ecfc51d84b312e69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=NsaAGtTn8EuLq%2BAXQVLfvy4uXLc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od1f5cf48425d0590ecfc51d84b312e69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=i4gRNW2%2BJC33zC36M%2FbD4kBHDI4%3D",
         "url": "https://fanqienovel.com/page/7698419665592126526"
+      },
+      {
+        "title": "电竞圈来了个妹妹野",
+        "author": "竹歌泠泠",
+        "reads": "7566",
+        "intro": "【电竞+王者荣耀+双职业+有CP+微群像+恨海情天】 2027年王者荣耀挑战者杯，江南月以高校赛道打野选手的身份登上电竞舞台，在赛场上一鸣惊人，很快通过选秀大会正式加入YZG战队登上联赛舞台。 外界都传YZG战队来了一个妹妹野，长相软萌声音温柔就连性格也是淡淡的，给看惯了五大三粗大老爷们的竞粉们带来一道靓丽的风景线。 YZG其他选手表示：那是你们不了解她！ 夏季赛揭幕战，江南月一手镜秀翻全场，一手老虎入侵野区无人能挡，一手暃稳定控龙奠定胜局，打法残暴攻势凶猛，所到之处寸草不生。 众人惊呼：萌妹野？分明是猛妹野！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b4ab431856f0624d83d73f492f1c0e8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=bYkFp5HXmA030bNL%2BfxdfLC6JVM%3D",
+        "url": "https://fanqienovel.com/page/7663961012642532414"
       },
       {
         "title": "游戏入侵：吃完云南菌子逛仙界",
         "author": "万象留白",
-        "reads": "8338",
+        "reads": "7480",
         "intro": "（刚开分，会涨的）【游戏入侵+有cp+真假千金+打脸虐渣+升级流+我流西幻+神明游戏】 游戏降临，世界乱成一团。 重生假千金忙着截胡别人上辈子的机缘，当上人族榜首。 温家忙不迭丢开刚找回的亲生女儿，抱假千金大腿。 而痴傻真千金·温知眠·老二忙着吃吃吃。 “恭喜觉醒『神明级』天赋套餐【营养均衡】” 【山东煎饼卷一切】 【东北大酱蘸世界】 【川渝火锅烫三界】 【新疆烤串串万界】 【吃完云南菌子逛神界】！ 温知眠：嗝～ * 一年后，游戏锚点稳定，异族正式入侵。 人类全线溃败，榜一温紫意更是逃得不知所踪。 绝望之际， 无人在意的傻子温知眠慢吞吞走出来，在地上画了一条线。 所有异族都接到了一条弹窗， 【警告:前方属于神明的领地！】 异族:？不是，我们入侵的不是偏远边陲的小星球吗！为什么会有神存在啊！ *慢热 女主是真傻子，金手指粗壮。 天赋觉醒顺序是菌子在前，文案这么写是为了排版好看。 和修仙没关系哦，是西幻游戏入侵",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of6a96eeaac73bf509a0187ca8246f4be~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=HwzYq4iEh3HiUCJuWwKG14hUJ4I%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of6a96eeaac73bf509a0187ca8246f4be~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=0CwHlSOZxki88fuWwnTaTg3MsTI%3D",
         "url": "https://fanqienovel.com/page/7695316607215602712"
       },
       {
         "title": "游戏入侵：美食幻想乡",
         "author": "道长偏爱荔枝",
-        "reads": "8031",
+        "reads": "7438",
         "intro": "从破旧木屋到创造万物，美食幻想乡内万物均有可能，或许草叶上是醇厚的酱油露珠，或许天上的云飘过时会带来橙子雨，或许地上的绵羊过冬就会自动蜕下新衣，或许顶着炸猪排的不只是餐盘也可能是活猪，或许地面上的河流内流淌着劲道的汤面，或许远处的火山爆发时喷洒的是浓郁的可可岩浆…… 这里，是美食幻想乡，而扶郁仪则是一个从无到有创造这片梦幻领地的普通人 永恒纪元：米娅星 【避雷 唯一主角，所有出场人物均为配角+无cp+美食类慢热经营基建文（拖沓）+更新不稳定+美食幻想风格+想到再说 补充：女主有抽烟描写且作者不改，节奏拖沓前期勾心斗角描写过多节奏较慢[2处读者排雷] 人物刻画有些平面，节奏掌控能力不好，目前一边存稿一边修文文章段落跟语句有些问题还在等待修改中】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5c59298d0666a094f0795c5aff14b4c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=X9pAzDiMbSsfNivU2oCMiJET7Fo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5c59298d0666a094f0795c5aff14b4c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=xqzMwCSDsvFjf2wFJ%2BJWHnGaYbI%3D",
         "url": "https://fanqienovel.com/page/7694772352093015102"
-      },
-      {
-        "title": "电竞圈来了个妹妹野",
-        "author": "竹歌泠泠",
-        "reads": "7813",
-        "intro": "【电竞+王者荣耀+双职业+有CP+微群像+恨海情天】 2027年王者荣耀挑战者杯，江南月以高校赛道打野选手的身份登上电竞舞台，在赛场上一鸣惊人，很快通过选秀大会正式加入YZG战队登上联赛舞台。 外界都传YZG战队来了一个妹妹野，长相软萌声音温柔就连性格也是淡淡的，给看惯了五大三粗大老爷们的竞粉们带来一道靓丽的风景线。 YZG其他选手表示：那是你们不了解她！ 夏季赛揭幕战，江南月一手镜秀翻全场，一手老虎入侵野区无人能挡，一手暃稳定控龙奠定胜局，打法残暴攻势凶猛，所到之处寸草不生。 众人惊呼：萌妹野？分明是猛妹野！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b4ab431856f0624d83d73f492f1c0e8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=oFh6iPjVc%2FU5r3rBKK9D7xuwoC4%3D",
-        "url": "https://fanqienovel.com/page/7663961012642532414"
       },
       {
         "title": "求生游戏：树屋里的女巫要成神",
         "author": "咸鱼与钰",
-        "reads": "7358",
+        "reads": "7209",
         "intro": "【无cp，大女主，种田，基建，奇幻冒险，独狼玩家】 真拿你没办法，坐好了。 现在站在你面前的是植物学家，魔药大师，巨龙的灭族者，精灵的永世盟友，全体矮人的仇恨目标，全民求生游戏的单机玩家，永远的榜一，永不降落飞空岛的拥有者，天灾和危机的终结者，世界的毁灭者与拯救者，现世中最后一个神，星与月的女巫，赫赫是也！ 上岸第一天就被卷入求生游戏怎么办？还能怎么办，拿起武器打爆这个世界就好啦！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2911be7dadf69addb6977c941d595282~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=YftmvKy1P0kLR0ll0rqBtKIV7x8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2911be7dadf69addb6977c941d595282~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=HHd6DZV1VyrLL9Hn%2FIhqZZhxlK0%3D",
         "url": "https://fanqienovel.com/page/7680541639072287769"
       },
       {
         "title": "求生游戏，幸运满值的我赢麻了",
         "author": "爱吃的洛枳",
-        "reads": "7224",
+        "reads": "7164",
         "intro": "【求生游戏+庇护所+领地+副本+1v1】 蓝星即将被毁，桑眠被拉入求生游戏之中，来到了危险重重的星森大陆。 华国第一批进入求生游戏的玩家一共两万人，每两人一组，从此开启了丛林求生。 为了在两个月之后将家人接过来，桑眠和谢屿一起努力寻找物资，升级庇护所。 在新手保护期之后，他们一起度过各种天灾，进副本寻找物资，争夺领主令，两个月后，将家人接了进来，众人一起发展领地。 女主从进入游戏开始，运气就非常好。但并不是从一开始实力就很强，毕竟进入游戏前，她只是一个脆皮大学生，不过她的实力会慢慢提升的。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o20db1b726b359d27456c530d436a0945~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=az2qvM27k3XmGJkFguSfM0yXQw4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o20db1b726b359d27456c530d436a0945~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=uW%2FP%2BBU0mELX%2F19JhYjITETotDs%3D",
         "url": "https://fanqienovel.com/page/7688131957879737369"
       },
       {
         "title": "直播：姐哥们太爱主播了怎么办",
         "author": "Femininome",
-        "reads": "6845",
+        "reads": "6892",
         "intro": "【游戏主播+直播日常+论坛体+全文无官配】 林沚只是个做游戏的小主播，日常打打游戏、剪剪视频，直播间半温不热的。直到那个满级神豪一头扎进来，从此她的直播间再也没消停过。 她一个游戏区的i人，硬是被架成了热榜常客。 她不够热情，却让消费者们心甘情愿。不讨好、不炒作、不按套路出牌，偏偏所有人都吃她这套。 谁让她是溯游呢。 排雷： 1.作者有性别歧视，这不可避免会辐射到笔下女主 2.女主非真善美，有一点良心但不多 3.作者是绝望的文盲 4.禁腐、禁代入三次元 5.有外刷消费者",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0fb3a3a7d158014b2ce80be99e4dbd6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=%2FPDjO3ffHzEeRrtnLOxuxc6NWyY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0fb3a3a7d158014b2ce80be99e4dbd6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=y%2BEv7A4ZpTqyLd6c0zODHl9sqoA%3D",
         "url": "https://fanqienovel.com/page/7637405425540795417"
       },
       {
         "title": "我不是串子吗？怎么打上职业了",
         "author": "吃颗椰子冻",
-        "reads": "6178",
+        "reads": "6284",
         "intro": "（评分刚出，后面会涨）【无系统｜无cp｜成长向｜英雄联盟｜电竞】 ‼️大量弹幕出没 季叙，大二，某牙知名串子主播。 最大的爱好就是站中间串两边。 “感谢luuu王朝了的魔法书，感谢老板。” 【编弹幕给主播编美了吧】 【一直烦，串不串】 【致敬全世界最不爱串最友善的直播间】 “于是kk123摊开双手，允许一切冠军流走。” 季叙串了一晚上，下播登上韩服大号，发现自己收到XG战队的试训邀请。 ？？ 这一天，季叙向众神祈祷，回应他的只有曾经串下血海深仇的自己。 季叙深吸一口气点击开播，冲着摄影头硬挤出一个笑脸：“朋友们晚上好呀～我是XG战队辅助Winne～” 【你是谁能再说一遍吗我有点不敢相信】 【Winne你别在役（大哭）】 【你什么主播你什么主播你什么主播】 【不去当主播扬名立万，缩在职业里当区？】 【一次成功没关系的，一定要退役好不好[泪]】 【感觉主播脖子痒痒的，可能是想上吊了】 季叙：“…” 他不就是串着串着一不小心被XG邀请了，又一不小心想起主播也有梦想了吗？ ‼️内含大量玩梗串串香，尽量会避开人身攻击和不文明用语。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0db841841e2f7c1c1015038498dd6d0f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=z8fG09sPzLYKwXUef5%2BthRW0IbM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0db841841e2f7c1c1015038498dd6d0f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=2ghKPfGRoeqgdhx6t6jJXMS2vwU%3D",
         "url": "https://fanqienovel.com/page/7695423657606122521"
       },
       {
         "title": "诡异游戏降临：我靠收容万物封神",
         "author": "毛蛋非蛋",
-        "reads": "5774",
+        "reads": "5636",
         "intro": "（评分刚出，会涨）【诡异+万族+无cp+游戏入侵+升级流+物品成灵+微群像+爽文+心狠手辣】 带毒的空气，为了生存而战的万族，无处不在的危险副本，以及各种稀奇古怪觉醒成灵的物品。 重生回到被拉进游戏前一秒的黎离表示自己有点慌。 没关系，她开局直奔隐藏奖励，开出神级天赋万灵树！ 珍惜物灵难寻？不好意思，她一捡一个准！ 副本npc太强？不好意思，她才是那个追着npc杀的人！ 污染太严重？黎离表示，也就是她一口的事！ 慢慢的，万族玩家发现事情开始不对起来。 说好的每人只能操纵三个物灵呢？她怎么有一堆？这还怎么打？！ 说好的吸收污染过多会变成怪物呢？她怎么一点影响都没有？！ 直到有朝一日，那些高高在上的神明们惊恐的发现： 不对，为什么有人能无视祂们的污染，甚至还想......吃掉祂们？ —————— (ps.副本多样化，包括但不限于，克苏鲁、中诡、规则怪谈、游戏、童话等等，私设很多，末世背景下的游戏入侵。） 作者承诺纯手搓，无任何ai，欢迎所有人检测。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3af3a5a853c983a0586c397c46a06e72~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=EeiOxTmNVgZUnK4HlD72cykLAS8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3af3a5a853c983a0586c397c46a06e72~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=cYWnEofqTKHYMQHLXNvCSxY89fA%3D",
         "url": "https://fanqienovel.com/page/7694272917420379198"
       },
       {
         "title": "无限天灾：召唤师御兽求生",
         "author": "风归云枝",
-        "reads": "5551",
+        "reads": "5390",
         "intro": "(评分刚出，会涨)【天灾求生+御兽流+升级流+无cp】 一觉醒来，无数人被投放到<无限天灾>游戏中进行副本求生。 面对各种极端恶劣的末日环境+凶神恶煞的怪物，玩家们有诸多战斗职业供给选择。 选战士靠肉身硬抗，选射手靠弹箭远攻，选法师靠元素魔法…… 温莲身穿夏季睡衣直面极寒冰原，人都快被冻僵了。 她选召唤师，得到一颗火羽雀的蛋，一人一鸟抱团取暖。 其他职业打怪独享经验，召唤师却要跟契约兽平分经验。 从而导致升级缓慢、发育期漫长，久而久之成为了公认的垃圾职业。 好在温莲开局抽取到S级天赋<与兽同酬>，无论有多少只契约兽，都能够等比共享经验。 不仅升级不慢，等契约兽数量一多，更是升级如喝水，所向披靡，一举成为顶级召唤师。 （非开局无敌流，日常御兽打怪升级，逐步变强，契约更多的兽）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o102edfc35e4bc640199286378872558c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=FxCMEW1uDo7j%2FXUXREup%2FGkdInU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o102edfc35e4bc640199286378872558c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=w8M5CFRhsFAjrtLHlY%2BnhFWEdXI%3D",
         "url": "https://fanqienovel.com/page/7672291293774482494"
       },
       {
-        "title": "全民求生之榜一大佬是欧皇",
-        "author": "戏青",
-        "reads": "4872",
-        "intro": "末世来临，星际联盟发起星际人道主义救援，全民进入求生游戏。 当别人还在辛辛苦苦打捞宝箱时，姬云瑶已经有了机器人全自动打捞。 当别人还在忧虑吃什么时，姬云瑶看着用技能十倍暴击出的物资思考吃什么。 当众人因为物资、领地、技能苦恼时，姬云瑶一切都遥遥领先。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofaa4862bb58868b558cf47b611f2223a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=vZubZP6c3WiOYmhtpNpYRPk5oe8%3D",
-        "url": "https://fanqienovel.com/page/7640946104359455806"
+        "title": "海上求生：收废品也能成为榜一？",
+        "author": "余鱼不咸",
+        "reads": "4779",
+        "intro": "【女频无CP+全民求生+囤货+升级流】 收废品喽，坏的、破的、烂的，她全都收！ 祖孙三代都以收废品为生的叶琪安，没想到来到海上求生游戏，居然还要收废品。 但神级手套在手，不管是多破旧的废品，她都能恢复如初。 破破烂烂的机器，她修，变成一个焕然一新的初级海水净化器。 布满灰尘的炉子，她修，居然是灵医大师的高级炼药炉！ …… 修着修着，她咋就成全榜榜一了？ 她不就是一个普普通通收废品的嘛！ 【团队不是全女，女多男少。】",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o087e182b532204ba620a265a666240c3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=xv3cMFnzskm6kG83zjNUIUm0fyc%3D",
+        "url": "https://fanqienovel.com/page/7701630952727907390"
       },
       {
         "title": "kpl：我想睡觉",
         "author": "重续浪漫篇章",
-        "reads": "4689",
+        "reads": "4761",
         "intro": "［千言万语，感谢现役］ ［所涉及的所有人物，都是我对他们心里所想的最好印象，现发生的所有，我都接受，但请不要对等我小说里的所有人物］ ［双男主实际是单男主向，无CP可乱磕，all团宠文，前期有点小虐］ ［私设众多！私设众多！私设众多！］ ［人物ooc预警！人物ooc预警！人物ooc预警！］ ［不要带脑子看爽文！不要带脑子看爽文！不要带脑子看爽文！］ 林清言，id23，取自网名“一天只睡23小时”，是个寒暑假多国服在榜，多次定榜巅峰前十的糕手，人称小孩哥 小孩哥有很大的人脉，花果山是他在互联网的底气，kpl是容纳他圆梦的大家庭，拿了冠军，见证了离别和重聚，回过头来不过是20出头 “花果山是你永远的家” “kpl是个大家庭” “我们终将在kpl重逢”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6979cf262efb07c1345c2fbb3200726b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=o24duFT3hElkoRNT5i0qYU6LpZs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6979cf262efb07c1345c2fbb3200726b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=PqSu87KNNoLOUcnttzA2WyYmFi0%3D",
         "url": "https://fanqienovel.com/page/7523535122117708824"
       },
       {
-        "title": "无限求生：今日运势上上签",
-        "author": "掉毛的橘子",
-        "reads": "4429",
-        "intro": "［无限流+无CP+成长型女主+金手指不大］ 云茧上一秒还坐在去面试的公交车上，下一秒就被传送到了荒郊野外。 脑子里的声音告诉她，蓝星现在已经被更高等的文明接管了。 她们这些原住民想要继续活下去并且获得居住资格，就得进入游戏抢夺有限的名额。 辛辛苦苦读书多年，才刚毕业没多久的云茧还没来得及体会这世界的美好呢，怎么甘心就这样去死。 为了继续活下去，说什么都要拼一把。 只是…… 之前去庙里随手买的挂坠抽签筒怎么异化成游戏道具了？ 但，这个道具好像有些不太稳定啊。 ———— 【叮！本次游戏内容由联邦政府审核，b46星系全票同意，我司全权负责。绝对保证公平公正，合法合规。】 【注：本游戏不保障玩家人身安全！生命只有一次，且行且珍惜。】 PS：避雷：女主普通人一步步成长+金手指不大存在感不高+无CP+基本上孤狼",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od7e1de0ed9c379cc76d2ff9b0e1ea2ac~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=luSUkVWAVvK8Ue4XveMFhVNgeDA%3D",
-        "url": "https://fanqienovel.com/page/7687228776752630809"
+        "title": "王者：网恋骗我八百，哭着还八千",
+        "author": "小橘大王QwQ",
+        "reads": "4539",
+        "intro": "【王者+直播+日常发疯+只撩不爱】 “嘻嘻嘻，还有一会就发标了，好开心呀！” “不过......这是什么声音？” 七夕节清晨，林知夏被微信提示音从美梦中惊醒。 本以为是来自cp的爱心转账，谁知却被现实模糊了双眼。 七夕分手也就算了，竟然还骂我是头猪？ 骗我感情也就算了，竟然还骗我八百块！ 不知道本宝宝从小到大被骗金额最多50吗？ 谁让你刷新帮忙记录的？ 给我死！！ 叮，拼夕夕系统很不高兴为您服务！（划掉） 叮，游戏主播逆袭系统竭诚为您服务！ 当系统降临，林知夏被满满的幸福感与闪电包围。 唔，你笑我容易被电，我笑你没有系统？ 等自己拳打职业，脚踢主播，最终成为亿万富翁的那一天，自有欢呼为我正名~ 避坑指南：本文可能有部分gl情节，介意勿入。 游戏为主，感情线为辅，全程轻松愉悦。 看完如果觉得不好笑，你们随便骂（划掉）。 不好笑也不准骂我！！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9e948e1c66f21197d739c4aa98fb15e3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=pKhYR7tQnu2BlhSMRqJ5S8Rp%2FCk%3D",
+        "url": "https://fanqienovel.com/page/7714250290446224409"
       }
     ]
   },
@@ -204,85 +228,109 @@
     {
       "name": "游戏体育",
       "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
+        "new_count": 2,
+        "dropped_count": 2,
+        "new_books": [
+          "海上求生：收废品也能成为榜一？",
+          "王者：网恋骗我八百，哭着还八千"
+        ],
+        "dropped_books": [
+          {
+            "title": "全民求生之榜一大佬是欧皇",
+            "intro": "末世来临，星际联盟发起星际人道主义救援，全民进入求生游戏。 当别人还在辛辛苦苦打捞宝箱时，姬云瑶已经有了机器人全自动打捞。 当别人还在忧虑吃什么时，姬云瑶看着用技能十倍暴击出的物资思考吃什么。 当众人"
+          },
+          {
+            "title": "无限求生：今日运势上上签",
+            "intro": "［无限流+无CP+成长型女主+金手指不大］ 云茧上一秒还坐在去面试的公交车上，下一秒就被传送到了荒郊野外。 脑子里的声音告诉她，蓝星现在已经被更高等的文明接管了。 她们这些原住民想要继续活下去并且获得"
+          }
+        ],
         "top_risers": [
           {
-            "title": "游戏入侵：开局拿下S级天赋",
+            "title": "电竞圈来了个妹妹野",
+            "change": "+2"
+          },
+          {
+            "title": "锦鲤鼠鼠我怎么变成了魔王护！",
             "change": "+1"
           }
         ],
         "top_fallers": [
           {
+            "title": "绑定魅力系统后，我成了游戏主播",
+            "change": "-1"
+          },
+          {
             "title": "游戏入侵：吃完云南菌子逛仙界",
+            "change": "-1"
+          },
+          {
+            "title": "游戏入侵：美食幻想乡",
             "change": "-1"
           }
         ],
         "reads_growth": [
           {
-            "title": "都说了不要拉欧皇进求生游戏啊！",
-            "growth": "+1000"
-          },
-          {
             "title": "游戏降临：我果然是天命之子",
             "growth": "+1000"
           },
           {
-            "title": "游戏入侵：开局一条鱼",
-            "growth": "+1000"
+            "title": "游戏入侵：开局拿下S级天赋",
+            "growth": "+127"
+          },
+          {
+            "title": "我不是串子吗？怎么打上职业了",
+            "growth": "+106"
           }
         ],
-        "summary": "《游戏入侵：开局拿下S级天赋》排名上升+1位；《都说了不要拉欧皇进求生游戏啊！》阅读量+1000。"
+        "summary": "新增2本上榜；2本掉出（《全民求生之榜一大佬是欧皇》、《无限求生：今日运势上上签》）；《电竞圈来了个妹妹野》排名上升+2位；《游戏降临：我果然是天命之子》阅读量+1000。"
       },
       "books": [
         {
           "title": "全息游戏当神偷，偷完他的偷你的",
           "author": "卫斯瑞",
-          "reads": "5.7万",
+          "reads": "5.6万",
           "intro": "《创世纪》开服。 时西摩拳擦掌，正准备进入游戏，大干一场。 刚进去，系统： 【恭喜玩家抽到概率0.00001％的隐藏职业。】 时西欣喜若狂。 她抽中了什么职业？ 难道她一下就拥有了牛逼哄哄的身份，拳打法师，脚踢战士，从此走上人生巅峰？ 系统： 【恭喜玩家成为一名伟大的——】 【小偷。】 时西：“？？？” 从此以后—— 其它玩家努力做任务赚金币，而时西狂偷NPC东西，一跃成为游戏里最有钱之人。 其它玩家努力刷教皇好感度，为了获得教皇的赏赐；而时西努力接近教皇，只为从他身上偷到教皇令，取而代之成为新的教皇。 神魔大战，厮杀惨烈。其他玩家为各自阵营而战，而时西浑水摸鱼，偷完天使族圣物，又去偷恶魔族至宝。双方好不容易打完，回头一看，争了半天的宝物全都不见了。 众人：“！！！” 发生了什么？！ 次日，系统通报全服： 【在玩家中有一个神偷，请大家把ta找出来吧！】 系统对时西： 【现在你已经同时得罪了正邪双方，你的阵营里只有你自己，务必不要被其他人发现身份哦～】 时西：我去，不早说：） ps：有男主，游戏名路西法",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1df2d07215c051aac31054bb07dc615~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=ifKbaJHY1GhjVYcr1uXYx5yED%2Bg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1df2d07215c051aac31054bb07dc615~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=kwPtY4XCNZE%2FCQDVq3pTj09TlK8%3D",
           "url": "https://fanqienovel.com/page/7649555417638390846"
         },
         {
           "title": "都说了不要拉欧皇进求生游戏啊！",
           "author": "再吃亿口叭",
-          "reads": "5.1万",
+          "reads": "5万",
           "intro": "【求生游戏+欧皇+无cp+直播+微群像+无脑爽+金手指大开】 鹿言聆在末世摸爬滚打十年，临死前穿越到了蓝星，本以为从此能过上不再为吃喝发愁的咸鱼生活。 谁橙想呢，蓝星也遭遇末世。 部分蓝星人被生存游戏绑定，其中就有鹿言聆，不仅要面对各种危机升级庇护所，还要开启直播供高等文明种族取乐。 鹿言聆：....别闹了，好日子还没过两年呢。 秉承着既来之则安之的想法，她开始努力升级庇护所。 * 进入生存游戏，蓝星玩家抱怨物资难找，箱子没有。 鹿言聆十步一箱子，食物道具图纸材料多到背包差点装不下。 她歪头：“欸，箱子也不难找啊？” * 生存游戏所有低等文明开启混战模式，所有玩家统一目标先杀排行榜第一。 鹿·排行第一·言聆（掏出各种道具）（丢道具）（丢道具）（丢道具）（丢道具）（无限循环） 其他低等文明玩家纷纷破防：不是，你到底有多少道具啊？？？ 鹿言聆眯眼笑：“你们猜。” * 高等文明种族观测者断言：蓝星，一个一级低等文明种族，绝对是生存游戏绑定的所有低等种族中，最先死的炮灰！ 后来—— 成功升为九级文明种族领头的鹿言聆笑眯眯掏出各种道具：“我听说你们对我很不满哦？” “...都说了不准拉欧皇进生存游戏啊！！！” ——听，是破防的声音。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5a13e21b221e1d3ab17ac3f901c15aea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=d8GfRiw5sNfrGmBbpacnKaFGqrs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5a13e21b221e1d3ab17ac3f901c15aea~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=Oozh9drDI%2Bu2F%2Brxgd56LrQy2NM%3D",
           "url": "https://fanqienovel.com/page/7696800904850181182"
         },
         {
           "title": "游戏降临：我果然是天命之子",
           "author": "猫柚又",
-          "reads": "4.2万",
+          "reads": "4.3万",
           "intro": "【女强无CP+游戏入侵+架空世界观+多副本】 —— 谢铮在某天回到自己的房间时，发现有人闯入了她的房间。 在她拼尽全力反杀闯入者后，突然听到了一个系统提示音， 【你杀死了玩家0738。】 　　【你获得了对方的游戏内测资格。】 　　【玩家谢铮，欢迎您参与《神启》游戏的内测。】 这是什么？科幻片降临世界？ 刚进去谢铮就抽取到了SSS级天赋【命运轮转】。 天赋能力，让她可以学会所有亲眼看见的技能。 【偷师虽不道德，但实在是爽。 当你对一个目标使用技能的观测时间足够长时， 你将能够完全复制并永久得到对方的该技能。】 ...... 谢铮笑了。 她说什么来着？ 她！谢铮！果然是天命之子啊！ 就这样，谢铮靠着自己的偷师技能和高级天赋一路学习。 第一个副本靠着偷师BOSS技能大放异彩，装了个大的。 游戏论坛直接炸了，“这个‘天命之子’是谁？这么狂？” ...... 后来， 某个战场上和谢铮对打的受害者说道， “太狂了，好想揍她，但又怕打太久自己的招牌技能被她学走，转头就被她拿我的技能反揍我。” 已经偷师了无数技能的谢铮：嘿嘿",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6c353388767305aaa1891ac2f89247c5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=P5uop8bqyieYLLSbcG%2FiNe%2BjdMs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6c353388767305aaa1891ac2f89247c5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=sw%2B5lnSxPW09ilgS6vBwWIz38es%3D",
           "url": "https://fanqienovel.com/page/7706445933856181310"
-        },
-        {
-          "title": "绑定魅力系统后，我成了游戏主播",
-          "author": "孑崽每天都在犯困",
-          "reads": "3.6万",
-          "intro": "【王者】【直播】【变美】【校园】【打脸】 新书，评分刚开，持续增长中。 以王者荣耀为故事开展，直播为主线走向，女主是准大学生，会插入大学生活，有系统的「变美」和「琴」「棋」「书」「画」各种技能加持，成为A大完美女神，一众男生心中的白月光。 百段中路国服选手冉星洛一朝重生，回到了2018年王者荣耀巅峰赛刚刚上线的时候。 并且意外绑定了魅力系统，扬言要将自己打造成「完美人设」。 想要成为完美女神，冉星洛只能苦命直播赚取喜爱值，换取美貌、身材、以及琴棋书画各项技能精通。 前世因为经济原因没有上过大学的她，这一世重新步入校园生活，怎么感觉跟想象中的不太一样？ 校园歌手大赛、画展、王者荣耀校比赛、校运会、音乐节、王者荣耀市比赛…… 冉星洛越扒越有，马甲越扒越多。 对此，冉星洛只想表示：你们办比赛能不能不要这么勤！我赚喜爱值也是需要时间的啊喂！ ps：作者也是百段中路，游戏剧情可放心食用ovo 「苦命中单日常」战绩可查",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oca0e7d770779b2e2d2cbd4a84a188449~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=T0ojxQByVOEHYAlJISjG7ApjV1E%3D",
-          "url": "https://fanqienovel.com/page/7707639976082541630"
         },
         {
           "title": "锦鲤鼠鼠我怎么变成了魔王护！",
           "author": "任雪",
-          "reads": "3.5万",
+          "reads": "3.4万",
           "intro": "【虚拟游戏+开挂爽文+无 cp 多单箭头+女主欧皇加实力派+轻松搞笑】 闻笙是个有收集癖的囤囤鼠，好不容易将一款搜打撤游戏肝到仓库爆仓，不料一觉醒来，却来到了 2096 年。 星球环境崩坏，粮食几近绝产，天灾频发。 所有满十八岁的人类都要进入游戏世界生存，通过搜打撤获得物资，才能兑换现实生活所需。 闻笙：这不是我的主场吗？ 进入游戏后，她又意外发现，她竟然继承了旧号的五大部门等级！不仅如今，前世的超绝欧皇运也还在！ 别人死活摸不到的珍贵大红，她随手就翻了出来！ 在这个运气至上的游戏世界里，闻笙直接成为躺着也能吃撑的幸运儿，别人辛辛苦苦冒险赚来的物资，她只需要点上两名帅气能打的护航保镖，再进去猛猛摸金就得到了。 什么？你说保镖被打倒了怎么办？ 闻笙微微一笑：魔王护魔王护，护子没了，你猜谁才是那个魔王？ （非女强文！女主能打但懒，更喜欢当咸鱼老板摸红，挂很大运气超好，多男配暗恋但女主是个不解风情的木头，不喜勿入） （没玩过三角洲也不影响阅读，请放心食用） （剧情需要，部分数据和设定会有改动，私设较多）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o45a1c636dafe4a99beeaa700c426a3e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=U3p04tMQm7OjLHDk2t0T5jgwfRQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o45a1c636dafe4a99beeaa700c426a3e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=sbjk1ERwwUDZd%2FMj6GBnmcCBoHo%3D",
           "url": "https://fanqienovel.com/page/7703063584737070142"
+        },
+        {
+          "title": "绑定魅力系统后，我成了游戏主播",
+          "author": "孑崽每天都在犯困",
+          "reads": "3.3万",
+          "intro": "【王者】【直播】【变美】【校园】【打脸】 新书，评分刚开，持续增长中。 以王者荣耀为故事开展，直播为主线走向，女主是准大学生，会插入大学生活，有系统的「变美」和「琴」「棋」「书」「画」各种技能加持，成为A大完美女神，一众男生心中的白月光。 百段中路国服选手冉星洛一朝重生，回到了2018年王者荣耀巅峰赛刚刚上线的时候。 并且意外绑定了魅力系统，扬言要将自己打造成「完美人设」。 想要成为完美女神，冉星洛只能苦命直播赚取喜爱值，换取美貌、身材、以及琴棋书画各项技能精通。 前世因为经济原因没有上过大学的她，这一世重新步入校园生活，怎么感觉跟想象中的不太一样？ 校园歌手大赛、画展、王者荣耀校比赛、校运会、音乐节、王者荣耀市比赛…… 冉星洛越扒越有，马甲越扒越多。 对此，冉星洛只想表示：你们办比赛能不能不要这么勤！我赚喜爱值也是需要时间的啊喂！ ps：作者也是百段中路，游戏剧情可放心食用ovo 「苦命中单日常」战绩可查",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oca0e7d770779b2e2d2cbd4a84a188449~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=gqBmcyaKFV2In7my50khkf%2Beb2I%3D",
+          "url": "https://fanqienovel.com/page/7707639976082541630"
         },
         {
           "title": "游戏入侵：开局一条鱼",
           "author": "芒果耶耶冰",
           "reads": "3.1万",
           "intro": "【游戏入侵+异世界吃喝长大日常+灵气复苏+小鱼长成大鱼+前期游戏单机+后期无敌】 今妤病入膏肓，每日都被疼痛缠身。 在濒死之际，她进入了《神迹》全息游戏，成了一条小鱼。 在游戏她能吃能喝，今妤希望自己最后三个月能在游戏里面自由一些。 可谁知道游戏影响现实，她先是身体变好，之后发现蓝星居然开始灵气复苏，而玩家，是第一批先驱。 但这和今妤没有关系，她在玩家里面查无此人，在海里单机过自己的小日子。 直到两个世界合并，玩家带着蓝星的高层进入深海，虔诚在长成了大鱼的今妤面前奉上珍贵宝物，祈求她的庇护。 等会儿，他们喊她什么？ 神明？？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83728d68efc25d769a9641769d625bb2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=A38X%2BCbRCCGz8Ncz0b7rYxJ44pU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o83728d68efc25d769a9641769d625bb2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=hs2iCpzQaMjuoChhNxhi9vA%2B1r8%3D",
           "url": "https://fanqienovel.com/page/7619321055240260633"
         },
         {
@@ -290,112 +338,112 @@
           "author": "梁豆豆桑",
           "reads": "1.1万",
           "intro": "【海岛求生】【游戏内测囤货】【基建种田】【经商探索】【钓鱼开箱】 重生回进入求生游戏前，赵惊霜做的第一件事就是参加这个游戏的内测，这一次，她也要做高贵内测玩家。 上一世赵惊霜被前未婚夫整死，直到死的那一刻，她才知道，自己竟然是个恶毒女配？ 恶毒女配就恶毒女配吧，恶毒女配把主角都流放到沙漠里很合理吧？ 恶毒女配是内测玩家，开局强一点也很合理吧？ 别的求生者刚进入求生世界，还没放置庇护所，赵惊霜已经实现资源自由。 一位自称恶毒女配的大佬，开服解锁首杀成就，她说杀的是前未婚夫。全服通报她解锁十连杀，她说族谱已献祭。众人都信她是恶毒女配，她又带领所有求生者从荒野纪元走向鼎盛繁荣的森林纪元，她是小说里的恶毒女配，却是求生世界的无冕之王。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0b7f44191694ee3f9cf76213e843e2a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=xh4t4bTIwa3OxotHNYEYPkhARPY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0b7f44191694ee3f9cf76213e843e2a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=kKQh6Hss1uYyfu82JURHcNwYGeg%3D",
           "url": "https://fanqienovel.com/page/7679949396586286142"
         },
         {
           "title": "游戏入侵：开局拿下S级天赋",
           "author": "欢都",
-          "reads": "9069",
+          "reads": "9196",
           "intro": "【穿书+女强+无CP+杀伐果断+苟道流】 妄汐穿进一本《游戏入侵：携手至山巅》小说里，成了给男女主砸钱砸命的冤种ATM。 妄汐：？？？ 舔狗剧本谁爱拿谁拿。 S级天赋，属性永久叠加无上限。 妄汐苍蝇搓手咧嘴笑：这个好。 系统警告：对男女主产生恶意会受伤。 妄汐灵机一动，(￣_,￣ )我有一个想法。 后来，蓝星服务器多了个超玩路人。 妄汐：别看我，我只是个路过的普通玩家。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od1f5cf48425d0590ecfc51d84b312e69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=NsaAGtTn8EuLq%2BAXQVLfvy4uXLc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od1f5cf48425d0590ecfc51d84b312e69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=i4gRNW2%2BJC33zC36M%2FbD4kBHDI4%3D",
           "url": "https://fanqienovel.com/page/7698419665592126526"
+        },
+        {
+          "title": "电竞圈来了个妹妹野",
+          "author": "竹歌泠泠",
+          "reads": "7566",
+          "intro": "【电竞+王者荣耀+双职业+有CP+微群像+恨海情天】 2027年王者荣耀挑战者杯，江南月以高校赛道打野选手的身份登上电竞舞台，在赛场上一鸣惊人，很快通过选秀大会正式加入YZG战队登上联赛舞台。 外界都传YZG战队来了一个妹妹野，长相软萌声音温柔就连性格也是淡淡的，给看惯了五大三粗大老爷们的竞粉们带来一道靓丽的风景线。 YZG其他选手表示：那是你们不了解她！ 夏季赛揭幕战，江南月一手镜秀翻全场，一手老虎入侵野区无人能挡，一手暃稳定控龙奠定胜局，打法残暴攻势凶猛，所到之处寸草不生。 众人惊呼：萌妹野？分明是猛妹野！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b4ab431856f0624d83d73f492f1c0e8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=bYkFp5HXmA030bNL%2BfxdfLC6JVM%3D",
+          "url": "https://fanqienovel.com/page/7663961012642532414"
         },
         {
           "title": "游戏入侵：吃完云南菌子逛仙界",
           "author": "万象留白",
-          "reads": "8338",
+          "reads": "7480",
           "intro": "（刚开分，会涨的）【游戏入侵+有cp+真假千金+打脸虐渣+升级流+我流西幻+神明游戏】 游戏降临，世界乱成一团。 重生假千金忙着截胡别人上辈子的机缘，当上人族榜首。 温家忙不迭丢开刚找回的亲生女儿，抱假千金大腿。 而痴傻真千金·温知眠·老二忙着吃吃吃。 “恭喜觉醒『神明级』天赋套餐【营养均衡】” 【山东煎饼卷一切】 【东北大酱蘸世界】 【川渝火锅烫三界】 【新疆烤串串万界】 【吃完云南菌子逛神界】！ 温知眠：嗝～ * 一年后，游戏锚点稳定，异族正式入侵。 人类全线溃败，榜一温紫意更是逃得不知所踪。 绝望之际， 无人在意的傻子温知眠慢吞吞走出来，在地上画了一条线。 所有异族都接到了一条弹窗， 【警告:前方属于神明的领地！】 异族:？不是，我们入侵的不是偏远边陲的小星球吗！为什么会有神存在啊！ *慢热 女主是真傻子，金手指粗壮。 天赋觉醒顺序是菌子在前，文案这么写是为了排版好看。 和修仙没关系哦，是西幻游戏入侵",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of6a96eeaac73bf509a0187ca8246f4be~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=HwzYq4iEh3HiUCJuWwKG14hUJ4I%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of6a96eeaac73bf509a0187ca8246f4be~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476832&x-signature=0CwHlSOZxki88fuWwnTaTg3MsTI%3D",
           "url": "https://fanqienovel.com/page/7695316607215602712"
         },
         {
           "title": "游戏入侵：美食幻想乡",
           "author": "道长偏爱荔枝",
-          "reads": "8031",
+          "reads": "7438",
           "intro": "从破旧木屋到创造万物，美食幻想乡内万物均有可能，或许草叶上是醇厚的酱油露珠，或许天上的云飘过时会带来橙子雨，或许地上的绵羊过冬就会自动蜕下新衣，或许顶着炸猪排的不只是餐盘也可能是活猪，或许地面上的河流内流淌着劲道的汤面，或许远处的火山爆发时喷洒的是浓郁的可可岩浆…… 这里，是美食幻想乡，而扶郁仪则是一个从无到有创造这片梦幻领地的普通人 永恒纪元：米娅星 【避雷 唯一主角，所有出场人物均为配角+无cp+美食类慢热经营基建文（拖沓）+更新不稳定+美食幻想风格+想到再说 补充：女主有抽烟描写且作者不改，节奏拖沓前期勾心斗角描写过多节奏较慢[2处读者排雷] 人物刻画有些平面，节奏掌控能力不好，目前一边存稿一边修文文章段落跟语句有些问题还在等待修改中】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5c59298d0666a094f0795c5aff14b4c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392139&x-signature=X9pAzDiMbSsfNivU2oCMiJET7Fo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5c59298d0666a094f0795c5aff14b4c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=xqzMwCSDsvFjf2wFJ%2BJWHnGaYbI%3D",
           "url": "https://fanqienovel.com/page/7694772352093015102"
-        },
-        {
-          "title": "电竞圈来了个妹妹野",
-          "author": "竹歌泠泠",
-          "reads": "7813",
-          "intro": "【电竞+王者荣耀+双职业+有CP+微群像+恨海情天】 2027年王者荣耀挑战者杯，江南月以高校赛道打野选手的身份登上电竞舞台，在赛场上一鸣惊人，很快通过选秀大会正式加入YZG战队登上联赛舞台。 外界都传YZG战队来了一个妹妹野，长相软萌声音温柔就连性格也是淡淡的，给看惯了五大三粗大老爷们的竞粉们带来一道靓丽的风景线。 YZG其他选手表示：那是你们不了解她！ 夏季赛揭幕战，江南月一手镜秀翻全场，一手老虎入侵野区无人能挡，一手暃稳定控龙奠定胜局，打法残暴攻势凶猛，所到之处寸草不生。 众人惊呼：萌妹野？分明是猛妹野！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6b4ab431856f0624d83d73f492f1c0e8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=oFh6iPjVc%2FU5r3rBKK9D7xuwoC4%3D",
-          "url": "https://fanqienovel.com/page/7663961012642532414"
         },
         {
           "title": "求生游戏：树屋里的女巫要成神",
           "author": "咸鱼与钰",
-          "reads": "7358",
+          "reads": "7209",
           "intro": "【无cp，大女主，种田，基建，奇幻冒险，独狼玩家】 真拿你没办法，坐好了。 现在站在你面前的是植物学家，魔药大师，巨龙的灭族者，精灵的永世盟友，全体矮人的仇恨目标，全民求生游戏的单机玩家，永远的榜一，永不降落飞空岛的拥有者，天灾和危机的终结者，世界的毁灭者与拯救者，现世中最后一个神，星与月的女巫，赫赫是也！ 上岸第一天就被卷入求生游戏怎么办？还能怎么办，拿起武器打爆这个世界就好啦！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2911be7dadf69addb6977c941d595282~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=YftmvKy1P0kLR0ll0rqBtKIV7x8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2911be7dadf69addb6977c941d595282~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=HHd6DZV1VyrLL9Hn%2FIhqZZhxlK0%3D",
           "url": "https://fanqienovel.com/page/7680541639072287769"
         },
         {
           "title": "求生游戏，幸运满值的我赢麻了",
           "author": "爱吃的洛枳",
-          "reads": "7224",
+          "reads": "7164",
           "intro": "【求生游戏+庇护所+领地+副本+1v1】 蓝星即将被毁，桑眠被拉入求生游戏之中，来到了危险重重的星森大陆。 华国第一批进入求生游戏的玩家一共两万人，每两人一组，从此开启了丛林求生。 为了在两个月之后将家人接过来，桑眠和谢屿一起努力寻找物资，升级庇护所。 在新手保护期之后，他们一起度过各种天灾，进副本寻找物资，争夺领主令，两个月后，将家人接了进来，众人一起发展领地。 女主从进入游戏开始，运气就非常好。但并不是从一开始实力就很强，毕竟进入游戏前，她只是一个脆皮大学生，不过她的实力会慢慢提升的。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o20db1b726b359d27456c530d436a0945~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=az2qvM27k3XmGJkFguSfM0yXQw4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o20db1b726b359d27456c530d436a0945~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=uW%2FP%2BBU0mELX%2F19JhYjITETotDs%3D",
           "url": "https://fanqienovel.com/page/7688131957879737369"
         },
         {
           "title": "直播：姐哥们太爱主播了怎么办",
           "author": "Femininome",
-          "reads": "6845",
+          "reads": "6892",
           "intro": "【游戏主播+直播日常+论坛体+全文无官配】 林沚只是个做游戏的小主播，日常打打游戏、剪剪视频，直播间半温不热的。直到那个满级神豪一头扎进来，从此她的直播间再也没消停过。 她一个游戏区的i人，硬是被架成了热榜常客。 她不够热情，却让消费者们心甘情愿。不讨好、不炒作、不按套路出牌，偏偏所有人都吃她这套。 谁让她是溯游呢。 排雷： 1.作者有性别歧视，这不可避免会辐射到笔下女主 2.女主非真善美，有一点良心但不多 3.作者是绝望的文盲 4.禁腐、禁代入三次元 5.有外刷消费者",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0fb3a3a7d158014b2ce80be99e4dbd6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=%2FPDjO3ffHzEeRrtnLOxuxc6NWyY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0fb3a3a7d158014b2ce80be99e4dbd6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=y%2BEv7A4ZpTqyLd6c0zODHl9sqoA%3D",
           "url": "https://fanqienovel.com/page/7637405425540795417"
         },
         {
           "title": "我不是串子吗？怎么打上职业了",
           "author": "吃颗椰子冻",
-          "reads": "6178",
+          "reads": "6284",
           "intro": "（评分刚出，后面会涨）【无系统｜无cp｜成长向｜英雄联盟｜电竞】 ‼️大量弹幕出没 季叙，大二，某牙知名串子主播。 最大的爱好就是站中间串两边。 “感谢luuu王朝了的魔法书，感谢老板。” 【编弹幕给主播编美了吧】 【一直烦，串不串】 【致敬全世界最不爱串最友善的直播间】 “于是kk123摊开双手，允许一切冠军流走。” 季叙串了一晚上，下播登上韩服大号，发现自己收到XG战队的试训邀请。 ？？ 这一天，季叙向众神祈祷，回应他的只有曾经串下血海深仇的自己。 季叙深吸一口气点击开播，冲着摄影头硬挤出一个笑脸：“朋友们晚上好呀～我是XG战队辅助Winne～” 【你是谁能再说一遍吗我有点不敢相信】 【Winne你别在役（大哭）】 【你什么主播你什么主播你什么主播】 【不去当主播扬名立万，缩在职业里当区？】 【一次成功没关系的，一定要退役好不好[泪]】 【感觉主播脖子痒痒的，可能是想上吊了】 季叙：“…” 他不就是串着串着一不小心被XG邀请了，又一不小心想起主播也有梦想了吗？ ‼️内含大量玩梗串串香，尽量会避开人身攻击和不文明用语。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0db841841e2f7c1c1015038498dd6d0f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=z8fG09sPzLYKwXUef5%2BthRW0IbM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0db841841e2f7c1c1015038498dd6d0f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=2ghKPfGRoeqgdhx6t6jJXMS2vwU%3D",
           "url": "https://fanqienovel.com/page/7695423657606122521"
         },
         {
           "title": "诡异游戏降临：我靠收容万物封神",
           "author": "毛蛋非蛋",
-          "reads": "5774",
+          "reads": "5636",
           "intro": "（评分刚出，会涨）【诡异+万族+无cp+游戏入侵+升级流+物品成灵+微群像+爽文+心狠手辣】 带毒的空气，为了生存而战的万族，无处不在的危险副本，以及各种稀奇古怪觉醒成灵的物品。 重生回到被拉进游戏前一秒的黎离表示自己有点慌。 没关系，她开局直奔隐藏奖励，开出神级天赋万灵树！ 珍惜物灵难寻？不好意思，她一捡一个准！ 副本npc太强？不好意思，她才是那个追着npc杀的人！ 污染太严重？黎离表示，也就是她一口的事！ 慢慢的，万族玩家发现事情开始不对起来。 说好的每人只能操纵三个物灵呢？她怎么有一堆？这还怎么打？！ 说好的吸收污染过多会变成怪物呢？她怎么一点影响都没有？！ 直到有朝一日，那些高高在上的神明们惊恐的发现： 不对，为什么有人能无视祂们的污染，甚至还想......吃掉祂们？ —————— (ps.副本多样化，包括但不限于，克苏鲁、中诡、规则怪谈、游戏、童话等等，私设很多，末世背景下的游戏入侵。） 作者承诺纯手搓，无任何ai，欢迎所有人检测。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3af3a5a853c983a0586c397c46a06e72~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=EeiOxTmNVgZUnK4HlD72cykLAS8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3af3a5a853c983a0586c397c46a06e72~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=cYWnEofqTKHYMQHLXNvCSxY89fA%3D",
           "url": "https://fanqienovel.com/page/7694272917420379198"
         },
         {
           "title": "无限天灾：召唤师御兽求生",
           "author": "风归云枝",
-          "reads": "5551",
+          "reads": "5390",
           "intro": "(评分刚出，会涨)【天灾求生+御兽流+升级流+无cp】 一觉醒来，无数人被投放到<无限天灾>游戏中进行副本求生。 面对各种极端恶劣的末日环境+凶神恶煞的怪物，玩家们有诸多战斗职业供给选择。 选战士靠肉身硬抗，选射手靠弹箭远攻，选法师靠元素魔法…… 温莲身穿夏季睡衣直面极寒冰原，人都快被冻僵了。 她选召唤师，得到一颗火羽雀的蛋，一人一鸟抱团取暖。 其他职业打怪独享经验，召唤师却要跟契约兽平分经验。 从而导致升级缓慢、发育期漫长，久而久之成为了公认的垃圾职业。 好在温莲开局抽取到S级天赋<与兽同酬>，无论有多少只契约兽，都能够等比共享经验。 不仅升级不慢，等契约兽数量一多，更是升级如喝水，所向披靡，一举成为顶级召唤师。 （非开局无敌流，日常御兽打怪升级，逐步变强，契约更多的兽）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o102edfc35e4bc640199286378872558c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=FxCMEW1uDo7j%2FXUXREup%2FGkdInU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o102edfc35e4bc640199286378872558c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=w8M5CFRhsFAjrtLHlY%2BnhFWEdXI%3D",
           "url": "https://fanqienovel.com/page/7672291293774482494"
         },
         {
-          "title": "全民求生之榜一大佬是欧皇",
-          "author": "戏青",
-          "reads": "4872",
-          "intro": "末世来临，星际联盟发起星际人道主义救援，全民进入求生游戏。 当别人还在辛辛苦苦打捞宝箱时，姬云瑶已经有了机器人全自动打捞。 当别人还在忧虑吃什么时，姬云瑶看着用技能十倍暴击出的物资思考吃什么。 当众人因为物资、领地、技能苦恼时，姬云瑶一切都遥遥领先。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofaa4862bb58868b558cf47b611f2223a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=vZubZP6c3WiOYmhtpNpYRPk5oe8%3D",
-          "url": "https://fanqienovel.com/page/7640946104359455806"
+          "title": "海上求生：收废品也能成为榜一？",
+          "author": "余鱼不咸",
+          "reads": "4779",
+          "intro": "【女频无CP+全民求生+囤货+升级流】 收废品喽，坏的、破的、烂的，她全都收！ 祖孙三代都以收废品为生的叶琪安，没想到来到海上求生游戏，居然还要收废品。 但神级手套在手，不管是多破旧的废品，她都能恢复如初。 破破烂烂的机器，她修，变成一个焕然一新的初级海水净化器。 布满灰尘的炉子，她修，居然是灵医大师的高级炼药炉！ …… 修着修着，她咋就成全榜榜一了？ 她不就是一个普普通通收废品的嘛！ 【团队不是全女，女多男少。】",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o087e182b532204ba620a265a666240c3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=xv3cMFnzskm6kG83zjNUIUm0fyc%3D",
+          "url": "https://fanqienovel.com/page/7701630952727907390"
         },
         {
           "title": "kpl：我想睡觉",
           "author": "重续浪漫篇章",
-          "reads": "4689",
+          "reads": "4761",
           "intro": "［千言万语，感谢现役］ ［所涉及的所有人物，都是我对他们心里所想的最好印象，现发生的所有，我都接受，但请不要对等我小说里的所有人物］ ［双男主实际是单男主向，无CP可乱磕，all团宠文，前期有点小虐］ ［私设众多！私设众多！私设众多！］ ［人物ooc预警！人物ooc预警！人物ooc预警！］ ［不要带脑子看爽文！不要带脑子看爽文！不要带脑子看爽文！］ 林清言，id23，取自网名“一天只睡23小时”，是个寒暑假多国服在榜，多次定榜巅峰前十的糕手，人称小孩哥 小孩哥有很大的人脉，花果山是他在互联网的底气，kpl是容纳他圆梦的大家庭，拿了冠军，见证了离别和重聚，回过头来不过是20出头 “花果山是你永远的家” “kpl是个大家庭” “我们终将在kpl重逢”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6979cf262efb07c1345c2fbb3200726b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=o24duFT3hElkoRNT5i0qYU6LpZs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6979cf262efb07c1345c2fbb3200726b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=PqSu87KNNoLOUcnttzA2WyYmFi0%3D",
           "url": "https://fanqienovel.com/page/7523535122117708824"
         },
         {
-          "title": "无限求生：今日运势上上签",
-          "author": "掉毛的橘子",
-          "reads": "4429",
-          "intro": "［无限流+无CP+成长型女主+金手指不大］ 云茧上一秒还坐在去面试的公交车上，下一秒就被传送到了荒郊野外。 脑子里的声音告诉她，蓝星现在已经被更高等的文明接管了。 她们这些原住民想要继续活下去并且获得居住资格，就得进入游戏抢夺有限的名额。 辛辛苦苦读书多年，才刚毕业没多久的云茧还没来得及体会这世界的美好呢，怎么甘心就这样去死。 为了继续活下去，说什么都要拼一把。 只是…… 之前去庙里随手买的挂坠抽签筒怎么异化成游戏道具了？ 但，这个道具好像有些不太稳定啊。 ———— 【叮！本次游戏内容由联邦政府审核，b46星系全票同意，我司全权负责。绝对保证公平公正，合法合规。】 【注：本游戏不保障玩家人身安全！生命只有一次，且行且珍惜。】 PS：避雷：女主普通人一步步成长+金手指不大存在感不高+无CP+基本上孤狼",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od7e1de0ed9c379cc76d2ff9b0e1ea2ac~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799392143&x-signature=luSUkVWAVvK8Ue4XveMFhVNgeDA%3D",
-          "url": "https://fanqienovel.com/page/7687228776752630809"
+          "title": "王者：网恋骗我八百，哭着还八千",
+          "author": "小橘大王QwQ",
+          "reads": "4539",
+          "intro": "【王者+直播+日常发疯+只撩不爱】 “嘻嘻嘻，还有一会就发标了，好开心呀！” “不过......这是什么声音？” 七夕节清晨，林知夏被微信提示音从美梦中惊醒。 本以为是来自cp的爱心转账，谁知却被现实模糊了双眼。 七夕分手也就算了，竟然还骂我是头猪？ 骗我感情也就算了，竟然还骗我八百块！ 不知道本宝宝从小到大被骗金额最多50吗？ 谁让你刷新帮忙记录的？ 给我死！！ 叮，拼夕夕系统很不高兴为您服务！（划掉） 叮，游戏主播逆袭系统竭诚为您服务！ 当系统降临，林知夏被满满的幸福感与闪电包围。 唔，你笑我容易被电，我笑你没有系统？ 等自己拳打职业，脚踢主播，最终成为亿万富翁的那一天，自有欢呼为我正名~ 避坑指南：本文可能有部分gl情节，介意勿入。 游戏为主，感情线为辅，全程轻松愉悦。 看完如果觉得不好笑，你们随便骂（划掉）。 不好笑也不准骂我！！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9e948e1c66f21197d739c4aa98fb15e3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799476836&x-signature=pKhYR7tQnu2BlhSMRqJ5S8Rp%2FCk%3D",
+          "url": "https://fanqienovel.com/page/7714250290446224409"
         }
       ]
     }
